@@ -6,8 +6,9 @@ from html.parser import HTMLParser
 from urllib.parse import urlsplit,quote
 HERE=Path(__file__).resolve().parent
 class Headings(HTMLParser):
- def __init__(self): super().__init__();self.depth=0;self.tag=None;self.buf=[];self.title='';self.headings=[]
+ def __init__(self): super().__init__();self.depth=0;self.tag=None;self.buf=[];self.title='';self.headings=[];self.source_record=False
  def handle_starttag(self,t,a):
+  if t=='meta' and dict(a).get('name')=='theology-page-kind' and dict(a).get('content')=='source':self.source_record=True
   if t in ('nav','footer','script','style'):self.depth+=1
   if t in ('h1','h2','h3') and not self.depth:self.tag=t;self.buf=[]
  def handle_data(self,d):
@@ -30,8 +31,8 @@ def build(root):
   if 'static:'+path in aliases or path=='discover/index.html':continue
   assert not urlsplit(path).scheme and not path.startswith('/') and '..' not in path.split('/')
   parser=Headings();parser.feed((root/path).read_text());assert parser.title,path
-  kind='guide' if Path(path).name in ('index.html','sources.html','directory.html','comparisons.html','claim-audit.html') else 'study'
-  pages.append(dict(id='static:'+path,title=parser.title,url=path,type=kind,topic='Standalone studies',terms=[],headings=parser.headings))
+  kind='discussion' if parser.source_record else 'guide' if Path(path).name in ('index.html','sources.html','directory.html','comparisons.html','claim-audit.html') else 'study'
+  pages.append(dict(id='static:'+path,title=parser.title,url=path,type=kind,topic='Source discussion' if parser.source_record else 'Standalone studies',terms=[],headings=[] if parser.source_record else parser.headings))
  assert len({p['url'] for p in pages})==len(pages)
  pages.sort(key=lambda p:p['title'].casefold());known={p['url'] for p in pages};routes=json.loads((HERE/'routes.json').read_text());e=html.escape
  for route in routes:

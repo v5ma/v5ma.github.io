@@ -38,12 +38,13 @@ def plain_md(text):
 class Prose(HTMLParser):
     def __init__(self):
         super().__init__(convert_charrefs=True)
-        self.stack=[]; self.parts=[]; self.links=[]; self.title=[]; self.h1=[]; self.description=''; self.heading=[]; self.skip_section=False; self.subheadings=[]; self.parabuffer=[]; self.paragraphs=[]
+        self.stack=[]; self.parts=[]; self.links=[]; self.title=[]; self.h1=[]; self.description=''; self.heading=[]; self.skip_section=False; self.subheadings=[]; self.parabuffer=[]; self.paragraphs=[]; self.source_record=False
     def handle_starttag(self, tag, attrs):
         a=dict(attrs); parent=self.stack[-1][1] if self.stack else False
         if tag=='h2':self.heading=[];self.skip_section=False
         skip=parent or tag in {'head','script','style','nav','footer','aside','noscript','svg'} or a.get('aria-hidden')=='true'
         if tag=='meta' and a.get('name')=='description': self.description=a.get('content','')
+        if tag=='meta' and a.get('name')=='theology-page-kind' and a.get('content')=='source': self.source_record=True
         if tag not in {'meta','link','img','br','hr','input','source','wbr','area','base','embed','param','track'}:
             self.stack.append((tag,skip))
         if not skip and not self.skip_section and tag=='a' and a.get('href'): self.links.append(a['href'])
@@ -89,7 +90,7 @@ static_paths=data('connections/static-paths.json')
 for path in static_paths:
     parser=Prose();parser.feed(read(path)); title=compact(' '.join(parser.h1)) or compact(' '.join(parser.title)).split('|')[0].strip() or path
     pid='static:'+path
-    registry[pid]={'id':pid,'title':title,'url':path,'kind':'Published study' if path in {'research-reports/hyksos-avaris-20260922/index.html','comparative-religion/hexagram-star-of-david/index.html','research-expansion-20260918/board-peace-followup/index.html'} else 'Published guide' if Path(path).name in {'index.html','sources.html','directory.html','comparisons.html','claim-audit.html'} else 'Published study','source':path,'summary':''}
+    registry[pid]={'id':pid,'title':title,'url':path,'kind':'Source record' if parser.source_record else 'Published study' if path in {'research-reports/hyksos-avaris-20260922/index.html','comparative-religion/hexagram-star-of-david/index.html','research-expansion-20260918/board-peace-followup/index.html'} else 'Published guide' if Path(path).name in {'index.html','sources.html','directory.html','comparisons.html','claim-audit.html'} else 'Published study','source':path,'summary':''}
     bodies[pid]=compact(' '.join(parser.parts));authored[pid]=parser.links
     headings[pid]=title+' '+' '.join(parser.subheadings);evidence_sources[pid]=path
     paragraph_sets[pid]=list(dict.fromkeys(compact(x) for x in (parser.paragraphs or parser.parts) if len(compact(x))>=30))
@@ -214,7 +215,7 @@ def topic_evidence(pid,t):
         actual=next((s for s in focus_terms if hits(chosen,s)),focus_terms[0])
         excerpt=group_excerpt if groups and not present else snippet(chosen,actual)
     else:excerpt='Page title/heading: '+title_headings
-    return {'topic':t['id'],'terms':focus_terms,'titleMatch':title_match,'headingMatch':heading_match,'strong':occurrences>=3 and len(support)>=2,'occurrences':occurrences,'paragraphs':len(support),'path':evidence_sources[pid],'excerpt':display_excerpt(excerpt),'sourceContext':'Archived discussion, potentially including AI replies and quoted material; not a verified factual assertion.' if p['kind']=='Conversation record' else 'Published page text; the comparison does not establish the claim.'}
+    return {'topic':t['id'],'terms':focus_terms,'titleMatch':title_match,'headingMatch':heading_match,'strong':occurrences>=3 and len(support)>=2,'occurrences':occurrences,'paragraphs':len(support),'path':evidence_sources[pid],'excerpt':display_excerpt(excerpt),'sourceContext':'Archived discussion, potentially including AI replies and quoted material; not a verified factual assertion.' if p['kind']=='Conversation record' else "Attributed source discussion; quotations record the author's proposals, not independent verification." if p['kind']=='Source record' else 'Published page text; the comparison does not establish the claim.'}
 
 matches={pid:{} for pid in registry}; by_topic=defaultdict(list)
 for pid in registry:

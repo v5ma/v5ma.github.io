@@ -20,6 +20,24 @@ function normalizeBibliography(source) {
   return source.slice(0, start) + source.slice(start).replace(/^\[(\d+)\]\s+/gm, '$1. ');
 }
 
+function renderSourceRecord(renderer, source) {
+  const quotations = [];
+  const prepared = source.replace(/^> (.+)$/gm, (_, text) => {
+    const token = 'BRH_SOURCE_QUOTE_' + quotations.length + '_TOKEN';
+    if (source.includes(token)) throw Error('Reserved source quotation marker in the source record.');
+    quotations.push({token, text});
+    return '\n' + token + '\n';
+  });
+  const rendered = renderer.render(normalizeBibliography(prepared));
+  for (const {token, text} of quotations) {
+    const marker = '<p>' + token + '</p>';
+    if (!rendered.html.includes(marker)) throw Error('Source quotation did not render as a separate paragraph.');
+    rendered.html = rendered.html.replace(marker, () => '<blockquote class="source-quotation"><p>' + esc(text) + '</p></blockquote>');
+    for (const section of rendered.sections) section.text = section.text.split(token).join(text);
+  }
+  return rendered;
+}
+
 function plainText(value) {
   return value
     .replace(/\[\[([^\]|]+)(?:\|([^\]]+))?\]\]/g, (_, target, label) => label || target)
@@ -30,7 +48,7 @@ function plainText(value) {
 
 function groupPages(pages) {
   const groups = [];
-  for (const page of pages.filter(p => p.slug !== HUB)) {
+  for (const page of pages.filter(p => p.kind === 'study')) {
     let group = groups.find(g => g.label === page.group);
     if (!group) {
       const base = 'series-group-' + slugify(page.group);
@@ -47,19 +65,27 @@ function groupPages(pages) {
 function prepare() {
   const manifestRaw = fs.readFileSync(path.join(ROOT, 'manifest.json'), 'utf8');
   const cfg = JSON.parse(manifestRaw);
-  if (!Array.isArray(cfg.pages) || cfg.pages.length !== 17) throw Error('This edition must contain exactly 17 substantive studies.');
+  if (!Array.isArray(cfg.pages) || cfg.pages.length !== 18) throw Error('This edition must contain an overview, 16 studies, and one source record.');
   if (!/^\d{4}-\d{2}-\d{2}$/.test(cfg.publicationDate || '')) throw Error('A publicationDate in YYYY-MM-DD form is required.');
-  const pages = cfg.pages.map(p => ({...p, navLabel: p.navLabel || p.title, group: p.group || 'Connected studies'}));
+  const pages = cfg.pages.map(p => ({...p, kind: p.kind || (p.slug === HUB ? 'overview' : 'study'), navLabel: p.navLabel || p.title, group: p.group || 'Connected studies'}));
   const newPages = new Set(pages.map(p => p.slug));
-  if (newPages.size !== pages.length || !newPages.has(HUB)) throw Error('Study slugs must be unique and include the Big Religious History hub.');
+  if (newPages.size !== pages.length || !newPages.has(HUB)) throw Error('Page slugs must be unique and include the Big Religious History hub.');
+  if (pages.filter(p => p.kind === 'overview').length !== 1 || pages.find(p => p.slug === HUB).kind !== 'overview'
+      || pages.filter(p => p.kind === 'study').length !== 16 || pages.filter(p => p.kind === 'source').length !== 1) {
+    throw Error('The overview, 16 studies, and source record must retain distinct page kinds.');
+  }
   for (const p of pages) {
-    if (!/^[a-z0-9-]+$/.test(p.slug)) throw Error('Unsafe study slug: ' + p.slug);
-    if (typeof p.title !== 'string' || !p.title || typeof p.summary !== 'string') throw Error('Each study needs a title and summary: ' + p.slug);
+    if (!/^[a-z0-9-]+$/.test(p.slug)) throw Error('Unsafe page slug: ' + p.slug);
+    if (typeof p.title !== 'string' || !p.title || typeof p.summary !== 'string') throw Error('Each page needs a title and summary: ' + p.slug);
     if (typeof p.source !== 'string' || !/^sources\/[a-z0-9-]+\.md$/.test(p.source)) throw Error('Unsafe source path: ' + p.source);
-    if (typeof p.group !== 'string' || typeof p.navLabel !== 'string') throw Error('Study group and navigation label must be strings: ' + p.slug);
+    if (typeof p.group !== 'string' || typeof p.navLabel !== 'string') throw Error('Page group and navigation label must be strings: ' + p.slug);
+    if (p.output && p.output !== pageHref(p.slug)) throw Error('Unexpected output path: ' + p.output);
   }
   const known = new Set(JSON.parse(fs.readFileSync(path.join(WIKI, 'data/page-index.json'), 'utf8')).map(p => p.slug));
   const groups = groupPages(pages);
+  const sourcePages = pages.filter(p => p.kind === 'source');
+  const studyCount = pages.filter(p => p.kind === 'study').length;
+  const sourceRecordRegister = fs.readFileSync(path.join(ROOT, 'source-discussion.json'), 'utf8');
   const docs = [];
   const outputs = {};
   const search = [];
@@ -72,19 +98,20 @@ function prepare() {
     const title = source.match(/^# (.+)$/m)?.[1];
     if (title !== p.title) throw Error('Source title does not match manifest for ' + p.slug + ': ' + title);
     const renderer = createRenderer(known, newPages);
-    const rendered = renderer.render(normalizeBibliography(source));
+    const rendered = p.kind === 'source' ? renderSourceRecord(renderer, source) : renderer.render(normalizeBibliography(source));
     rendered.html = rendered.html.replace(/href="(?:\.\/)?big-religious-history\.html([#?][^"]*)?"/g, (_, suffix) => 'href="index.html' + (suffix || '') + '"');
     for (const target of renderer.wikilinks) allWikilinks.add(target);
     const words = plainText(source).split(/\s+/).filter(Boolean).length;
     docs.push({...p, rendered, words, readMinutes: Math.max(1, Math.ceil(words / 220)), sourceSha256: hash(raw), sourceBytes: Buffer.byteLength(raw)});
     for (const section of rendered.sections) {
-      search.push({title: p.title, kind: p.slug, group: p.group, heading: plainText(section.heading), url: pageHref(p.slug) + '#' + section.anchor, text: plainText(section.text)});
+      search.push({title: p.title, kind: p.slug, pageKind: p.kind, group: p.group, heading: plainText(section.heading), url: pageHref(p.slug) + '#' + section.anchor, text: plainText(section.text)});
     }
   }
 
   const nav = current => '<nav class="series-nav" aria-label="Big Religious History navigation">'
     + link('Overview', 'index.html', current.slug === HUB ? ' aria-current="page"' : '')
     + groups.map(group => link(group.label, 'index.html#' + group.id, current.group === group.label && current.slug !== HUB ? ' class="active-group"' : '')).join('')
+    + link('Source record', 'index.html#series-source-records', current.kind === 'source' ? ' class="active-group"' : '')
     + link('Search', 'index.html#series-search') + '</nav>';
 
   const cards = '<section class="reading-paths" id="series-reading-paths" aria-labelledby="reading-paths-title">'
@@ -97,45 +124,62 @@ function prepare() {
         return '<article class="card"><h4>' + link(doc.title, pageHref(doc.slug)) + '</h4><p>' + esc(doc.summary) + '</p><p class="meta">' + doc.readMinutes + ' minute read</p></article>';
       }).join('') + '</div></section>').join('') + '</section>';
 
-  const searchUI = '<section class="search" id="series-search" aria-labelledby="search-title"><h2 id="search-title">Search all 17 studies</h2>'
+  const sourceCards = '<section class="reading-paths" id="series-source-records" aria-labelledby="source-records-title">'
+    + '<h2 id="source-records-title">Source record</h2>'
+    + '<p class="section-intro">Read selected words from the discussion behind these studies, with attribution and separate editorial context.</p><div class="cards">'
+    + sourcePages.map(p => {
+      const doc = docs.find(d => d.slug === p.slug);
+      return '<article class="card"><h3>' + link(doc.title, pageHref(doc.slug)) + '</h3><p>' + esc(doc.summary) + '</p><p class="meta">Source record / ' + doc.readMinutes + ' minute read</p></article>';
+    }).join('') + '</div></section>';
+
+  const searchUI = '<section class="search" id="series-search" aria-labelledby="search-title"><h2 id="search-title">Search all ' + pages.length + ' pages</h2>'
     + '<form id="search-form" role="search"><div class="query-field"><label for="query">Search words</label>'
     + '<input type="search" id="query" name="q" placeholder="Eden, greater works, or Teacher of Righteousness" autocomplete="off" aria-describedby="search-help"></div>'
-    + '<div class="scope-field"><label for="scope">Study</label><select id="scope" name="study"><option value="">All studies</option>'
+    + '<div class="scope-field"><label for="scope">Page</label><select id="scope" name="study"><option value="">All pages</option>'
     + '<option value="' + HUB + '">' + esc(hubPage.navLabel) + '</option>'
     + groups.map(group => '<optgroup label="' + esc(group.label) + '">' + group.pages.map(p => '<option value="' + p.slug + '">' + esc(p.navLabel) + '</option>').join('') + '</optgroup>').join('')
+    + '<optgroup label="Source record">' + sourcePages.map(p => '<option value="' + p.slug + '">' + esc(p.navLabel) + '</option>').join('') + '</optgroup>'
     + '</select></div><button type="submit">Search</button><button type="button" id="reset" class="secondary">Clear</button></form>'
     + '<p id="search-help" class="meta">Search covers the full text of every section. All entered words must match; the words can appear in any order.</p>'
     + '<p id="search-status" role="status" aria-live="polite">Enter words to search this collection.</p><div id="search-results"></div>'
     + '<button type="button" id="more-results" class="secondary" hidden>Show more results</button>'
-    + '<noscript><p>Search requires JavaScript. All articles remain available through the reading paths above.</p></noscript></section>';
+    + '<noscript><p>Search requires JavaScript. All pages remain available through the links above.</p></noscript></section>';
 
   function shell(doc, body) {
     return '<!doctype html>\n<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">'
       + '<meta name="description" content="' + esc(doc.summary) + '"><title>' + esc(doc.title) + ' | Theology Wiki</title>'
-      + '<link rel="stylesheet" href="series.css"></head><body><a class="skip" href="#main">Skip to content</a>'
-      + '<header class="site-header"><div class="header-inner"><p class="eyebrow">THEOLOGY WIKI / BIG RELIGIOUS HISTORY</p>'
+      + (doc.kind === 'source' ? '<meta name="theology-page-kind" content="source">' : '')
+      + '<link rel="stylesheet" href="series.css"></head><body data-page-kind="' + doc.kind + '"><a class="skip" href="#main">Skip to content</a>'
+      + '<header class="site-header"><div class="header-inner"><p class="eyebrow">THEOLOGY WIKI / BIG RELIGIOUS HISTORY' + (doc.kind === 'source' ? ' / SOURCE RECORD' : '') + '</p>'
       + '<nav class="wiki-nav" aria-label="Theology Wiki navigation">' + link('Theology Wiki', '../san-reader.html?page=home') + link('All topics', '../discover/index.html') + '</nav>'
       + '<h1>' + esc(doc.title) + '</h1><p class="lede">' + esc(doc.summary) + '</p>' + nav(doc) + '</div></header>'
       + '<main id="main">' + body + '</main>'
-      + '<footer><p>Developed from Micah Blumberg\'s arguments with AI assistance. Primary texts, historical interpretation, and contemporary ethical proposals are identified in the studies.</p>'
+      + '<footer><p>' + (doc.kind === 'source'
+        ? 'Selected quotations from Micah Blumberg\'s source discussion, with editorial framing and links to the developed studies.'
+        : 'Developed from Micah Blumberg\'s arguments with AI assistance. Primary texts, historical interpretation, and contemporary ethical proposals are identified in the studies.') + '</p>'
       + '<p>' + link('Big Religious History', 'index.html') + ' <span aria-hidden="true">/</span> ' + link('Theology Wiki', '../san-reader.html?page=home') + '</p></footer>'
       + (doc.slug === HUB ? '<script src="search-data.js"></script><script src="search.js"></script>' : '') + '</body></html>\n';
   }
 
-  docs.forEach((doc, index) => {
+  const studySequence = docs.filter(doc => doc.kind !== 'source');
+  docs.forEach(doc => {
     const isHub = doc.slug === HUB;
+    const isSource = doc.kind === 'source';
+    const index = studySequence.indexOf(doc);
     const headings = doc.rendered.headings.filter(h => h.level === 2);
-    const toc = headings.length ? '<details class="contents"' + (isHub ? '' : ' open') + '><summary>In this study</summary><ol>'
+    const toc = headings.length ? '<details class="contents"' + (isHub ? '' : ' open') + '><summary>' + (isSource ? 'In this source record' : 'In this study') + '</summary><ol>'
       + headings.map(h => '<li>' + link(plainText(h.title), '#' + h.id) + '</li>').join('') + '</ol></details>' : '';
-    const previous = index > 0 ? docs[index - 1] : null;
-    const next = index + 1 < docs.length ? docs[index + 1] : null;
-    const sequence = '<nav class="sequence" aria-label="Continue reading">'
+    const previous = index > 0 ? studySequence[index - 1] : null;
+    const next = index >= 0 && index + 1 < studySequence.length ? studySequence[index + 1] : null;
+    const sequence = isSource ? '<nav class="sequence" aria-label="Continue reading">' + link('Read the connected studies', 'index.html#series-reading-paths') + link('Return to the overview', 'index.html') + '</nav>'
+      : '<nav class="sequence" aria-label="Continue reading">'
       + (previous ? link('Previous: ' + previous.navLabel, pageHref(previous.slug)) : link('Browse the studies', 'index.html#series-reading-paths'))
       + (next ? link('Next: ' + next.navLabel, pageHref(next.slug)) : link('Return to the overview', 'index.html')) + '</nav>';
     const intro = '<p class="edition"><time datetime="' + cfg.publicationDate + '">' + cfg.publicationDate + '</time> <span aria-hidden="true">/</span> '
-      + doc.readMinutes + ' minute read <span aria-hidden="true">/</span> ' + link('Source text', doc.source) + '</p>';
-    const hubLinks = isHub ? '<nav class="hub-shortcuts" aria-label="Choose how to read">' + link('Browse 16 connected studies', '#series-reading-paths') + link('Search every section', '#series-search') + '</nav>' : '';
-    outputs[pageHref(doc.slug)] = shell(doc, intro + hubLinks + toc + '<article class="prose">' + doc.rendered.html + '</article>' + (isHub ? cards + searchUI : sequence));
+      + doc.readMinutes + ' minute read <span aria-hidden="true">/</span> ' + link('Source text', doc.source)
+      + (isSource ? ' <span aria-hidden="true">/</span> ' + link('Excerpt register', 'source-discussion.json') : '') + '</p>';
+    const hubLinks = isHub ? '<nav class="hub-shortcuts" aria-label="Choose how to read">' + link('Browse ' + studyCount + ' connected studies', '#series-reading-paths') + link('Read the source discussion', '#series-source-records') + link('Search every section', '#series-search') + '</nav>' : '';
+    outputs[pageHref(doc.slug)] = shell(doc, intro + hubLinks + toc + '<article class="prose">' + doc.rendered.html + '</article>' + (isHub ? cards + sourceCards + searchUI : sequence));
   });
 
   outputs['search-index.json'] = JSON.stringify(search, null, 2) + '\n';
@@ -144,12 +188,16 @@ function prepare() {
     schema: 1,
     date: cfg.publicationDate,
     pages: docs.length,
+    studies: studyCount,
+    overviews: 1,
+    sourceRecords: sourcePages.length,
     hub: 'index.html',
     searchSections: search.length,
     manifestSha256: hash(manifestRaw),
+    sourceRecordRegister: {path: 'source-discussion.json', sha256: hash(sourceRecordRegister), bytes: Buffer.byteLength(sourceRecordRegister)},
     wikilinks: [...allWikilinks].sort(),
     groups: groups.map(group => ({label: group.label, anchor: group.id, pages: group.pages.map(p => p.slug)})),
-    docs: docs.map(doc => ({slug: doc.slug, title: doc.title, group: doc.group, source: doc.source, output: pageHref(doc.slug), sourceSha256: doc.sourceSha256, sourceBytes: doc.sourceBytes, words: doc.words, readMinutes: doc.readMinutes, sections: doc.rendered.sections.length, renderedSha256: hash(outputs[pageHref(doc.slug)])})),
+    docs: docs.map(doc => ({slug: doc.slug, title: doc.title, kind: doc.kind, group: doc.group, source: doc.source, output: pageHref(doc.slug), sourceSha256: doc.sourceSha256, sourceBytes: doc.sourceBytes, words: doc.words, readMinutes: doc.readMinutes, sections: doc.rendered.sections.length, renderedSha256: hash(outputs[pageHref(doc.slug)])})),
     assets: ['series.css', 'search.js'].map(name => ({path: name, sha256: hash(fs.readFileSync(path.join(ROOT, name)))})),
     outputs: Object.entries(outputs).map(([name, value]) => ({path: name, bytes: Buffer.byteLength(value), sha256: hash(value)}))
   }, null, 2) + '\n';
@@ -171,4 +219,4 @@ function build(check = false) {
 }
 
 if (require.main === module) console.log(JSON.stringify(build(process.argv.includes('--check')), null, 2));
-module.exports = {build, prepare, pageHref, normalizeBibliography};
+module.exports = {build, prepare, pageHref, normalizeBibliography, renderSourceRecord};

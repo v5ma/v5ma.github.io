@@ -1,6 +1,6 @@
 # Greater Works and Moral Fruit: How a Teaching Continues Through Its Followers
 
-My proposal is that the morally constructive actions of Christians across the centuries give us a concrete reason to take Jesus' ethical teaching seriously. A teaching can continue to heal through people who learn from it, organize around it, and carry its demands into circumstances its first audience never encountered. In that sense, the promise of greater works can become visible in the accumulated work of care, emancipation, reconciliation, and resistance to injustice.
+My proposal is that the morally constructive actions of Christians across the centuries give us a concrete reason to take Jesus' ethical teaching seriously. A teaching can continue to heal through people who learn from it, organize around it, and carry its demands into circumstances its first audience never encountered. In that sense, the accumulated work of care, emancipation, reconciliation, and resistance to injustice constitutes an already begun fulfillment of the promise of greater works.
 
 This is an argument about the practical and moral worth of a tradition. Its strongest evidence connects a particular teaching to a particular action and examines what that action did for people. The question is how an inherited example becomes an effective capacity for good.
 
@@ -57,6 +57,14 @@ The [[eden-childhood-and-responsibility|Eden and childhood interpretation]] foll
 The wiki's [Christic Self-Formation Theory](../san-reader.html?page=christ-as-an-inner-model) asks how an inward example can shape judgment. [Apocalyptic Repair Theology](../san-reader.html?page=apocalyptic-repair-theology) asks how care can acquire an enduring practical form. Their connection is especially clear here: a person's admiration must become conduct, and conduct must become reliable enough for other people to depend on it.
 
 The promise can therefore be read as a task still open to its hearers. Institutions that heal, communities that correct their own injustice, and leaders who extend protection beyond their own supporters can continue the work. [[collective-moral-compass|A Collective Moral Compass]] develops that possibility as a proposal for public responsibility across traditions and governments.
+
+## (8) The greater-works promise has already begun to be fulfilled
+
+On this ethical interpretation, the historical acts examined above give the promise a realized expression. A teaching has moved beyond the people its first teacher could personally reach and helped motivate organized care, opposition to enslavement, and collective resistance to injustice. Those actions give the argument its substance: the teaching's moral direction becomes effective through the judgment, courage, and cooperation of later people.
+
+Micah Blumberg's conclusion is that Jesus was right in this sense. Followers have been able to extend the reach and durability of the good that Jesus commended, and their achievements can be understood as a fulfillment already underway. The [source discussion](eden-childhood-and-greater-works-source-discussion.html) preserves the author's original formulation. The conclusion concerns the ethical worth of the teachings and this interpretation of the promise; individual claims about miracles, authorship, or the authority of a canon retain the distinct questions identified in section 6.
+
+An already begun fulfillment also creates a responsibility for continuation. Each generation can inherit useful practices, correct their failures, and make care available to people its predecessors did not adequately serve. The moral achievement grows when more people acquire the ability to sustain it. This joins the personal and collective development explored in [Eden and Apocalypse in a Life and a Civilization](big-religious-history.html#eden-and-apocalypse-in-a-life-and-a-civilization): people who learn responsibility can help a society preserve it. The promise becomes both an interpretation of what has happened and an invitation to carry that work further.
 
 ## Sources and access notes
 

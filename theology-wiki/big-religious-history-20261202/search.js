@@ -76,7 +76,7 @@
       article.className = 'result';
       const meta = document.createElement('p');
       meta.className = 'meta';
-      meta.textContent = row.title;
+      meta.textContent = (row.pageKind === 'source' ? 'Source record / ' : '') + row.title;
       const heading = document.createElement('h3');
       const anchor = document.createElement('a');
       anchor.href = row.url;
@@ -90,7 +90,7 @@
     shown = end;
     more.hidden = shown >= matches.length;
     status.textContent = matches.length === 0
-      ? 'No sections match these words. Try fewer words or choose all studies.'
+      ? 'No sections match these words. Try fewer words or choose all pages.'
       : matches.length + ' matching section' + (matches.length === 1 ? '' : 's') + (shown < matches.length ? '. Showing ' + shown + '.' : '.');
   }
 

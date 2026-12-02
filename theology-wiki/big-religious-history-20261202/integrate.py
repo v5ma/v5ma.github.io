@@ -54,6 +54,7 @@ K = new("kingdom-practice-and-resurrection-belief")
 S = new("jesus-scripture-and-coming-son-of-man")
 H = new("historical-memory-without-central-archive")
 T = new("historical-jesus-criticism-and-teacher-hypothesis")
+Q = new("eden-childhood-and-greater-works-source-discussion")
 
 # The original six-page Eden proposal: ten internal and fourteen existing-page pairs.
 for target, why in [
@@ -178,6 +179,28 @@ for target,why in [
     (N,"The two studies distinguish historical judgments about a founder and sources from ethical judgments about what readers should preserve.")
 ]:connect(T,target,why)
 
+# The selected source discussion preserves the proposals behind the developed studies.
+for target,why in [
+    (B,"The attributed source discussion records the proposals that the overview connects across personal development, religious history, and shared moral responsibility."),
+    (E,"The source discussion preserves the author's original account of Eden as a transition from protected childhood into practical responsibility."),
+    (A,"The source discussion records the regional Gobekli Tepe conjecture, while the developed study examines the archaeological setting and the interpretation separately."),
+    (F,"The original garden-to-worker proposal supplies the personal and agricultural comparison developed in the garden-to-field study."),
+    (I,"The source discussion preserves the animal-picture analogy and the claim that people might cherish the story because it reflects a transition in their own lives."),
+    (M,"The source discussion's proposal for interconnected regional history supplies the question developed through Adam and Eve's Mesopotamian comparisons."),
+    (O,"The author's language of innocence, knowledge, and responsibility supplies the developmental question extended into the study of Eden and original sin."),
+    (P,"The original proposal explicitly connects a personal Eden transition with a later personal experience of apocalypse and changed understanding."),
+    (R,"The source discussion calls for Sumerian, Akkadian, and Babylonian traditions to be considered together within an interconnected religious history."),
+    (D,"The proposal to include the Indus world in Big Religious History is preserved in the source discussion and developed through this regional inquiry."),
+    (C,"The source discussion records the author's promise of sustaining moral leadership worldwide, which the study develops into an achievable goal of institutional responsibility."),
+    (G,"The source discussion preserves the author's affirmative claim that historical Christian care and reform can fulfill Jesus' greater-works promise in an ethical sense."),
+    (N,"The original proposal to evaluate canonical and noncanonical texts individually supplies the starting point for the canon-and-conscience argument."),
+    (K,"The source discussion records the proposal that kingdom participation can be considered through Jesus' teachings without requiring one literal account of resurrection."),
+    (S,"The original proposal about Jesus' scriptural understanding and the coming Son of Man is preserved beside the study's close comparison of the relevant passages."),
+    (H,"The source discussion records the proposed effects of conflict and dispersed historical memory, which the developed study examines as a possible transmission mechanism."),
+    (T,"The source discussion preserves the author's same-founder Teacher of Righteousness conjecture, while the study develops its historical questions and competing interpretations."),
+    (old("research-method"),"The attributed source record makes original user proposals and later editorial development separately inspectable, extending the wiki's research method.")
+]:connect(Q,target,why)
+
 known = {"reader:" + slug for slug in reader_pages} | {"static:" + p for p in static_paths}
 for pair in relationships.values():
     assert pair["from"] in known, pair["from"]
@@ -207,13 +230,15 @@ write_json(WIKI / "discover/routes.json", new_routes + routes)
 
 latest = read_json(WIKI / "latest/manifest.json")
 hrefs = {"../"+EDITION+"/"+p["output"] for p in cfg["pages"]}
-latest["entries"] = [{"date":DATE,"kind":"New","title":p["title"],"href":"../"+EDITION+"/"+p["output"],"summary":p["summary"],"category":p["group"]} for p in cfg["pages"]] + [e for e in latest["entries"] if e["href"] not in hrefs]
+release_pages = sorted(cfg["pages"], key=lambda p: 0 if p.get("kind")=="source" else 1 if p.get("releaseKind")=="Updated" else 2)
+latest["entries"] = [{"date":DATE,"kind":p.get("releaseKind","New"),"title":p["title"],"href":"../"+EDITION+"/"+p["output"],"summary":p["summary"],"category":p["group"]} for p in release_pages] + [e for e in latest["entries"] if e["href"] not in hrefs]
 write_json(WIKI / "latest/manifest.json", latest)
 
 subprocess.run(["node", str(HERE / "entrypoints.cjs")], check=True)
 
 new_ids = {new(p["slug"]) for p in cfg["pages"]}
 existing = sorted({endpoint for pair in register["relationships"] for endpoint in (pair["from"],pair["to"]) if endpoint not in new_ids})
-report = {"schema":1,"date":DATE,"newSubstantivePages":len(cfg["pages"]),"existingPagesWithCuratedConnections":len(existing),"curatedReciprocalRelationships":len(relationships),"curatedDirectionalLinks":len(relationships)*2,"existingPages":existing,"readingRoutesAdded":len(new_routes),"sourceArchiveChanges":0}
+source_records = sum(p.get("kind")=="source" for p in cfg["pages"])
+report = {"schema":1,"date":DATE,"newSubstantivePages":len(cfg["pages"])-source_records,"sourceRecords":source_records,"editionPages":len(cfg["pages"]),"followup":{"baseRevision":cfg["followupBaseRevision"],"updatedSubstantivePages":sum(p.get("releaseKind")=="Updated" for p in cfg["pages"]),"newSourceRecords":source_records,"newCuratedReciprocalRelationships":18,"newCuratedDirectionalLinks":36},"existingPagesWithCuratedConnections":len(existing),"curatedReciprocalRelationships":len(relationships),"curatedDirectionalLinks":len(relationships)*2,"existingPages":existing,"readingRoutesAdded":len(new_routes),"sourceArchiveChanges":0}
 write_json(HERE/"integration-report.json",report)
 print(json.dumps({k:v for k,v in report.items() if k!="existingPages"},indent=2))

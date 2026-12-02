@@ -1,10 +1,18 @@
 {
   "schema": 1,
   "date": "2026-12-02",
-  "pages": 17,
+  "pages": 18,
+  "studies": 16,
+  "overviews": 1,
+  "sourceRecords": 1,
   "hub": "index.html",
-  "searchSections": 134,
-  "manifestSha256": "ef71331377f9d3c181a2cfe5f390595df6918e1207e8b32e46d896a89301e2b7",
+  "searchSections": 156,
+  "manifestSha256": "db951c79b971626abdf80a7fcc77092ba6da71d68c9c85a45d46bb9c82b9a46e",
+  "sourceRecordRegister": {
+    "path": "source-discussion.json",
+    "sha256": "8fd4ab73e25c7861478be94d7f019b3f8b766eaeae84202adc59f85e2dafa5ec",
+    "bytes": 16975
+  },
   "wikilinks": [
     "adam-eve-and-mesopotamian-traditions",
     "animals-images-and-sacred-education",
@@ -83,19 +91,21 @@
     {
       "slug": "big-religious-history",
       "title": "Big Religious History: Sacred Stories and Human Responsibility",
+      "kind": "overview",
       "group": "Guide",
       "source": "sources/big-religious-history.md",
       "output": "index.html",
-      "sourceSha256": "bb5f8e5d7b24de51fa55942d6cbbfa2142af2119595fd2e39a08740f12d3386a",
-      "sourceBytes": 10717,
-      "words": 1349,
-      "readMinutes": 7,
-      "sections": 8,
-      "renderedSha256": "a799f11d1b1be9a68f4a1a58fecb8759ed79f3db88c7c39e4d3148da051e4f86"
+      "sourceSha256": "7844e399c955ba98b826f54c702afd0854932a0cae58113decfca77cbd8dd347",
+      "sourceBytes": 16572,
+      "words": 2151,
+      "readMinutes": 10,
+      "sections": 10,
+      "renderedSha256": "ae42e9dcfa761e3d27e3ee3a42768b2b071525e9e176b944eebf936249458515"
     },
     {
       "slug": "eden-childhood-and-responsibility",
       "title": "Eden, Childhood, and the Birth of Responsibility",
+      "kind": "study",
       "group": "Eden and responsibility",
       "source": "sources/eden-childhood-and-responsibility.md",
       "output": "eden-childhood-and-responsibility.html",
@@ -104,11 +114,12 @@
       "words": 1097,
       "readMinutes": 5,
       "sections": 7,
-      "renderedSha256": "1f0099c1c0401264c5c98d0589ed8e9a61b90caec098bc564c6910d0e9a5fb69"
+      "renderedSha256": "85ba162a677e622339ef5088adc61de0519e32416168db7d3a0a896dd39df402"
     },
     {
       "slug": "gobekli-tepe-and-edens-neolithic-world",
       "title": "Gobekli Tepe, Eden's Rivers, and the Neolithic World",
+      "kind": "study",
       "group": "Eden and responsibility",
       "source": "sources/gobekli-tepe-and-edens-neolithic-world.md",
       "output": "gobekli-tepe-and-edens-neolithic-world.html",
@@ -117,11 +128,12 @@
       "words": 1066,
       "readMinutes": 5,
       "sections": 7,
-      "renderedSha256": "8a4a65556ed4bb12e6d8e56fa3e5451212bdadbb07db2bc1fef96f92c663eb85"
+      "renderedSha256": "3788a12a74f83914738426f808dc12f09262aa19a55266e62333b0d64c320dd4"
     },
     {
       "slug": "from-garden-to-field",
       "title": "From Garden to Field: Agriculture and the Burden of Work",
+      "kind": "study",
       "group": "Eden and responsibility",
       "source": "sources/from-garden-to-field.md",
       "output": "from-garden-to-field.html",
@@ -130,24 +142,26 @@
       "words": 1104,
       "readMinutes": 6,
       "sections": 7,
-      "renderedSha256": "7b36ebcd454ba13a4fdf071be627a388066471bc640a6649aaa1d8e4f768142c"
+      "renderedSha256": "61d6e3367c4bfc28494c6a9f3478a428b73a309052e550bfdadb814aa3606677"
     },
     {
       "slug": "animals-images-and-sacred-education",
       "title": "Before Writing: Animals, Images, and Sacred Education",
+      "kind": "study",
       "group": "Eden and responsibility",
       "source": "sources/animals-images-and-sacred-education.md",
       "output": "animals-images-and-sacred-education.html",
-      "sourceSha256": "c50efc630d8bb7845b9852b735ffd2d5220547a7a98c1d192e94613c6752b626",
-      "sourceBytes": 8471,
-      "words": 1194,
-      "readMinutes": 6,
-      "sections": 7,
-      "renderedSha256": "0cbc6e03e9339d64592833c0b0aaf9cb3be2efd510701304f557940c6fefe07d"
+      "sourceSha256": "4194a36133ce45e08f7df3c4815346693963e503d43cba27e31fe6372e6cff70",
+      "sourceBytes": 11231,
+      "words": 1594,
+      "readMinutes": 8,
+      "sections": 8,
+      "renderedSha256": "1a580ca8ed6d6bd086350013b68ce5f5b58cdac0224fb3c7bb269a95ca1be8ee"
     },
     {
       "slug": "adam-eve-and-mesopotamian-traditions",
       "title": "Adam and Eve in Mesopotamian Tradition",
+      "kind": "study",
       "group": "Eden and responsibility",
       "source": "sources/adam-eve-and-mesopotamian-traditions.md",
       "output": "adam-eve-and-mesopotamian-traditions.html",
@@ -156,11 +170,12 @@
       "words": 1225,
       "readMinutes": 6,
       "sections": 7,
-      "renderedSha256": "0261412f34e9681e6fe63bf18ebc3d06e1395df2ad2f7ba49a9ab5e890bac004"
+      "renderedSha256": "00b41764747d978cf20f04cfa1ce5d8f539289ec3b3b30b9749fc54db4586e23"
     },
     {
       "slug": "eden-childhood-knowledge-and-original-sin",
       "title": "Reading Eden: Childhood, Knowledge, and Original Sin",
+      "kind": "study",
       "group": "Eden and responsibility",
       "source": "sources/eden-childhood-knowledge-and-original-sin.md",
       "output": "eden-childhood-knowledge-and-original-sin.html",
@@ -169,11 +184,12 @@
       "words": 1194,
       "readMinutes": 6,
       "sections": 7,
-      "renderedSha256": "9f7d82cfee3aa2d741a95ef84e2b2d99d98fe868839dac0ee30d96b6b2821775"
+      "renderedSha256": "b250a9a50611b5c54848e3ca7e46ce8a6b1b9d79fedbb11f52dd153682a58d11"
     },
     {
       "slug": "mesopotamian-religion-and-human-responsibility",
       "title": "Mesopotamian Religion: Cities, Gods, and Human Responsibility",
+      "kind": "study",
       "group": "An interconnected world",
       "source": "sources/mesopotamian-religion-and-human-responsibility.md",
       "output": "mesopotamian-religion-and-human-responsibility.html",
@@ -182,11 +198,12 @@
       "words": 1250,
       "readMinutes": 6,
       "sections": 8,
-      "renderedSha256": "caeebb2e989c8acbf64aaab0107b2f371176ff52b3a9106e9b9c75a927a18768"
+      "renderedSha256": "82d5d23d14948165ffe0b1dbd055de291226ed8a97690d84f3ffb92579963596"
     },
     {
       "slug": "indus-world-and-its-neighbors",
       "title": "The Indus World and Its Neighbors",
+      "kind": "study",
       "group": "An interconnected world",
       "source": "sources/indus-world-and-its-neighbors.md",
       "output": "indus-world-and-its-neighbors.html",
@@ -195,11 +212,12 @@
       "words": 1207,
       "readMinutes": 6,
       "sections": 8,
-      "renderedSha256": "d7858a53c4c64763864bac6394a043a18167b084ec3a006136a5137acbe36dc6"
+      "renderedSha256": "6f83d456fa849752db315ab2bebd8bc589dd84b398e4d4a418e29a3ed321fa08"
     },
     {
       "slug": "personal-apocalypse-and-spiritual-transformation",
       "title": "Personal Apocalypse and Spiritual Transformation",
+      "kind": "study",
       "group": "Awakening and moral life",
       "source": "sources/personal-apocalypse-and-spiritual-transformation.md",
       "output": "personal-apocalypse-and-spiritual-transformation.html",
@@ -208,37 +226,40 @@
       "words": 1269,
       "readMinutes": 6,
       "sections": 8,
-      "renderedSha256": "33ed52acacb274c27cc4c2e83d842b64ef4dd7c4b1b578d076943e0e908b5f72"
+      "renderedSha256": "f718d689e09c46ea0e840f83413ecdbc5e280fb3f0d2809f1ae639613eef058f"
     },
     {
       "slug": "collective-moral-compass",
       "title": "A Collective Moral Compass",
+      "kind": "study",
       "group": "Awakening and moral life",
       "source": "sources/collective-moral-compass.md",
       "output": "collective-moral-compass.html",
-      "sourceSha256": "117c21c969db5c717836551187d74a9ea8d2f8f5b23768e30c4268bb7e9667c1",
-      "sourceBytes": 9612,
-      "words": 1281,
-      "readMinutes": 6,
+      "sourceSha256": "d50dc5db17387a293579c2d32de6121b8b322687eede6e37d5f65cc18ffa0d8d",
+      "sourceBytes": 11530,
+      "words": 1534,
+      "readMinutes": 7,
       "sections": 9,
-      "renderedSha256": "b7c54d533c1531c28e4d84cc9dd97ad26ec2701e3ff87ca118c984546a9fab43"
+      "renderedSha256": "8f0049fc9b6df7cbe67720c52b12b95f7a9b6071722e22bcaba66c10b1e6788f"
     },
     {
       "slug": "greater-works-and-moral-fruit",
       "title": "Greater Works and Moral Fruit: How a Teaching Continues Through Its Followers",
+      "kind": "study",
       "group": "Christianity and ethical renewal",
       "source": "sources/greater-works-and-moral-fruit.md",
       "output": "greater-works-and-moral-fruit.html",
-      "sourceSha256": "901a3d0d3b4ea175c8e90f3e6408d7c39776ef91fac2fce28a3269e3a110421c",
-      "sourceBytes": 10331,
-      "words": 1417,
-      "readMinutes": 7,
-      "sections": 9,
-      "renderedSha256": "ecb25c78c367d678ad1e1cb50639825bd3494198321d1f086acd5a398e9f737d"
+      "sourceSha256": "17311c65ae615f21341ea374c805637db12147e3c6a2e2b4f6c93cc54db803b9",
+      "sourceBytes": 12135,
+      "words": 1663,
+      "readMinutes": 8,
+      "sections": 10,
+      "renderedSha256": "c083cb57a36cb22ffa1df24f9029f641853bf7193d0027e125f4f80da2a91c11"
     },
     {
       "slug": "canon-conscience-and-revising-christianity",
       "title": "Canon, Conscience, and Revising Christianity",
+      "kind": "study",
       "group": "Christianity and ethical renewal",
       "source": "sources/canon-conscience-and-revising-christianity.md",
       "output": "canon-conscience-and-revising-christianity.html",
@@ -247,11 +268,12 @@
       "words": 1471,
       "readMinutes": 7,
       "sections": 10,
-      "renderedSha256": "94670538662c1e8936615cd1b6659de01b3677baa83f2fa3c2d67595dadd5c41"
+      "renderedSha256": "e86956087e0dcd0abe59624e18c2e34559e3f43017274a01cd47925d16eabc84"
     },
     {
       "slug": "kingdom-practice-and-resurrection-belief",
       "title": "Kingdom Practice and Resurrection Belief",
+      "kind": "study",
       "group": "Christianity and ethical renewal",
       "source": "sources/kingdom-practice-and-resurrection-belief.md",
       "output": "kingdom-practice-and-resurrection-belief.html",
@@ -260,11 +282,12 @@
       "words": 1501,
       "readMinutes": 7,
       "sections": 9,
-      "renderedSha256": "d9b6f5a6be59e75e476a20fec4589f520a6326f524aa19288dab9c0ff81f2c3f"
+      "renderedSha256": "431798fa3e44784c8f36db17ddfeab17e804b63ae729ce8164d5a451fc45f12b"
     },
     {
       "slug": "jesus-scripture-and-coming-son-of-man",
       "title": "Jesus, Scripture, and the Coming Son of Man",
+      "kind": "study",
       "group": "Historical origins and memory",
       "source": "sources/jesus-scripture-and-coming-son-of-man.md",
       "output": "jesus-scripture-and-coming-son-of-man.html",
@@ -273,11 +296,12 @@
       "words": 1342,
       "readMinutes": 7,
       "sections": 7,
-      "renderedSha256": "01370324294475a8060a95d0112a38c5b21f6a55e327ba833be44342c889e0db"
+      "renderedSha256": "087715fb8f7a4bc346a8e071bf067b6de5827a5af9f5698e7a38473bda87e519"
     },
     {
       "slug": "historical-memory-without-central-archive",
       "title": "Historical Memory Without a Central Archive",
+      "kind": "study",
       "group": "Historical origins and memory",
       "source": "sources/historical-memory-without-central-archive.md",
       "output": "historical-memory-without-central-archive.html",
@@ -286,11 +310,12 @@
       "words": 1391,
       "readMinutes": 7,
       "sections": 8,
-      "renderedSha256": "b2c5f1c89f06989f6b0d2730cd1af64582a06df224c3aa496f62692f02a25154"
+      "renderedSha256": "933805f5169bdd175e2b5c27ae9e5fd5461e01b311e8b2bcbeaa68b6d1e43232"
     },
     {
       "slug": "historical-jesus-criticism-and-teacher-hypothesis",
       "title": "Historical Jesus Criticism and the Teacher Hypothesis",
+      "kind": "study",
       "group": "Historical origins and memory",
       "source": "sources/historical-jesus-criticism-and-teacher-hypothesis.md",
       "output": "historical-jesus-criticism-and-teacher-hypothesis.html",
@@ -299,114 +324,133 @@
       "words": 1423,
       "readMinutes": 7,
       "sections": 8,
-      "renderedSha256": "c490c8739bd12601e97c66280d1ed0bd884f9a593b2d691886c0e58598a1e66d"
+      "renderedSha256": "3687cc055d5a35afc7a2011bf920cccbb004edff0b07a2c1781189780c6f1a0b"
+    },
+    {
+      "slug": "eden-childhood-and-greater-works-source-discussion",
+      "title": "Eden, Childhood, and Greater Works: Source Discussion",
+      "kind": "source",
+      "group": "Source record",
+      "source": "sources/eden-childhood-and-greater-works-source-discussion.md",
+      "output": "eden-childhood-and-greater-works-source-discussion.html",
+      "sourceSha256": "d43ee0d806c95679f8757af9cfa2f23ab935cd21424c4d00bfc5dc8f9a6b6903",
+      "sourceBytes": 17181,
+      "words": 2453,
+      "readMinutes": 12,
+      "sections": 18,
+      "renderedSha256": "2746eb103c2ad8be8b5d31a57c7af00e3a5346a75fdfbfdf295473759c1ff7ec"
     }
   ],
   "assets": [
     {
       "path": "series.css",
-      "sha256": "4999ff28b0192003bd5d448359194b3283007579f158d606c5fe0d720549da21"
+      "sha256": "0b3b159182ca0e0669f434d0c7a34878b62ae48470503b8a16207b0fc401af21"
     },
     {
       "path": "search.js",
-      "sha256": "bbac13f74f5a47c79ead3dbd85806fc0ae51c1741bb7fe5a1a70e1f1a25f4259"
+      "sha256": "3aff087bec30645c33ae01d45722bdc8e144b887690566882418412cefddbbc3"
     }
   ],
   "outputs": [
     {
       "path": "index.html",
-      "bytes": 24418,
-      "sha256": "a799f11d1b1be9a68f4a1a58fecb8759ed79f3db88c7c39e4d3148da051e4f86"
+      "bytes": 31815,
+      "sha256": "ae42e9dcfa761e3d27e3ee3a42768b2b071525e9e176b944eebf936249458515"
     },
     {
       "path": "eden-childhood-and-responsibility.html",
-      "bytes": 11627,
-      "sha256": "1f0099c1c0401264c5c98d0589ed8e9a61b90caec098bc564c6910d0e9a5fb69"
+      "bytes": 11710,
+      "sha256": "85ba162a677e622339ef5088adc61de0519e32416168db7d3a0a896dd39df402"
     },
     {
       "path": "gobekli-tepe-and-edens-neolithic-world.html",
-      "bytes": 11448,
-      "sha256": "8a4a65556ed4bb12e6d8e56fa3e5451212bdadbb07db2bc1fef96f92c663eb85"
+      "bytes": 11531,
+      "sha256": "3788a12a74f83914738426f808dc12f09262aa19a55266e62333b0d64c320dd4"
     },
     {
       "path": "from-garden-to-field.html",
-      "bytes": 11734,
-      "sha256": "7b36ebcd454ba13a4fdf071be627a388066471bc640a6649aaa1d8e4f768142c"
+      "bytes": 11817,
+      "sha256": "61d6e3367c4bfc28494c6a9f3478a428b73a309052e550bfdadb814aa3606677"
     },
     {
       "path": "animals-images-and-sacred-education.html",
-      "bytes": 12300,
-      "sha256": "0cbc6e03e9339d64592833c0b0aaf9cb3be2efd510701304f557940c6fefe07d"
+      "bytes": 15444,
+      "sha256": "1a580ca8ed6d6bd086350013b68ce5f5b58cdac0224fb3c7bb269a95ca1be8ee"
     },
     {
       "path": "adam-eve-and-mesopotamian-traditions.html",
-      "bytes": 12901,
-      "sha256": "0261412f34e9681e6fe63bf18ebc3d06e1395df2ad2f7ba49a9ab5e890bac004"
+      "bytes": 12984,
+      "sha256": "00b41764747d978cf20f04cfa1ce5d8f539289ec3b3b30b9749fc54db4586e23"
     },
     {
       "path": "eden-childhood-knowledge-and-original-sin.html",
-      "bytes": 12778,
-      "sha256": "9f7d82cfee3aa2d741a95ef84e2b2d99d98fe868839dac0ee30d96b6b2821775"
+      "bytes": 12861,
+      "sha256": "b250a9a50611b5c54848e3ca7e46ce8a6b1b9d79fedbb11f52dd153682a58d11"
     },
     {
       "path": "mesopotamian-religion-and-human-responsibility.html",
-      "bytes": 13402,
-      "sha256": "caeebb2e989c8acbf64aaab0107b2f371176ff52b3a9106e9b9c75a927a18768"
+      "bytes": 13485,
+      "sha256": "82d5d23d14948165ffe0b1dbd055de291226ed8a97690d84f3ffb92579963596"
     },
     {
       "path": "indus-world-and-its-neighbors.html",
-      "bytes": 12996,
-      "sha256": "d7858a53c4c64763864bac6394a043a18167b084ec3a006136a5137acbe36dc6"
+      "bytes": 13079,
+      "sha256": "6f83d456fa849752db315ab2bebd8bc589dd84b398e4d4a418e29a3ed321fa08"
     },
     {
       "path": "personal-apocalypse-and-spiritual-transformation.html",
-      "bytes": 13531,
-      "sha256": "33ed52acacb274c27cc4c2e83d842b64ef4dd7c4b1b578d076943e0e908b5f72"
+      "bytes": 13614,
+      "sha256": "f718d689e09c46ea0e840f83413ecdbc5e280fb3f0d2809f1ae639613eef058f"
     },
     {
       "path": "collective-moral-compass.html",
-      "bytes": 14173,
-      "sha256": "b7c54d533c1531c28e4d84cc9dd97ad26ec2701e3ff87ca118c984546a9fab43"
+      "bytes": 16246,
+      "sha256": "8f0049fc9b6df7cbe67720c52b12b95f7a9b6071722e22bcaba66c10b1e6788f"
     },
     {
       "path": "greater-works-and-moral-fruit.html",
-      "bytes": 15473,
-      "sha256": "ecb25c78c367d678ad1e1cb50639825bd3494198321d1f086acd5a398e9f737d"
+      "bytes": 17597,
+      "sha256": "c083cb57a36cb22ffa1df24f9029f641853bf7193d0027e125f4f80da2a91c11"
     },
     {
       "path": "canon-conscience-and-revising-christianity.html",
-      "bytes": 17110,
-      "sha256": "94670538662c1e8936615cd1b6659de01b3677baa83f2fa3c2d67595dadd5c41"
+      "bytes": 17193,
+      "sha256": "e86956087e0dcd0abe59624e18c2e34559e3f43017274a01cd47925d16eabc84"
     },
     {
       "path": "kingdom-practice-and-resurrection-belief.html",
-      "bytes": 16440,
-      "sha256": "d9b6f5a6be59e75e476a20fec4589f520a6326f524aa19288dab9c0ff81f2c3f"
+      "bytes": 16523,
+      "sha256": "431798fa3e44784c8f36db17ddfeab17e804b63ae729ce8164d5a451fc45f12b"
     },
     {
       "path": "jesus-scripture-and-coming-son-of-man.html",
-      "bytes": 14105,
-      "sha256": "01370324294475a8060a95d0112a38c5b21f6a55e327ba833be44342c889e0db"
+      "bytes": 14188,
+      "sha256": "087715fb8f7a4bc346a8e071bf067b6de5827a5af9f5698e7a38473bda87e519"
     },
     {
       "path": "historical-memory-without-central-archive.html",
-      "bytes": 14733,
-      "sha256": "b2c5f1c89f06989f6b0d2730cd1af64582a06df224c3aa496f62692f02a25154"
+      "bytes": 14816,
+      "sha256": "933805f5169bdd175e2b5c27ae9e5fd5461e01b311e8b2bcbeaa68b6d1e43232"
     },
     {
       "path": "historical-jesus-criticism-and-teacher-hypothesis.html",
-      "bytes": 15499,
-      "sha256": "c490c8739bd12601e97c66280d1ed0bd884f9a593b2d691886c0e58598a1e66d"
+      "bytes": 15582,
+      "sha256": "3687cc055d5a35afc7a2011bf920cccbb004edff0b07a2c1781189780c6f1a0b"
+    },
+    {
+      "path": "eden-childhood-and-greater-works-source-discussion.html",
+      "bytes": 24096,
+      "sha256": "2746eb103c2ad8be8b5d31a57c7af00e3a5346a75fdfbfdf295473759c1ff7ec"
     },
     {
       "path": "search-index.json",
-      "bytes": 188294,
-      "sha256": "122acb55c67c31ba8d27483aa9fb15db44868477380734ee45cc9fe46c44abcf"
+      "bytes": 226521,
+      "sha256": "37fd158af206a67d5956bcc14f633e01bd02218dba7a998645fb4c47cdf82793"
     },
     {
       "path": "search-data.js",
-      "bytes": 182684,
-      "sha256": "5cc7bdaaabf749552c631feff3f90485770b077684a1d2b751789cdca14698a7"
+      "bytes": 219051,
+      "sha256": "f502ffe9f189023e2768d34aadda0228859b1b3e5a3842f1bbc8e6a357ed86a5"
     }
   ]
 }

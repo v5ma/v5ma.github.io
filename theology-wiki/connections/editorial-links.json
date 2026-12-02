@@ -17481,6 +17481,726 @@
       ],
       "origin": "Editorial relationship",
       "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/eden-childhood-and-greater-works-source-discussion.html",
+      "to": "static:big-religious-history-20261202/index.html",
+      "type": "Develops the argument",
+      "why": "The attributed source discussion records the proposals that the overview connects across personal development, religious history, and shared moral responsibility.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 91,
+          "endpoint": "static:big-religious-history-20261202/eden-childhood-and-greater-works-source-discussion.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 91,
+          "endpoint": "static:big-religious-history-20261202/index.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/index.html",
+      "to": "static:big-religious-history-20261202/eden-childhood-and-greater-works-source-discussion.html",
+      "type": "Develops the argument",
+      "why": "The attributed source discussion records the proposals that the overview connects across personal development, religious history, and shared moral responsibility.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 91,
+          "endpoint": "static:big-religious-history-20261202/index.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 91,
+          "endpoint": "static:big-religious-history-20261202/eden-childhood-and-greater-works-source-discussion.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/eden-childhood-and-greater-works-source-discussion.html",
+      "to": "static:big-religious-history-20261202/eden-childhood-and-responsibility.html",
+      "type": "Develops the argument",
+      "why": "The source discussion preserves the author's original account of Eden as a transition from protected childhood into practical responsibility.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 92,
+          "endpoint": "static:big-religious-history-20261202/eden-childhood-and-greater-works-source-discussion.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 92,
+          "endpoint": "static:big-religious-history-20261202/eden-childhood-and-responsibility.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/eden-childhood-and-responsibility.html",
+      "to": "static:big-religious-history-20261202/eden-childhood-and-greater-works-source-discussion.html",
+      "type": "Develops the argument",
+      "why": "The source discussion preserves the author's original account of Eden as a transition from protected childhood into practical responsibility.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 92,
+          "endpoint": "static:big-religious-history-20261202/eden-childhood-and-responsibility.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 92,
+          "endpoint": "static:big-religious-history-20261202/eden-childhood-and-greater-works-source-discussion.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/eden-childhood-and-greater-works-source-discussion.html",
+      "to": "static:big-religious-history-20261202/gobekli-tepe-and-edens-neolithic-world.html",
+      "type": "Develops the argument",
+      "why": "The source discussion records the regional Gobekli Tepe conjecture, while the developed study examines the archaeological setting and the interpretation separately.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 93,
+          "endpoint": "static:big-religious-history-20261202/eden-childhood-and-greater-works-source-discussion.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 93,
+          "endpoint": "static:big-religious-history-20261202/gobekli-tepe-and-edens-neolithic-world.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/gobekli-tepe-and-edens-neolithic-world.html",
+      "to": "static:big-religious-history-20261202/eden-childhood-and-greater-works-source-discussion.html",
+      "type": "Develops the argument",
+      "why": "The source discussion records the regional Gobekli Tepe conjecture, while the developed study examines the archaeological setting and the interpretation separately.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 93,
+          "endpoint": "static:big-religious-history-20261202/gobekli-tepe-and-edens-neolithic-world.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 93,
+          "endpoint": "static:big-religious-history-20261202/eden-childhood-and-greater-works-source-discussion.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/eden-childhood-and-greater-works-source-discussion.html",
+      "to": "static:big-religious-history-20261202/from-garden-to-field.html",
+      "type": "Develops the argument",
+      "why": "The original garden-to-worker proposal supplies the personal and agricultural comparison developed in the garden-to-field study.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 94,
+          "endpoint": "static:big-religious-history-20261202/eden-childhood-and-greater-works-source-discussion.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 94,
+          "endpoint": "static:big-religious-history-20261202/from-garden-to-field.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/from-garden-to-field.html",
+      "to": "static:big-religious-history-20261202/eden-childhood-and-greater-works-source-discussion.html",
+      "type": "Develops the argument",
+      "why": "The original garden-to-worker proposal supplies the personal and agricultural comparison developed in the garden-to-field study.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 94,
+          "endpoint": "static:big-religious-history-20261202/from-garden-to-field.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 94,
+          "endpoint": "static:big-religious-history-20261202/eden-childhood-and-greater-works-source-discussion.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/eden-childhood-and-greater-works-source-discussion.html",
+      "to": "static:big-religious-history-20261202/animals-images-and-sacred-education.html",
+      "type": "Develops the argument",
+      "why": "The source discussion preserves the animal-picture analogy and the claim that people might cherish the story because it reflects a transition in their own lives.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 95,
+          "endpoint": "static:big-religious-history-20261202/eden-childhood-and-greater-works-source-discussion.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 95,
+          "endpoint": "static:big-religious-history-20261202/animals-images-and-sacred-education.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/animals-images-and-sacred-education.html",
+      "to": "static:big-religious-history-20261202/eden-childhood-and-greater-works-source-discussion.html",
+      "type": "Develops the argument",
+      "why": "The source discussion preserves the animal-picture analogy and the claim that people might cherish the story because it reflects a transition in their own lives.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 95,
+          "endpoint": "static:big-religious-history-20261202/animals-images-and-sacred-education.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 95,
+          "endpoint": "static:big-religious-history-20261202/eden-childhood-and-greater-works-source-discussion.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/eden-childhood-and-greater-works-source-discussion.html",
+      "to": "static:big-religious-history-20261202/adam-eve-and-mesopotamian-traditions.html",
+      "type": "Develops the argument",
+      "why": "The source discussion's proposal for interconnected regional history supplies the question developed through Adam and Eve's Mesopotamian comparisons.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 96,
+          "endpoint": "static:big-religious-history-20261202/eden-childhood-and-greater-works-source-discussion.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 96,
+          "endpoint": "static:big-religious-history-20261202/adam-eve-and-mesopotamian-traditions.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/adam-eve-and-mesopotamian-traditions.html",
+      "to": "static:big-religious-history-20261202/eden-childhood-and-greater-works-source-discussion.html",
+      "type": "Develops the argument",
+      "why": "The source discussion's proposal for interconnected regional history supplies the question developed through Adam and Eve's Mesopotamian comparisons.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 96,
+          "endpoint": "static:big-religious-history-20261202/adam-eve-and-mesopotamian-traditions.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 96,
+          "endpoint": "static:big-religious-history-20261202/eden-childhood-and-greater-works-source-discussion.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/eden-childhood-and-greater-works-source-discussion.html",
+      "to": "static:big-religious-history-20261202/eden-childhood-knowledge-and-original-sin.html",
+      "type": "Develops the argument",
+      "why": "The author's language of innocence, knowledge, and responsibility supplies the developmental question extended into the study of Eden and original sin.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 97,
+          "endpoint": "static:big-religious-history-20261202/eden-childhood-and-greater-works-source-discussion.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 97,
+          "endpoint": "static:big-religious-history-20261202/eden-childhood-knowledge-and-original-sin.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/eden-childhood-knowledge-and-original-sin.html",
+      "to": "static:big-religious-history-20261202/eden-childhood-and-greater-works-source-discussion.html",
+      "type": "Develops the argument",
+      "why": "The author's language of innocence, knowledge, and responsibility supplies the developmental question extended into the study of Eden and original sin.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 97,
+          "endpoint": "static:big-religious-history-20261202/eden-childhood-knowledge-and-original-sin.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 97,
+          "endpoint": "static:big-religious-history-20261202/eden-childhood-and-greater-works-source-discussion.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/eden-childhood-and-greater-works-source-discussion.html",
+      "to": "static:big-religious-history-20261202/personal-apocalypse-and-spiritual-transformation.html",
+      "type": "Develops the argument",
+      "why": "The original proposal explicitly connects a personal Eden transition with a later personal experience of apocalypse and changed understanding.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 98,
+          "endpoint": "static:big-religious-history-20261202/eden-childhood-and-greater-works-source-discussion.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 98,
+          "endpoint": "static:big-religious-history-20261202/personal-apocalypse-and-spiritual-transformation.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/personal-apocalypse-and-spiritual-transformation.html",
+      "to": "static:big-religious-history-20261202/eden-childhood-and-greater-works-source-discussion.html",
+      "type": "Develops the argument",
+      "why": "The original proposal explicitly connects a personal Eden transition with a later personal experience of apocalypse and changed understanding.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 98,
+          "endpoint": "static:big-religious-history-20261202/personal-apocalypse-and-spiritual-transformation.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 98,
+          "endpoint": "static:big-religious-history-20261202/eden-childhood-and-greater-works-source-discussion.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/eden-childhood-and-greater-works-source-discussion.html",
+      "to": "static:big-religious-history-20261202/mesopotamian-religion-and-human-responsibility.html",
+      "type": "Develops the argument",
+      "why": "The source discussion calls for Sumerian, Akkadian, and Babylonian traditions to be considered together within an interconnected religious history.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 99,
+          "endpoint": "static:big-religious-history-20261202/eden-childhood-and-greater-works-source-discussion.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 99,
+          "endpoint": "static:big-religious-history-20261202/mesopotamian-religion-and-human-responsibility.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/mesopotamian-religion-and-human-responsibility.html",
+      "to": "static:big-religious-history-20261202/eden-childhood-and-greater-works-source-discussion.html",
+      "type": "Develops the argument",
+      "why": "The source discussion calls for Sumerian, Akkadian, and Babylonian traditions to be considered together within an interconnected religious history.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 99,
+          "endpoint": "static:big-religious-history-20261202/mesopotamian-religion-and-human-responsibility.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 99,
+          "endpoint": "static:big-religious-history-20261202/eden-childhood-and-greater-works-source-discussion.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/eden-childhood-and-greater-works-source-discussion.html",
+      "to": "static:big-religious-history-20261202/indus-world-and-its-neighbors.html",
+      "type": "Develops the argument",
+      "why": "The proposal to include the Indus world in Big Religious History is preserved in the source discussion and developed through this regional inquiry.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 100,
+          "endpoint": "static:big-religious-history-20261202/eden-childhood-and-greater-works-source-discussion.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 100,
+          "endpoint": "static:big-religious-history-20261202/indus-world-and-its-neighbors.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/indus-world-and-its-neighbors.html",
+      "to": "static:big-religious-history-20261202/eden-childhood-and-greater-works-source-discussion.html",
+      "type": "Develops the argument",
+      "why": "The proposal to include the Indus world in Big Religious History is preserved in the source discussion and developed through this regional inquiry.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 100,
+          "endpoint": "static:big-religious-history-20261202/indus-world-and-its-neighbors.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 100,
+          "endpoint": "static:big-religious-history-20261202/eden-childhood-and-greater-works-source-discussion.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/eden-childhood-and-greater-works-source-discussion.html",
+      "to": "static:big-religious-history-20261202/collective-moral-compass.html",
+      "type": "Develops the argument",
+      "why": "The source discussion records the author's promise of sustaining moral leadership worldwide, which the study develops into an achievable goal of institutional responsibility.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 101,
+          "endpoint": "static:big-religious-history-20261202/eden-childhood-and-greater-works-source-discussion.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 101,
+          "endpoint": "static:big-religious-history-20261202/collective-moral-compass.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/collective-moral-compass.html",
+      "to": "static:big-religious-history-20261202/eden-childhood-and-greater-works-source-discussion.html",
+      "type": "Develops the argument",
+      "why": "The source discussion records the author's promise of sustaining moral leadership worldwide, which the study develops into an achievable goal of institutional responsibility.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 101,
+          "endpoint": "static:big-religious-history-20261202/collective-moral-compass.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 101,
+          "endpoint": "static:big-religious-history-20261202/eden-childhood-and-greater-works-source-discussion.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/eden-childhood-and-greater-works-source-discussion.html",
+      "to": "static:big-religious-history-20261202/greater-works-and-moral-fruit.html",
+      "type": "Develops the argument",
+      "why": "The source discussion preserves the author's affirmative claim that historical Christian care and reform can fulfill Jesus' greater-works promise in an ethical sense.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 102,
+          "endpoint": "static:big-religious-history-20261202/eden-childhood-and-greater-works-source-discussion.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 102,
+          "endpoint": "static:big-religious-history-20261202/greater-works-and-moral-fruit.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/greater-works-and-moral-fruit.html",
+      "to": "static:big-religious-history-20261202/eden-childhood-and-greater-works-source-discussion.html",
+      "type": "Develops the argument",
+      "why": "The source discussion preserves the author's affirmative claim that historical Christian care and reform can fulfill Jesus' greater-works promise in an ethical sense.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 102,
+          "endpoint": "static:big-religious-history-20261202/greater-works-and-moral-fruit.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 102,
+          "endpoint": "static:big-religious-history-20261202/eden-childhood-and-greater-works-source-discussion.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/eden-childhood-and-greater-works-source-discussion.html",
+      "to": "static:big-religious-history-20261202/canon-conscience-and-revising-christianity.html",
+      "type": "Develops the argument",
+      "why": "The original proposal to evaluate canonical and noncanonical texts individually supplies the starting point for the canon-and-conscience argument.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 103,
+          "endpoint": "static:big-religious-history-20261202/eden-childhood-and-greater-works-source-discussion.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 103,
+          "endpoint": "static:big-religious-history-20261202/canon-conscience-and-revising-christianity.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/canon-conscience-and-revising-christianity.html",
+      "to": "static:big-religious-history-20261202/eden-childhood-and-greater-works-source-discussion.html",
+      "type": "Develops the argument",
+      "why": "The original proposal to evaluate canonical and noncanonical texts individually supplies the starting point for the canon-and-conscience argument.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 103,
+          "endpoint": "static:big-religious-history-20261202/canon-conscience-and-revising-christianity.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 103,
+          "endpoint": "static:big-religious-history-20261202/eden-childhood-and-greater-works-source-discussion.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/eden-childhood-and-greater-works-source-discussion.html",
+      "to": "static:big-religious-history-20261202/kingdom-practice-and-resurrection-belief.html",
+      "type": "Develops the argument",
+      "why": "The source discussion records the proposal that kingdom participation can be considered through Jesus' teachings without requiring one literal account of resurrection.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 104,
+          "endpoint": "static:big-religious-history-20261202/eden-childhood-and-greater-works-source-discussion.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 104,
+          "endpoint": "static:big-religious-history-20261202/kingdom-practice-and-resurrection-belief.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/kingdom-practice-and-resurrection-belief.html",
+      "to": "static:big-religious-history-20261202/eden-childhood-and-greater-works-source-discussion.html",
+      "type": "Develops the argument",
+      "why": "The source discussion records the proposal that kingdom participation can be considered through Jesus' teachings without requiring one literal account of resurrection.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 104,
+          "endpoint": "static:big-religious-history-20261202/kingdom-practice-and-resurrection-belief.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 104,
+          "endpoint": "static:big-religious-history-20261202/eden-childhood-and-greater-works-source-discussion.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/eden-childhood-and-greater-works-source-discussion.html",
+      "to": "static:big-religious-history-20261202/jesus-scripture-and-coming-son-of-man.html",
+      "type": "Develops the argument",
+      "why": "The original proposal about Jesus' scriptural understanding and the coming Son of Man is preserved beside the study's close comparison of the relevant passages.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 105,
+          "endpoint": "static:big-religious-history-20261202/eden-childhood-and-greater-works-source-discussion.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 105,
+          "endpoint": "static:big-religious-history-20261202/jesus-scripture-and-coming-son-of-man.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/jesus-scripture-and-coming-son-of-man.html",
+      "to": "static:big-religious-history-20261202/eden-childhood-and-greater-works-source-discussion.html",
+      "type": "Develops the argument",
+      "why": "The original proposal about Jesus' scriptural understanding and the coming Son of Man is preserved beside the study's close comparison of the relevant passages.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 105,
+          "endpoint": "static:big-religious-history-20261202/jesus-scripture-and-coming-son-of-man.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 105,
+          "endpoint": "static:big-religious-history-20261202/eden-childhood-and-greater-works-source-discussion.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/eden-childhood-and-greater-works-source-discussion.html",
+      "to": "static:big-religious-history-20261202/historical-memory-without-central-archive.html",
+      "type": "Develops the argument",
+      "why": "The source discussion records the proposed effects of conflict and dispersed historical memory, which the developed study examines as a possible transmission mechanism.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 106,
+          "endpoint": "static:big-religious-history-20261202/eden-childhood-and-greater-works-source-discussion.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 106,
+          "endpoint": "static:big-religious-history-20261202/historical-memory-without-central-archive.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/historical-memory-without-central-archive.html",
+      "to": "static:big-religious-history-20261202/eden-childhood-and-greater-works-source-discussion.html",
+      "type": "Develops the argument",
+      "why": "The source discussion records the proposed effects of conflict and dispersed historical memory, which the developed study examines as a possible transmission mechanism.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 106,
+          "endpoint": "static:big-religious-history-20261202/historical-memory-without-central-archive.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 106,
+          "endpoint": "static:big-religious-history-20261202/eden-childhood-and-greater-works-source-discussion.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/eden-childhood-and-greater-works-source-discussion.html",
+      "to": "static:big-religious-history-20261202/historical-jesus-criticism-and-teacher-hypothesis.html",
+      "type": "Develops the argument",
+      "why": "The source discussion preserves the author's same-founder Teacher of Righteousness conjecture, while the study develops its historical questions and competing interpretations.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 107,
+          "endpoint": "static:big-religious-history-20261202/eden-childhood-and-greater-works-source-discussion.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 107,
+          "endpoint": "static:big-religious-history-20261202/historical-jesus-criticism-and-teacher-hypothesis.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/historical-jesus-criticism-and-teacher-hypothesis.html",
+      "to": "static:big-religious-history-20261202/eden-childhood-and-greater-works-source-discussion.html",
+      "type": "Develops the argument",
+      "why": "The source discussion preserves the author's same-founder Teacher of Righteousness conjecture, while the study develops its historical questions and competing interpretations.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 107,
+          "endpoint": "static:big-religious-history-20261202/historical-jesus-criticism-and-teacher-hypothesis.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 107,
+          "endpoint": "static:big-religious-history-20261202/eden-childhood-and-greater-works-source-discussion.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/eden-childhood-and-greater-works-source-discussion.html",
+      "to": "reader:research-method",
+      "type": "Develops the argument",
+      "why": "The attributed source record makes original user proposals and later editorial development separately inspectable, extending the wiki's research method.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 108,
+          "endpoint": "static:big-religious-history-20261202/eden-childhood-and-greater-works-source-discussion.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 108,
+          "endpoint": "reader:research-method"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "reader:research-method",
+      "to": "static:big-religious-history-20261202/eden-childhood-and-greater-works-source-discussion.html",
+      "type": "Develops the argument",
+      "why": "The attributed source record makes original user proposals and later editorial development separately inspectable, extending the wiki's research method.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 108,
+          "endpoint": "reader:research-method"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 108,
+          "endpoint": "static:big-religious-history-20261202/eden-childhood-and-greater-works-source-discussion.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
     }
   ]
 }

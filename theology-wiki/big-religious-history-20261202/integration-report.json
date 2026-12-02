@@ -2,9 +2,18 @@
   "schema": 1,
   "date": "2026-12-02",
   "newSubstantivePages": 17,
+  "sourceRecords": 1,
+  "editionPages": 18,
+  "followup": {
+    "baseRevision": "9f5721338661ca4e4229fdf2ef6c73b530980a94",
+    "updatedSubstantivePages": 4,
+    "newSourceRecords": 1,
+    "newCuratedReciprocalRelationships": 18,
+    "newCuratedDirectionalLinks": 36
+  },
   "existingPagesWithCuratedConnections": 30,
-  "curatedReciprocalRelationships": 91,
-  "curatedDirectionalLinks": 182,
+  "curatedReciprocalRelationships": 109,
+  "curatedDirectionalLinks": 218,
   "existingPages": [
     "reader:apocalyptic-repair-theology",
     "reader:christ-as-an-inner-model",
@@ -38,16 +47,5 @@
     "static:unsealed/unsealing-the-reader.html"
   ],
   "readingRoutesAdded": 3,
-  "sourceArchiveChanges": 0,
-  "networkBefore": {
-    "pages": 625,
-    "directedConnections": 8750
-  },
-  "networkAfter": {
-    "pages": 642,
-    "directedConnections": 9118
-  },
-  "networkDirectionalIncrease": 368,
-  "unresolvedConnections": 0,
-  "curatedConnectionsRetained": 182
+  "sourceArchiveChanges": 0
 }

@@ -12,6 +12,7 @@ const {findSections, excerpt, normalize} = require('./search.js');
 const ROOT = __dirname;
 const WIKI = path.dirname(ROOT);
 const HUB = 'big-religious-history';
+const SOURCE_RECORD = 'eden-childhood-and-greater-works-source-discussion';
 const read = name => fs.readFileSync(path.join(ROOT, name), 'utf8');
 const hash = value => crypto.createHash('sha256').update(value).digest('hex');
 const manifest = JSON.parse(read('manifest.json'));
@@ -19,7 +20,8 @@ const report = JSON.parse(read('build-report.json'));
 const rows = JSON.parse(read('search-index.json'));
 const known = new Set(JSON.parse(fs.readFileSync(path.join(WIKI, 'data/page-index.json'), 'utf8')).map(p => p.slug));
 const outputFor = p => p.slug === HUB ? 'index.html' : p.slug + '.html';
-const decode = value => value.replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>');
+const kindFor = p => p.kind || (p.slug === HUB ? 'overview' : 'study');
+const decode = value => value.replace(/&(amp|quot|#39|lt|gt);/g, (_, entity) => ({amp: '&', quot: '"', '#39': "'", lt: '<', gt: '>'}[entity]));
 const ids = html => [...html.matchAll(/\bid="([^"]+)"/g)].map(m => decode(m[1]));
 
 function checkTarget(href, from) {
@@ -42,21 +44,29 @@ function checkTarget(href, from) {
   }
 }
 
-test('The edition contains exactly 17 substantive pages and one overview file', () => {
-  assert.equal(manifest.pages.length, 17);
-  assert.equal(new Set(manifest.pages.map(p => p.slug)).size, 17);
+test('The edition contains an overview, 16 studies, and one distinct source record', () => {
+  assert.equal(manifest.pages.length, 18);
+  assert.equal(new Set(manifest.pages.map(p => p.slug)).size, 18);
   assert.equal(manifest.pages.filter(p => p.slug === HUB).length, 1);
+  assert.equal(manifest.pages.filter(p => kindFor(p) === 'study').length, 16);
+  assert.deepEqual(manifest.pages.filter(p => kindFor(p) === 'source').map(p => p.slug), [SOURCE_RECORD]);
   const expected = manifest.pages.map(outputFor).sort();
   const actual = fs.readdirSync(ROOT).filter(name => name.endsWith('.html')).sort();
   assert.deepEqual(actual, expected);
-  assert.equal(report.pages, 17);
+  assert.equal(report.pages, 18);
+  assert.equal(report.studies, 16);
+  assert.equal(report.overviews, 1);
+  assert.equal(report.sourceRecords, 1);
   assert.equal(report.hub, 'index.html');
   for (const p of manifest.pages) {
     const html = read(outputFor(p));
     assert.equal((html.match(/<h1[ >]/g) || []).length, 1, p.slug + ' needs one page title');
     const article = html.match(/<article class="prose">([\s\S]*?)<\/article>/)?.[1];
     assert.ok(article, p.slug + ' lacks its article');
-    assert.ok(article.replace(/<[^>]*>/g, ' ').split(/\s+/).filter(Boolean).length >= 600, p.slug + ' has a missing or abbreviated article');
+    const minimumWords = kindFor(p) === 'source' ? 1 : 600;
+    assert.ok(article.replace(/<[^>]*>/g, ' ').split(/\s+/).filter(Boolean).length >= minimumWords, p.slug + ' has a missing or abbreviated article');
+    assert.ok(html.includes('data-page-kind="' + kindFor(p) + '"'));
+    assert.equal(html.includes('<meta name="theology-page-kind" content="source">'), kindFor(p) === 'source');
     const anchors = ids(html);
     assert.equal(anchors.length, new Set(anchors).size, p.slug + ' repeats an HTML id');
     assert.ok(anchors.includes('main'));
@@ -72,13 +82,17 @@ test('Source and output provenance matches the actual files', () => {
     assert.equal(doc.sourceSha256, hash(read(p.source)));
     assert.equal(doc.sourceBytes, Buffer.byteLength(read(p.source)));
     assert.equal(doc.renderedSha256, hash(read(outputFor(p))));
-    assert.ok(doc.words >= 600 && doc.readMinutes >= 1);
+    assert.equal(doc.kind, kindFor(p));
+    assert.ok(doc.words >= (kindFor(p) === 'source' ? 1 : 600) && doc.readMinutes >= 1);
   }
   for (const output of report.outputs) {
     assert.equal(output.sha256, hash(read(output.path)), 'Output digest mismatch: ' + output.path);
     assert.equal(output.bytes, Buffer.byteLength(read(output.path)));
   }
   for (const asset of report.assets) assert.equal(asset.sha256, hash(read(asset.path)));
+  assert.equal(report.sourceRecordRegister.path, 'source-discussion.json');
+  assert.equal(report.sourceRecordRegister.sha256, hash(read('source-discussion.json')));
+  assert.equal(report.sourceRecordRegister.bytes, Buffer.byteLength(read('source-discussion.json')));
 });
 
 test('All local links, assets, reader queries, and fragment targets resolve', () => {
@@ -88,21 +102,28 @@ test('All local links, assets, reader queries, and fragment targets resolve', ()
   }
 });
 
-test('Every numeric citation reaches a unique bibliography entry', () => {
+test('Studies have historical citations and every rendered citation resolves', () => {
   for (const p of manifest.pages) {
     const html = read(outputFor(p));
     const anchors = ids(html);
     const citations = [...html.matchAll(/class="citation" href="#(ref-\d+)"/g)].map(m => m[1]);
-    assert.ok(citations.length > 0, p.slug + ' has no rendered source citations');
+    if (kindFor(p) !== 'source') assert.ok(citations.length > 0, p.slug + ' has no rendered source citations');
     for (const citation of citations) assert.equal(anchors.filter(id => id === citation).length, 1, p.slug + ' has a missing or repeated ' + citation);
   }
 });
 
-test('The overview exposes all study groups without repeating a 17-item header', () => {
+test('The overview keeps 16 study cards separate from its source record', () => {
   const html = read('index.html');
   assert.ok(html.includes('id="series-search"') && html.includes('id="series-reading-paths"'));
   const header = html.match(/<header\b[\s\S]*?<\/header>/)?.[0] || '';
-  assert.ok((header.match(/<a /g) || []).length < 17);
+  assert.ok((header.match(/<a /g) || []).length < manifest.pages.length);
+  const studyCards = html.slice(html.indexOf('<section class="reading-paths" id="series-reading-paths"'), html.indexOf('<section class="reading-paths" id="series-source-records"'));
+  assert.equal((studyCards.match(/<article class="card">/g) || []).length, 16);
+  assert.ok(!studyCards.includes('href="' + SOURCE_RECORD + '.html"'));
+  assert.ok(html.includes('Browse 16 connected studies'));
+  assert.ok(html.includes('Search all 18 pages'));
+  assert.ok(ids(html).includes('series-source-records'));
+  assert.deepEqual(report.groups.flatMap(group => group.pages).sort(), manifest.pages.filter(p => kindFor(p) === 'study').map(p => p.slug).sort());
   for (const p of manifest.pages.filter(p => p.slug !== HUB)) {
     assert.ok(html.includes('href="' + outputFor(p) + '"'), 'Overview lacks ' + p.slug);
   }
@@ -112,7 +133,7 @@ test('The overview exposes all study groups without repeating a 17-item header',
   assert.ok(html.includes('<noscript>'));
 });
 
-test('Search includes every study and every substantive source section', () => {
+test('Search includes all 18 pages and every source section', () => {
   assert.equal(rows.length, report.searchSections);
   assert.deepEqual([...new Set(rows.map(row => row.kind))].sort(), manifest.pages.map(p => p.slug).sort());
   for (const p of manifest.pages) {
@@ -124,6 +145,7 @@ test('Search includes every study and every substantive source section', () => {
       assert.ok(pageRows.some(row => row.heading === heading), p.slug + ' search omits section ' + heading);
     }
     for (const row of pageRows) {
+      assert.equal(row.pageKind, kindFor(p));
       assert.ok(row.text.trim().length > 0);
       checkTarget(row.url, 'index.html');
       const tailWord = row.text.match(/[A-Za-z]{8,}/g)?.at(-1);
@@ -133,6 +155,54 @@ test('Search includes every study and every substantive source section', () => {
   const context = {window: {}};
   vm.runInNewContext(read('search-data.js'), context, {timeout: 1000});
   assert.equal(JSON.stringify(context.window.BRH_SEARCH), JSON.stringify(rows));
+});
+
+test('Source-record quotations preserve the independent excerpt register and attribution', () => {
+  const registry = JSON.parse(read('source-discussion.json'));
+  assert.equal(registry.schema, 1);
+  assert.ok(typeof registry.author === 'string' && registry.author.trim());
+  assert.ok(Array.isArray(registry.excerpts) && registry.excerpts.length > 0);
+  assert.equal(new Set(registry.excerpts.map(excerpt => excerpt.id)).size, registry.excerpts.length);
+  const page = manifest.pages.find(p => p.slug === SOURCE_RECORD);
+  const source = read(page.source);
+  const html = read(outputFor(page));
+  const quotations = [...html.matchAll(/<blockquote class="source-quotation"><p>([\s\S]*?)<\/p><\/blockquote>/g)];
+  assert.deepEqual(quotations.map(match => decode(match[1])), registry.excerpts.map(excerpt => excerpt.text));
+  assert.deepEqual([...source.matchAll(/^> (.+)$/gm)].map(match => match[1]), registry.excerpts.map(excerpt => excerpt.text));
+  let previousOrder = 0;
+  let previousQuoteEnd = html.indexOf('<article class="prose">');
+  for (const [index, excerpt] of registry.excerpts.entries()) {
+    assert.ok(typeof excerpt.id === 'string' && excerpt.id.trim());
+    assert.equal(excerpt.author, registry.author);
+    assert.ok(Number.isInteger(excerpt.messageOrder) && excerpt.messageOrder >= previousOrder && excerpt.messageOrder > 0);
+    assert.ok(typeof excerpt.text === 'string' && excerpt.text.length > 0);
+    assert.ok(typeof excerpt.selection === 'string' && excerpt.selection.trim());
+    const attribution = decode(html.slice(previousQuoteEnd, quotations[index].index).replace(/<[^>]*>/g, ' '));
+    assert.ok(attribution.includes(excerpt.author), 'Missing attribution for ' + excerpt.id);
+    previousOrder = excerpt.messageOrder;
+    previousQuoteEnd = quotations[index].index + quotations[index][0].length;
+  }
+  assert.ok(html.includes('href="source-discussion.json"'));
+});
+
+test('Discovery and connections identify the attributed discussion as a source record', () => {
+  const context = {window: {}};
+  vm.runInNewContext(fs.readFileSync(path.join(WIKI, 'discover/data.js'), 'utf8'), context);
+  const id = 'static:big-religious-history-20261202/' + SOURCE_RECORD + '.html';
+  const discovery = context.window.THEOLOGY_DISCOVERY.pages.find(page => page.id === id);
+  assert.ok(discovery, 'Source record is missing from discovery');
+  assert.equal(discovery.type, 'discussion');
+  assert.equal(discovery.topic, 'Source discussion');
+  const {expandGraph} = require('../../scripts/theology-connectivity-artifact.cjs');
+  const graph = expandGraph(JSON.parse(fs.readFileSync(path.join(WIKI, 'connections/data.json'), 'utf8')));
+  const source = graph.pages.find(page => page.id === id);
+  assert.ok(source, 'Source record is missing from the connection graph');
+  assert.equal(source.kind, 'Source record');
+  for (const page of graph.pages) for (const connection of page.links) {
+    for (const evidence of connection.evidence) if (evidence.endpoint === id && evidence.matchedTerms) {
+      assert.equal(evidence.sourceContext, "Attributed source discussion; quotations record the author's proposals, not independent verification.");
+    }
+  }
 });
 
 test('Search handles multiple words, scoped queries, diacritics, and useful excerpts', () => {

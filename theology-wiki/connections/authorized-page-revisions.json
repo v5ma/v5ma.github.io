@@ -407,6 +407,13 @@
       "after": "9004ae31bacead6856a56487d901c05965515a0a16b928d21932dd59e5661a4e",
       "baseRevision": "4047b8465d4d443c9cc9713a423b7fcb13ccb2ac",
       "reason": "User-authorized Big Religious History edition, main-page subtitle, reader navigation, and Latest index integration."
+    },
+    {
+      "path": "theology-wiki/latest/index.html",
+      "before": "3503ada4c971e7c5d3b800cef51580cb4f37ef5f4669e437f7608a46ece95b18",
+      "after": "3f4736c9210ff345320475343bc3544f472b2e2fc318530293c3a5c45e3bce71",
+      "baseRevision": "9f5721338661ca4e4229fdf2ef6c73b530980a94",
+      "reason": "User-authorized follow-up expanding four Big Religious History arguments and adding an attributed source discussion with discovery and reciprocal links."
     }
   ]
 }

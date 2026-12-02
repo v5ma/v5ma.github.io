@@ -7,8 +7,28 @@ const path = require('node:path');
 const assert = require('node:assert/strict');
 const {stripIntegration} = require('./entrypoints.cjs');
 const {render} = require('../latest/build.cjs');
-const edition = require('./manifest.json');
-const editionHrefs = new Set(edition.pages.map(page => '../big-religious-history-20261202/' + page.output));
+// Keep these removals independent of the evolving edition manifest. Only the
+// original 17 routes and the explicitly added source record belong here.
+const editionHrefs = new Set([
+  'index.html',
+  'eden-childhood-and-responsibility.html',
+  'gobekli-tepe-and-edens-neolithic-world.html',
+  'from-garden-to-field.html',
+  'animals-images-and-sacred-education.html',
+  'adam-eve-and-mesopotamian-traditions.html',
+  'eden-childhood-knowledge-and-original-sin.html',
+  'mesopotamian-religion-and-human-responsibility.html',
+  'indus-world-and-its-neighbors.html',
+  'personal-apocalypse-and-spiritual-transformation.html',
+  'collective-moral-compass.html',
+  'greater-works-and-moral-fruit.html',
+  'canon-conscience-and-revising-christianity.html',
+  'kingdom-practice-and-resurrection-belief.html',
+  'jesus-scripture-and-coming-son-of-man.html',
+  'historical-memory-without-central-archive.html',
+  'historical-jesus-criticism-and-teacher-hypothesis.html',
+  'eden-childhood-and-greater-works-source-discussion.html'
+].map(output => '../big-religious-history-20261202/' + output));
 const latestImport = "const {stripIntegration: stripBigHistory} = require('../big-religious-history-20261202/entrypoints.cjs');\n";
 const receiptImport = "const {stripIntegration: stripBigHistory, publicationBytes} = require('../big-religious-history-20261202/historical-validation.cjs');\n";
 
@@ -17,7 +37,6 @@ function latestManifests(root) {
   const current = JSON.parse(source);
   assert.equal(source, JSON.stringify(current, null, 2) + '\n', 'Latest manifest formatting changed');
   const entries = current.entries.filter(entry => !editionHrefs.has(entry.href));
-  assert.equal(current.entries.length - entries.length, edition.pages.length, 'Expected one Latest entry for each new study');
   return {current, previous: {...current, entries}};
 }
 

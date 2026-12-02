@@ -11,10 +11,11 @@
       "slug": "big-religious-history",
       "title": "Big Religious History: Sacred Stories and Human Responsibility",
       "navLabel": "Big Religious History",
-      "summary": "A connected account of sacred stories, childhood, work, personal revelation, and the pursuit of durable moral responsibility.",
+      "summary": "Connect Eden and apocalypse within a life and across civilization, and examine why inherited interpretations can be reconsidered.",
       "group": "Guide",
       "source": "sources/big-religious-history.md",
-      "output": "index.html"
+      "output": "index.html",
+      "releaseKind": "Updated"
     },
     {
       "slug": "eden-childhood-and-responsibility",
@@ -47,10 +48,11 @@
       "slug": "animals-images-and-sacred-education",
       "title": "Before Writing: Animals, Images, and Sacred Education",
       "navLabel": "Images and education",
-      "summary": "Explore how familiar animal images could teach different meanings as people grow into new roles.",
+      "summary": "Explore sacred education and why each generation might cherish and preserve a story it recognizes in its own life.",
       "group": "Eden and responsibility",
       "source": "sources/animals-images-and-sacred-education.md",
-      "output": "animals-images-and-sacred-education.html"
+      "output": "animals-images-and-sacred-education.html",
+      "releaseKind": "Updated"
     },
     {
       "slug": "adam-eve-and-mesopotamian-traditions",
@@ -101,19 +103,21 @@
       "slug": "collective-moral-compass",
       "title": "A Collective Moral Compass",
       "navLabel": "A collective moral compass",
-      "summary": "Develop the hope of sustained moral leadership through education, scrutiny, correction, succession, and shared care.",
+      "summary": "Develop sustained moral leadership worldwide as an achievable future to organize toward through institutional learning and succession.",
       "group": "Awakening and moral life",
       "source": "sources/collective-moral-compass.md",
-      "output": "collective-moral-compass.html"
+      "output": "collective-moral-compass.html",
+      "releaseKind": "Updated"
     },
     {
       "slug": "greater-works-and-moral-fruit",
       "title": "Greater Works and Moral Fruit: How a Teaching Continues Through Its Followers",
       "navLabel": "Greater works and moral fruit",
-      "summary": "Examine Christian care and reform as evidence for the practical value of teachings, with historical case studies.",
+      "summary": "Develop Christian care and reform as an already begun ethical fulfillment of the greater-works promise.",
       "group": "Christianity and ethical renewal",
       "source": "sources/greater-works-and-moral-fruit.md",
-      "output": "greater-works-and-moral-fruit.html"
+      "output": "greater-works-and-moral-fruit.html",
+      "releaseKind": "Updated"
     },
     {
       "slug": "canon-conscience-and-revising-christianity",
@@ -159,6 +163,18 @@
       "group": "Historical origins and memory",
       "source": "sources/historical-jesus-criticism-and-teacher-hypothesis.md",
       "output": "historical-jesus-criticism-and-teacher-hypothesis.html"
+    },
+    {
+      "slug": "eden-childhood-and-greater-works-source-discussion",
+      "title": "Eden, Childhood, and Greater Works: Source Discussion",
+      "navLabel": "Source discussion",
+      "summary": "Read Micah Blumberg's original proposals alongside the studies that develop them, with quotations and editorial explanation clearly attributed.",
+      "group": "Source record",
+      "kind": "source",
+      "source": "sources/eden-childhood-and-greater-works-source-discussion.md",
+      "output": "eden-childhood-and-greater-works-source-discussion.html"
     }
-  ]
+  ],
+  "updatedDate": "2026-12-02",
+  "followupBaseRevision": "9f5721338661ca4e4229fdf2ef6c73b530980a94"
 }

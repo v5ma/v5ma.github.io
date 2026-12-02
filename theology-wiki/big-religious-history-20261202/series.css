@@ -49,6 +49,7 @@ main { padding-top: 1.4rem; }
 .contents li { break-inside: avoid; margin: .3rem 0; font-size: .95rem; }
 .prose { max-width: 870px; overflow-wrap: anywhere; }
 .prose p { margin: 1.1rem 0; }
+.prose blockquote { margin: 1.4rem 0; padding: .15rem 1.1rem; border-left: 3px solid var(--teal); background: var(--wash); }
 .prose h2 { margin-top: 2.3rem; padding-top: .65rem; border-top: 1px solid var(--line); }
 .prose h3 { margin-top: 1.7rem; }
 .prose ol, .prose ul { padding-left: 1.5rem; }
@@ -67,8 +68,8 @@ th { background: var(--wash); }
 .study-group > h3 { color: var(--teal-dark); margin-bottom: .8rem; }
 .cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
 .card { min-width: 0; padding: 1.25rem; border: 1px solid var(--line); border-top: 3px solid var(--teal); border-radius: .3rem; background: #fff; }
-.card h4 { margin: 0 0 .6rem; }
-.card h4 a { text-decoration-thickness: 1px; }
+.card h3, .card h4 { margin: 0 0 .6rem; }
+.card h3 a, .card h4 a { text-decoration-thickness: 1px; }
 .card p { margin: .6rem 0; }
 .meta { color: var(--muted); font-size: .8rem; }
 .search { margin: 2.8rem 0 1.2rem; padding: 1.5rem; border: 1px solid var(--line); border-top: 3px solid var(--red); border-radius: .35rem; background: var(--wash); }

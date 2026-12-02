@@ -457,6 +457,96 @@
       "from": "static:big-religious-history-20261202/historical-jesus-criticism-and-teacher-hypothesis.html",
       "to": "static:big-religious-history-20261202/canon-conscience-and-revising-christianity.html",
       "why": "The two studies distinguish historical judgments about a founder and sources from ethical judgments about what readers should preserve."
+    },
+    {
+      "from": "static:big-religious-history-20261202/eden-childhood-and-greater-works-source-discussion.html",
+      "to": "static:big-religious-history-20261202/index.html",
+      "why": "The attributed source discussion records the proposals that the overview connects across personal development, religious history, and shared moral responsibility."
+    },
+    {
+      "from": "static:big-religious-history-20261202/eden-childhood-and-greater-works-source-discussion.html",
+      "to": "static:big-religious-history-20261202/eden-childhood-and-responsibility.html",
+      "why": "The source discussion preserves the author's original account of Eden as a transition from protected childhood into practical responsibility."
+    },
+    {
+      "from": "static:big-religious-history-20261202/eden-childhood-and-greater-works-source-discussion.html",
+      "to": "static:big-religious-history-20261202/gobekli-tepe-and-edens-neolithic-world.html",
+      "why": "The source discussion records the regional Gobekli Tepe conjecture, while the developed study examines the archaeological setting and the interpretation separately."
+    },
+    {
+      "from": "static:big-religious-history-20261202/eden-childhood-and-greater-works-source-discussion.html",
+      "to": "static:big-religious-history-20261202/from-garden-to-field.html",
+      "why": "The original garden-to-worker proposal supplies the personal and agricultural comparison developed in the garden-to-field study."
+    },
+    {
+      "from": "static:big-religious-history-20261202/eden-childhood-and-greater-works-source-discussion.html",
+      "to": "static:big-religious-history-20261202/animals-images-and-sacred-education.html",
+      "why": "The source discussion preserves the animal-picture analogy and the claim that people might cherish the story because it reflects a transition in their own lives."
+    },
+    {
+      "from": "static:big-religious-history-20261202/eden-childhood-and-greater-works-source-discussion.html",
+      "to": "static:big-religious-history-20261202/adam-eve-and-mesopotamian-traditions.html",
+      "why": "The source discussion's proposal for interconnected regional history supplies the question developed through Adam and Eve's Mesopotamian comparisons."
+    },
+    {
+      "from": "static:big-religious-history-20261202/eden-childhood-and-greater-works-source-discussion.html",
+      "to": "static:big-religious-history-20261202/eden-childhood-knowledge-and-original-sin.html",
+      "why": "The author's language of innocence, knowledge, and responsibility supplies the developmental question extended into the study of Eden and original sin."
+    },
+    {
+      "from": "static:big-religious-history-20261202/eden-childhood-and-greater-works-source-discussion.html",
+      "to": "static:big-religious-history-20261202/personal-apocalypse-and-spiritual-transformation.html",
+      "why": "The original proposal explicitly connects a personal Eden transition with a later personal experience of apocalypse and changed understanding."
+    },
+    {
+      "from": "static:big-religious-history-20261202/eden-childhood-and-greater-works-source-discussion.html",
+      "to": "static:big-religious-history-20261202/mesopotamian-religion-and-human-responsibility.html",
+      "why": "The source discussion calls for Sumerian, Akkadian, and Babylonian traditions to be considered together within an interconnected religious history."
+    },
+    {
+      "from": "static:big-religious-history-20261202/eden-childhood-and-greater-works-source-discussion.html",
+      "to": "static:big-religious-history-20261202/indus-world-and-its-neighbors.html",
+      "why": "The proposal to include the Indus world in Big Religious History is preserved in the source discussion and developed through this regional inquiry."
+    },
+    {
+      "from": "static:big-religious-history-20261202/eden-childhood-and-greater-works-source-discussion.html",
+      "to": "static:big-religious-history-20261202/collective-moral-compass.html",
+      "why": "The source discussion records the author's promise of sustaining moral leadership worldwide, which the study develops into an achievable goal of institutional responsibility."
+    },
+    {
+      "from": "static:big-religious-history-20261202/eden-childhood-and-greater-works-source-discussion.html",
+      "to": "static:big-religious-history-20261202/greater-works-and-moral-fruit.html",
+      "why": "The source discussion preserves the author's affirmative claim that historical Christian care and reform can fulfill Jesus' greater-works promise in an ethical sense."
+    },
+    {
+      "from": "static:big-religious-history-20261202/eden-childhood-and-greater-works-source-discussion.html",
+      "to": "static:big-religious-history-20261202/canon-conscience-and-revising-christianity.html",
+      "why": "The original proposal to evaluate canonical and noncanonical texts individually supplies the starting point for the canon-and-conscience argument."
+    },
+    {
+      "from": "static:big-religious-history-20261202/eden-childhood-and-greater-works-source-discussion.html",
+      "to": "static:big-religious-history-20261202/kingdom-practice-and-resurrection-belief.html",
+      "why": "The source discussion records the proposal that kingdom participation can be considered through Jesus' teachings without requiring one literal account of resurrection."
+    },
+    {
+      "from": "static:big-religious-history-20261202/eden-childhood-and-greater-works-source-discussion.html",
+      "to": "static:big-religious-history-20261202/jesus-scripture-and-coming-son-of-man.html",
+      "why": "The original proposal about Jesus' scriptural understanding and the coming Son of Man is preserved beside the study's close comparison of the relevant passages."
+    },
+    {
+      "from": "static:big-religious-history-20261202/eden-childhood-and-greater-works-source-discussion.html",
+      "to": "static:big-religious-history-20261202/historical-memory-without-central-archive.html",
+      "why": "The source discussion records the proposed effects of conflict and dispersed historical memory, which the developed study examines as a possible transmission mechanism."
+    },
+    {
+      "from": "static:big-religious-history-20261202/eden-childhood-and-greater-works-source-discussion.html",
+      "to": "static:big-religious-history-20261202/historical-jesus-criticism-and-teacher-hypothesis.html",
+      "why": "The source discussion preserves the author's same-founder Teacher of Righteousness conjecture, while the study develops its historical questions and competing interpretations."
+    },
+    {
+      "from": "static:big-religious-history-20261202/eden-childhood-and-greater-works-source-discussion.html",
+      "to": "reader:research-method",
+      "why": "The attributed source record makes original user proposals and later editorial development separately inspectable, extending the wiki's research method."
     }
   ]
 }
