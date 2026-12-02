@@ -2,6 +2,142 @@
   "schema": 1,
   "entries": [
     {
+      "date": "2026-12-02",
+      "kind": "New",
+      "title": "Big Religious History: Sacred Stories and Human Responsibility",
+      "href": "../big-religious-history-20261202/index.html",
+      "summary": "A connected account of sacred stories, childhood, work, personal revelation, and the pursuit of durable moral responsibility.",
+      "category": "Guide"
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "New",
+      "title": "Eden, Childhood, and the Birth of Responsibility",
+      "href": "../big-religious-history-20261202/eden-childhood-and-responsibility.html",
+      "summary": "Develop the garden as protected childhood and departure as entry into productive and moral responsibility.",
+      "category": "Eden and responsibility"
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "New",
+      "title": "Gobekli Tepe, Eden's Rivers, and the Neolithic World",
+      "href": "../big-religious-history-20261202/gobekli-tepe-and-edens-neolithic-world.html",
+      "summary": "Investigate Upper Mesopotamia, animal imagery, Eden's rivers, and the transition toward agriculture.",
+      "category": "Eden and responsibility"
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "New",
+      "title": "From Garden to Field: Agriculture and the Burden of Work",
+      "href": "../big-religious-history-20261202/from-garden-to-field.html",
+      "summary": "Compare protected participation, subsistence labor, and the social distribution of responsibility.",
+      "category": "Eden and responsibility"
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "New",
+      "title": "Before Writing: Animals, Images, and Sacred Education",
+      "href": "../big-religious-history-20261202/animals-images-and-sacred-education.html",
+      "summary": "Explore how familiar animal images could teach different meanings as people grow into new roles.",
+      "category": "Eden and responsibility"
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "New",
+      "title": "Adam and Eve in Mesopotamian Tradition",
+      "href": "../big-religious-history-20261202/adam-eve-and-mesopotamian-traditions.html",
+      "summary": "Read specific Sumerian and Akkadian comparisons concerning labor, plants, knowledge, and human limits.",
+      "category": "Eden and responsibility"
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "New",
+      "title": "Reading Eden: Childhood, Knowledge, and Original Sin",
+      "href": "../big-religious-history-20261202/eden-childhood-knowledge-and-original-sin.html",
+      "summary": "Compare childhood, discernment, and inherited sin through Genesis, Theophilus, Ezekiel, and Paul.",
+      "category": "Eden and responsibility"
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "New",
+      "title": "Mesopotamian Religion: Cities, Gods, and Human Responsibility",
+      "href": "../big-religious-history-20261202/mesopotamian-religion-and-human-responsibility.html",
+      "summary": "Place origin stories in a regional inquiry into cities, divine authority, human work, and literary inheritance.",
+      "category": "An interconnected world"
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "New",
+      "title": "The Indus World and Its Neighbors",
+      "href": "../big-religious-history-20261202/indus-world-and-its-neighbors.html",
+      "summary": "Begin with objects, undeciphered inscriptions, and documented regional exchanges in ancient South Asia.",
+      "category": "An interconnected world"
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "New",
+      "title": "Personal Apocalypse and Spiritual Transformation",
+      "href": "../big-religious-history-20261202/personal-apocalypse-and-spiritual-transformation.html",
+      "summary": "Connect Eden's developmental interpretation to recognition, present transformation, and responsible conduct.",
+      "category": "Awakening and moral life"
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "New",
+      "title": "A Collective Moral Compass",
+      "href": "../big-religious-history-20261202/collective-moral-compass.html",
+      "summary": "Develop the hope of sustained moral leadership through education, scrutiny, correction, succession, and shared care.",
+      "category": "Awakening and moral life"
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "New",
+      "title": "Greater Works and Moral Fruit: How a Teaching Continues Through Its Followers",
+      "href": "../big-religious-history-20261202/greater-works-and-moral-fruit.html",
+      "summary": "Examine Christian care and reform as evidence for the practical value of teachings, with historical case studies.",
+      "category": "Christianity and ethical renewal"
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "New",
+      "title": "Canon, Conscience, and Revising Christianity",
+      "href": "../big-religious-history-20261202/canon-conscience-and-revising-christianity.html",
+      "summary": "Develop numbered arguments for evaluating sacred texts, disputed authorship, miracle traditions, and ethical inheritance.",
+      "category": "Christianity and ethical renewal"
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "New",
+      "title": "Kingdom Practice and Resurrection Belief",
+      "href": "../big-religious-history-20261202/kingdom-practice-and-resurrection-belief.html",
+      "summary": "Consider an invitation to mercy and responsibility without first requiring certainty about bodily resurrection.",
+      "category": "Christianity and ethical renewal"
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "New",
+      "title": "Jesus, Scripture, and the Coming Son of Man",
+      "href": "../big-religious-history-20261202/jesus-scripture-and-coming-son-of-man.html",
+      "summary": "Compare scriptural interpretation and Gospel sayings about a coming figure with different narrative identifications.",
+      "category": "Historical origins and memory"
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "New",
+      "title": "Historical Memory Without a Central Archive",
+      "href": "../big-religious-history-20261202/historical-memory-without-central-archive.html",
+      "summary": "Explore how distributed traditions can preserve teachings while biographies and chronologies are reshaped.",
+      "category": "Historical origins and memory"
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "New",
+      "title": "Historical Jesus Criticism and the Teacher Hypothesis",
+      "href": "../big-religious-history-20261202/historical-jesus-criticism-and-teacher-hypothesis.html",
+      "summary": "Examine how source criticism bears on the Teacher of Righteousness identity conjecture and competing explanations.",
+      "category": "Historical origins and memory"
+    },
+    {
       "date": "2026-11-25",
       "kind": "New",
       "title": "The 666 / Mammon Beast Pattern, Jubilee Counter-Economy, and Second Temple Witnesses",

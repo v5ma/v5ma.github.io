@@ -1,27 +1,28 @@
 {
-  "pages": 625,
-  "servedPageAddresses": 628,
+  "pages": 642,
+  "servedPageAddresses": 645,
   "aliases": {
     "static:alternative-inheritances-20261109/index.html": "static:alternative-inheritances-20261109/alternative-inheritances.html",
     "static:clouds-and-millennium-20261109/index.html": "static:clouds-and-millennium-20261109/clouds-and-millennium.html",
     "static:rppa-power-20261109/index.html": "static:rppa-power-20261109/rppa-battles-economic-power-and-gaza.html"
   },
   "readerPages": 443,
-  "standalonePages": 185,
-  "directedConnections": 8750,
-  "reciprocalPairs": 4375,
+  "standalonePages": 202,
+  "directedConnections": 9118,
+  "reciprocalPairs": 4559,
   "minimum": 0,
-  "median": 8,
-  "maximum": 86,
+  "median": 9,
+  "maximum": 88,
   "at100": 0,
-  "under12": 363,
+  "under12": 368,
   "zero": 117,
   "linkTypes": {
-    "Existing reading link": 723,
-    "Shared subject": 6498,
+    "Existing reading link": 774,
+    "Shared subject": 6588,
+    "Develops the argument": 182,
+    "Linked from": 668,
     "conceptual connection": 10,
     "related comparison": 260,
-    "Linked from": 623,
     "introduces": 7,
     "evidence review": 4,
     "authored link": 169,
@@ -157,12 +158,6 @@
       "title": "Ancient Egypt vs Fascism",
       "connections": 0,
       "reason": "No qualifying narrow-topic or authored relationship in available text"
-    },
-    {
-      "id": "reader:topic-origins",
-      "title": "Ancient texts & origins",
-      "connections": 2,
-      "reason": "Only these supported connections were found; no quota padding"
     },
     {
       "id": "reader:antichrist-alignment-consequences",
@@ -443,7 +438,7 @@
     {
       "id": "reader:earlier-teacher-displaced-biography",
       "title": "Earlier-Teacher and Displaced-Biography Hypothesis",
-      "connections": 2,
+      "connections": 4,
       "reason": "Only these supported connections were found; no quota padding"
     },
     {
@@ -743,7 +738,7 @@
     {
       "id": "reader:topic-jesus",
       "title": "Jesus, ethics & authority",
-      "connections": 2,
+      "connections": 4,
       "reason": "Only these supported connections were found; no quota padding"
     },
     {
@@ -1131,12 +1126,6 @@
       "reason": "No qualifying narrow-topic or authored relationship in available text"
     },
     {
-      "id": "reader:seth-on-changing-past-future",
-      "title": "Seth on changing past future",
-      "connections": 4,
-      "reason": "Only these supported connections were found; no quota padding"
-    },
-    {
       "id": "static:comparative-religion/abrahamic-inheritance/groups/adventist.html",
       "title": "Seventh-day Adventists",
       "connections": 2,
@@ -1416,12 +1405,6 @@
       "id": "reader:unrwa-hamas-allegations-summary",
       "title": "UNRWA Hamas Allegations Summary",
       "connections": 2,
-      "reason": "Only these supported connections were found; no quota padding"
-    },
-    {
-      "id": "static:unsealed/unsealing-the-reader.html",
-      "title": "Unsealing the reader",
-      "connections": 4,
       "reason": "Only these supported connections were found; no quota padding"
     },
     {

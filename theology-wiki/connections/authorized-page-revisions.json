@@ -386,6 +386,27 @@
       "after": "d4e8ad4f1d49f1eb07aab19dfadadc27b6f6714d231f45ce4b74b47483b9bacd",
       "baseRevision": "6d6d9f041752cedc02b21a51ceb6305056aebf75",
       "reason": "Register 2026-11-25 Beast-Mammon-Jubilee edition in Latest and sync current hosted HTML revisions"
+    },
+    {
+      "path": "theology-wiki/index.html",
+      "before": "0955940d77e6ed9a925ca0bf24b13813ce6d42ad6329ba727b39d31522b659dd",
+      "after": "00e1b4feadd42767f63cb63c7ec3648e79680e96233363bc4bba184a2ea82c1f",
+      "baseRevision": "4047b8465d4d443c9cc9713a423b7fcb13ccb2ac",
+      "reason": "User-authorized Big Religious History edition, main-page subtitle, reader navigation, and Latest index integration."
+    },
+    {
+      "path": "theology-wiki/latest/index.html",
+      "before": "d4e8ad4f1d49f1eb07aab19dfadadc27b6f6714d231f45ce4b74b47483b9bacd",
+      "after": "3503ada4c971e7c5d3b800cef51580cb4f37ef5f4669e437f7608a46ece95b18",
+      "baseRevision": "4047b8465d4d443c9cc9713a423b7fcb13ccb2ac",
+      "reason": "User-authorized Big Religious History edition, main-page subtitle, reader navigation, and Latest index integration."
+    },
+    {
+      "path": "theology-wiki/san-reader.html",
+      "before": "601b54a8eb19db3335dd427c94cd8068ae013eff366f487c652d656756c8bb05",
+      "after": "9004ae31bacead6856a56487d901c05965515a0a16b928d21932dd59e5661a4e",
+      "baseRevision": "4047b8465d4d443c9cc9713a423b7fcb13ccb2ac",
+      "reason": "User-authorized Big Religious History edition, main-page subtitle, reader navigation, and Latest index integration."
     }
   ]
 }

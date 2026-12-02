@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "date": "2026-12-02",
+  "newSubstantivePages": 17,
+  "existingPagesWithCuratedConnections": 30,
+  "curatedReciprocalRelationships": 91,
+  "curatedDirectionalLinks": 182,
+  "existingPages": [
+    "reader:apocalyptic-repair-theology",
+    "reader:christ-as-an-inner-model",
+    "reader:cognitive-gnosticism",
+    "reader:connected-arguments",
+    "reader:daniel-jubilee-and-the-teachers-time",
+    "reader:earlier-teacher-displaced-biography",
+    "reader:flood-inheritance-and-deep-time",
+    "reader:gnostic-canonical-gospels-telling-the-truth",
+    "reader:home",
+    "reader:james-and-contested-succession",
+    "reader:jesus-teacher-of-righteousness-hypothesis",
+    "reader:manuscripts-movements-and-survival",
+    "reader:research-method",
+    "reader:sacred-inheritance-and-rival-continuations",
+    "reader:scripture-power-and-repair",
+    "reader:topic-jesus",
+    "reader:topic-origins",
+    "reader:tor-thomas-and-gnostic-transmission",
+    "static:comparative-religion/egypt-emanation/index.html",
+    "static:comparative-religion/index.html",
+    "static:jesus-ethics-20261105/christianity-after-bodily-resurrection.html",
+    "static:jesus-ethics-20261105/early-resurrection-accounts-and-source-criticism.html",
+    "static:jesus-ethics-20261105/would-jesus-oppose-the-resurrection-gospel.html",
+    "static:jesus-resurrection-empire-20261109/canon-coercion-and-nag-hammadi-survival.html",
+    "static:prophecy-patterns-20261105/prophecy-recurring-patterns-and-corrective-word.html",
+    "static:purpose/index.html",
+    "static:religious-development/index.html",
+    "static:religious-development/job-satan-and-moral-agency.html",
+    "static:religious-development/mythic-literacy-and-political-judgment.html",
+    "static:unsealed/unsealing-the-reader.html"
+  ],
+  "readingRoutesAdded": 3,
+  "sourceArchiveChanges": 0,
+  "networkBefore": {
+    "pages": 625,
+    "directedConnections": 8750
+  },
+  "networkAfter": {
+    "pages": 642,
+    "directedConnections": 9118
+  },
+  "networkDirectionalIncrease": 368,
+  "unresolvedConnections": 0,
+  "curatedConnectionsRetained": 182
+}

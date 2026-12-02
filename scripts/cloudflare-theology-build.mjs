@@ -15,6 +15,10 @@ require('../theology-wiki/tools/publication.cjs').check(path.resolve('theology-w
 
 
 const root = process.cwd();
+// Use the same publication-only reading connections as the GitHub Pages build.
+// Original source HTML and the preserved conversation corpus remain unchanged.
+const { createDecorator } = require('./theology-connectivity-artifact.cjs');
+const decorator = createDecorator(JSON.parse(fs.readFileSync(path.join(root, 'theology-wiki/connections/data.json'), 'utf8')));
 const out = path.resolve(process.argv[2] || 'cf-build');
 const SITE = ['index.html', '404.html', 'agent-wiki-theology-route.html', 'theology-wiki', 'theology-sources'];
 const LIMIT = 24 * 1024 * 1024;           // stay below Pages' 25 MiB per-file limit
@@ -25,13 +29,23 @@ const pub = path.join(out, 'public');
 const fnDir = path.join(out, 'functions');
 const walk = (p) => (fs.statSync(p).isDirectory() ? fs.readdirSync(p).flatMap((n) => walk(path.join(p, n))) : [p]);
 const splits = [];
+const enhanced = [];
 let files = 0;
 for (const entry of SITE) {
   const src = path.join(root, entry);
   if (!fs.existsSync(src)) throw new Error('missing ' + entry);
   for (const file of walk(src)) {
     const rel = path.relative(root, file).split(path.sep).join('/');
-    const bytes = fs.readFileSync(file);
+    const sourceBytes = fs.readFileSync(file);
+    let bytes = sourceBytes;
+    if (rel.endsWith('.html')) {
+      const text = sourceBytes.toString('utf8');
+      if (!Buffer.from(text).equals(sourceBytes)) throw new Error('invalid UTF-8 HTML: ' + rel);
+      const published = decorator.decorateHTML(text, rel);
+      if (decorator.stripIntegration(published, rel) !== text) throw new Error('source-preservation failure: ' + rel);
+      bytes = Buffer.from(published);
+      if (!bytes.equals(sourceBytes)) enhanced.push(rel);
+    }
     const target = path.join(pub, rel);
     fs.mkdirSync(path.dirname(target), { recursive: true });
     if (bytes.length <= LIMIT) { fs.writeFileSync(target, bytes); files += 1; continue; }
@@ -79,4 +93,4 @@ export async function onRequest({ request, env }) {
 `);
 }
 fs.writeFileSync(path.join(out, 'split-files.json'), JSON.stringify(splits, null, 1) + '\n');
-console.log(JSON.stringify({ out, files, splits: splits.map((s) => ({ path: s.path, bytes: s.bytes, parts: s.parts.length })) }));
+console.log(JSON.stringify({ out, files, enhancedPages: enhanced.length, splits: splits.map((s) => ({ path: s.path, bytes: s.bytes, parts: s.parts.length })) }));

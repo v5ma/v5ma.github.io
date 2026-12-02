@@ -13841,6 +13841,3646 @@
         }
       ],
       "origin": "Editorial relationship"
+    },
+    {
+      "from": "static:big-religious-history-20261202/eden-childhood-and-responsibility.html",
+      "to": "static:big-religious-history-20261202/gobekli-tepe-and-edens-neolithic-world.html",
+      "type": "Develops the argument",
+      "why": "The childhood interpretation gives the archaeological inquiry its question about provision, learning, and the beginning of responsibility.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 0,
+          "endpoint": "static:big-religious-history-20261202/eden-childhood-and-responsibility.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 0,
+          "endpoint": "static:big-religious-history-20261202/gobekli-tepe-and-edens-neolithic-world.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/gobekli-tepe-and-edens-neolithic-world.html",
+      "to": "static:big-religious-history-20261202/eden-childhood-and-responsibility.html",
+      "type": "Develops the argument",
+      "why": "The childhood interpretation gives the archaeological inquiry its question about provision, learning, and the beginning of responsibility.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 0,
+          "endpoint": "static:big-religious-history-20261202/gobekli-tepe-and-edens-neolithic-world.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 0,
+          "endpoint": "static:big-religious-history-20261202/eden-childhood-and-responsibility.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/eden-childhood-and-responsibility.html",
+      "to": "static:big-religious-history-20261202/from-garden-to-field.html",
+      "type": "Develops the argument",
+      "why": "The garden-to-field study develops the childhood proposal through the difference between protected participation and full subsistence responsibility.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 1,
+          "endpoint": "static:big-religious-history-20261202/eden-childhood-and-responsibility.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 1,
+          "endpoint": "static:big-religious-history-20261202/from-garden-to-field.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/from-garden-to-field.html",
+      "to": "static:big-religious-history-20261202/eden-childhood-and-responsibility.html",
+      "type": "Develops the argument",
+      "why": "The garden-to-field study develops the childhood proposal through the difference between protected participation and full subsistence responsibility.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 1,
+          "endpoint": "static:big-religious-history-20261202/from-garden-to-field.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 1,
+          "endpoint": "static:big-religious-history-20261202/eden-childhood-and-responsibility.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/eden-childhood-and-responsibility.html",
+      "to": "static:big-religious-history-20261202/animals-images-and-sacred-education.html",
+      "type": "Develops the argument",
+      "why": "The proposed use of animal images in teaching explains how an Eden-like story could acquire different meanings across a person's life.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 2,
+          "endpoint": "static:big-religious-history-20261202/eden-childhood-and-responsibility.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 2,
+          "endpoint": "static:big-religious-history-20261202/animals-images-and-sacred-education.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/animals-images-and-sacred-education.html",
+      "to": "static:big-religious-history-20261202/eden-childhood-and-responsibility.html",
+      "type": "Develops the argument",
+      "why": "The proposed use of animal images in teaching explains how an Eden-like story could acquire different meanings across a person's life.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 2,
+          "endpoint": "static:big-religious-history-20261202/animals-images-and-sacred-education.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 2,
+          "endpoint": "static:big-religious-history-20261202/eden-childhood-and-responsibility.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/eden-childhood-and-responsibility.html",
+      "to": "static:big-religious-history-20261202/adam-eve-and-mesopotamian-traditions.html",
+      "type": "Develops the argument",
+      "why": "Specific Mesopotamian comparisons place the Eden interpretation beside earlier questions about creation, labor, plants, knowledge, and life.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 3,
+          "endpoint": "static:big-religious-history-20261202/eden-childhood-and-responsibility.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 3,
+          "endpoint": "static:big-religious-history-20261202/adam-eve-and-mesopotamian-traditions.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/adam-eve-and-mesopotamian-traditions.html",
+      "to": "static:big-religious-history-20261202/eden-childhood-and-responsibility.html",
+      "type": "Develops the argument",
+      "why": "Specific Mesopotamian comparisons place the Eden interpretation beside earlier questions about creation, labor, plants, knowledge, and life.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 3,
+          "endpoint": "static:big-religious-history-20261202/adam-eve-and-mesopotamian-traditions.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 3,
+          "endpoint": "static:big-religious-history-20261202/eden-childhood-and-responsibility.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/eden-childhood-and-responsibility.html",
+      "to": "static:big-religious-history-20261202/eden-childhood-knowledge-and-original-sin.html",
+      "type": "Develops the argument",
+      "why": "The childhood reading is developed alongside interpretations of knowledge, moral agency, disobedience, and inherited sin.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 4,
+          "endpoint": "static:big-religious-history-20261202/eden-childhood-and-responsibility.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 4,
+          "endpoint": "static:big-religious-history-20261202/eden-childhood-knowledge-and-original-sin.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/eden-childhood-knowledge-and-original-sin.html",
+      "to": "static:big-religious-history-20261202/eden-childhood-and-responsibility.html",
+      "type": "Develops the argument",
+      "why": "The childhood reading is developed alongside interpretations of knowledge, moral agency, disobedience, and inherited sin.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 4,
+          "endpoint": "static:big-religious-history-20261202/eden-childhood-knowledge-and-original-sin.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 4,
+          "endpoint": "static:big-religious-history-20261202/eden-childhood-and-responsibility.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/gobekli-tepe-and-edens-neolithic-world.html",
+      "to": "static:big-religious-history-20261202/from-garden-to-field.html",
+      "type": "Develops the argument",
+      "why": "Cereal processing and communal activity provide an archaeological setting for investigating provision, labor, and the agricultural transition.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 5,
+          "endpoint": "static:big-religious-history-20261202/gobekli-tepe-and-edens-neolithic-world.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 5,
+          "endpoint": "static:big-religious-history-20261202/from-garden-to-field.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/from-garden-to-field.html",
+      "to": "static:big-religious-history-20261202/gobekli-tepe-and-edens-neolithic-world.html",
+      "type": "Develops the argument",
+      "why": "Cereal processing and communal activity provide an archaeological setting for investigating provision, labor, and the agricultural transition.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 5,
+          "endpoint": "static:big-religious-history-20261202/from-garden-to-field.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 5,
+          "endpoint": "static:big-religious-history-20261202/gobekli-tepe-and-edens-neolithic-world.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/gobekli-tepe-and-edens-neolithic-world.html",
+      "to": "static:big-religious-history-20261202/animals-images-and-sacred-education.html",
+      "type": "Develops the argument",
+      "why": "Gobekli Tepe's animal imagery supplies the material case for the proposed investigation of learning through familiar sacred images.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 6,
+          "endpoint": "static:big-religious-history-20261202/gobekli-tepe-and-edens-neolithic-world.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 6,
+          "endpoint": "static:big-religious-history-20261202/animals-images-and-sacred-education.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/animals-images-and-sacred-education.html",
+      "to": "static:big-religious-history-20261202/gobekli-tepe-and-edens-neolithic-world.html",
+      "type": "Develops the argument",
+      "why": "Gobekli Tepe's animal imagery supplies the material case for the proposed investigation of learning through familiar sacred images.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 6,
+          "endpoint": "static:big-religious-history-20261202/animals-images-and-sacred-education.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 6,
+          "endpoint": "static:big-religious-history-20261202/gobekli-tepe-and-edens-neolithic-world.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/from-garden-to-field.html",
+      "to": "static:big-religious-history-20261202/adam-eve-and-mesopotamian-traditions.html",
+      "type": "Develops the argument",
+      "why": "Mesopotamian creation stories explicitly connect human origins to work, giving the garden-to-field comparison a concrete literary counterpart.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 7,
+          "endpoint": "static:big-religious-history-20261202/from-garden-to-field.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 7,
+          "endpoint": "static:big-religious-history-20261202/adam-eve-and-mesopotamian-traditions.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/adam-eve-and-mesopotamian-traditions.html",
+      "to": "static:big-religious-history-20261202/from-garden-to-field.html",
+      "type": "Develops the argument",
+      "why": "Mesopotamian creation stories explicitly connect human origins to work, giving the garden-to-field comparison a concrete literary counterpart.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 7,
+          "endpoint": "static:big-religious-history-20261202/adam-eve-and-mesopotamian-traditions.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 7,
+          "endpoint": "static:big-religious-history-20261202/from-garden-to-field.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/animals-images-and-sacred-education.html",
+      "to": "static:big-religious-history-20261202/eden-childhood-knowledge-and-original-sin.html",
+      "type": "Develops the argument",
+      "why": "Teaching through images and the development of moral discernment are complementary parts of the childhood interpretation.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 8,
+          "endpoint": "static:big-religious-history-20261202/animals-images-and-sacred-education.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 8,
+          "endpoint": "static:big-religious-history-20261202/eden-childhood-knowledge-and-original-sin.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/eden-childhood-knowledge-and-original-sin.html",
+      "to": "static:big-religious-history-20261202/animals-images-and-sacred-education.html",
+      "type": "Develops the argument",
+      "why": "Teaching through images and the development of moral discernment are complementary parts of the childhood interpretation.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 8,
+          "endpoint": "static:big-religious-history-20261202/eden-childhood-knowledge-and-original-sin.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 8,
+          "endpoint": "static:big-religious-history-20261202/animals-images-and-sacred-education.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/adam-eve-and-mesopotamian-traditions.html",
+      "to": "static:big-religious-history-20261202/eden-childhood-knowledge-and-original-sin.html",
+      "type": "Develops the argument",
+      "why": "Comparing earlier origin stories with later interpretations of Eden helps distinguish literary motifs, moral readings, and inherited doctrinal claims.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 9,
+          "endpoint": "static:big-religious-history-20261202/adam-eve-and-mesopotamian-traditions.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 9,
+          "endpoint": "static:big-religious-history-20261202/eden-childhood-knowledge-and-original-sin.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/eden-childhood-knowledge-and-original-sin.html",
+      "to": "static:big-religious-history-20261202/adam-eve-and-mesopotamian-traditions.html",
+      "type": "Develops the argument",
+      "why": "Comparing earlier origin stories with later interpretations of Eden helps distinguish literary motifs, moral readings, and inherited doctrinal claims.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 9,
+          "endpoint": "static:big-religious-history-20261202/eden-childhood-knowledge-and-original-sin.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 9,
+          "endpoint": "static:big-religious-history-20261202/adam-eve-and-mesopotamian-traditions.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/eden-childhood-and-responsibility.html",
+      "to": "reader:home",
+      "type": "Develops the argument",
+      "why": "The Eden proposal opens a new route from the wiki's central inquiry into childhood, inherited stories, and responsibility.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 10,
+          "endpoint": "static:big-religious-history-20261202/eden-childhood-and-responsibility.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 10,
+          "endpoint": "reader:home"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "reader:home",
+      "to": "static:big-religious-history-20261202/eden-childhood-and-responsibility.html",
+      "type": "Develops the argument",
+      "why": "The Eden proposal opens a new route from the wiki's central inquiry into childhood, inherited stories, and responsibility.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 10,
+          "endpoint": "reader:home"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 10,
+          "endpoint": "static:big-religious-history-20261202/eden-childhood-and-responsibility.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/eden-childhood-and-responsibility.html",
+      "to": "reader:topic-origins",
+      "type": "Develops the argument",
+      "why": "The origins collection gains a developmental Eden hypothesis grounded in a specific archaeological and literary investigation.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 11,
+          "endpoint": "static:big-religious-history-20261202/eden-childhood-and-responsibility.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 11,
+          "endpoint": "reader:topic-origins"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "reader:topic-origins",
+      "to": "static:big-religious-history-20261202/eden-childhood-and-responsibility.html",
+      "type": "Develops the argument",
+      "why": "The origins collection gains a developmental Eden hypothesis grounded in a specific archaeological and literary investigation.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 11,
+          "endpoint": "reader:topic-origins"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 11,
+          "endpoint": "static:big-religious-history-20261202/eden-childhood-and-responsibility.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/eden-childhood-and-responsibility.html",
+      "to": "static:purpose/index.html",
+      "type": "Develops the argument",
+      "why": "The Eden reading develops the purpose letter's search for an interpretation that changes inherited understanding.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 12,
+          "endpoint": "static:big-religious-history-20261202/eden-childhood-and-responsibility.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 12,
+          "endpoint": "static:purpose/index.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:purpose/index.html",
+      "to": "static:big-religious-history-20261202/eden-childhood-and-responsibility.html",
+      "type": "Develops the argument",
+      "why": "The Eden reading develops the purpose letter's search for an interpretation that changes inherited understanding.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 12,
+          "endpoint": "static:purpose/index.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 12,
+          "endpoint": "static:big-religious-history-20261202/eden-childhood-and-responsibility.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/eden-childhood-and-responsibility.html",
+      "to": "reader:connected-arguments",
+      "type": "Develops the argument",
+      "why": "The childhood proposal connects the wiki's arguments about knowledge, responsibility, sacred inheritance, and repair.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 13,
+          "endpoint": "static:big-religious-history-20261202/eden-childhood-and-responsibility.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 13,
+          "endpoint": "reader:connected-arguments"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "reader:connected-arguments",
+      "to": "static:big-religious-history-20261202/eden-childhood-and-responsibility.html",
+      "type": "Develops the argument",
+      "why": "The childhood proposal connects the wiki's arguments about knowledge, responsibility, sacred inheritance, and repair.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 13,
+          "endpoint": "reader:connected-arguments"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 13,
+          "endpoint": "static:big-religious-history-20261202/eden-childhood-and-responsibility.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/eden-childhood-and-responsibility.html",
+      "to": "static:prophecy-patterns-20261105/prophecy-recurring-patterns-and-corrective-word.html",
+      "type": "Develops the argument",
+      "why": "The Eden proposal considers a recurring experience within human lives, providing a developmental comparison for recurring-pattern interpretation.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 14,
+          "endpoint": "static:big-religious-history-20261202/eden-childhood-and-responsibility.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 14,
+          "endpoint": "static:prophecy-patterns-20261105/prophecy-recurring-patterns-and-corrective-word.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:prophecy-patterns-20261105/prophecy-recurring-patterns-and-corrective-word.html",
+      "to": "static:big-religious-history-20261202/eden-childhood-and-responsibility.html",
+      "type": "Develops the argument",
+      "why": "The Eden proposal considers a recurring experience within human lives, providing a developmental comparison for recurring-pattern interpretation.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 14,
+          "endpoint": "static:prophecy-patterns-20261105/prophecy-recurring-patterns-and-corrective-word.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 14,
+          "endpoint": "static:big-religious-history-20261202/eden-childhood-and-responsibility.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/animals-images-and-sacred-education.html",
+      "to": "reader:cognitive-gnosticism",
+      "type": "Develops the argument",
+      "why": "Changing understanding of familiar images connects sacred education with the wiki's account of recognition and cognitive transformation.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 15,
+          "endpoint": "static:big-religious-history-20261202/animals-images-and-sacred-education.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 15,
+          "endpoint": "reader:cognitive-gnosticism"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "reader:cognitive-gnosticism",
+      "to": "static:big-religious-history-20261202/animals-images-and-sacred-education.html",
+      "type": "Develops the argument",
+      "why": "Changing understanding of familiar images connects sacred education with the wiki's account of recognition and cognitive transformation.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 15,
+          "endpoint": "reader:cognitive-gnosticism"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 15,
+          "endpoint": "static:big-religious-history-20261202/animals-images-and-sacred-education.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/animals-images-and-sacred-education.html",
+      "to": "static:religious-development/mythic-literacy-and-political-judgment.html",
+      "type": "Develops the argument",
+      "why": "Both inquiries ask how learning a story can develop into the capacity to interpret symbols and judge authority.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 16,
+          "endpoint": "static:big-religious-history-20261202/animals-images-and-sacred-education.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 16,
+          "endpoint": "static:religious-development/mythic-literacy-and-political-judgment.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:religious-development/mythic-literacy-and-political-judgment.html",
+      "to": "static:big-religious-history-20261202/animals-images-and-sacred-education.html",
+      "type": "Develops the argument",
+      "why": "Both inquiries ask how learning a story can develop into the capacity to interpret symbols and judge authority.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 16,
+          "endpoint": "static:religious-development/mythic-literacy-and-political-judgment.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 16,
+          "endpoint": "static:big-religious-history-20261202/animals-images-and-sacred-education.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/adam-eve-and-mesopotamian-traditions.html",
+      "to": "reader:flood-inheritance-and-deep-time",
+      "type": "Develops the argument",
+      "why": "The Mesopotamian Eden comparisons extend the existing inquiry into the preservation and transformation of origin and catastrophe stories.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 17,
+          "endpoint": "static:big-religious-history-20261202/adam-eve-and-mesopotamian-traditions.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 17,
+          "endpoint": "reader:flood-inheritance-and-deep-time"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "reader:flood-inheritance-and-deep-time",
+      "to": "static:big-religious-history-20261202/adam-eve-and-mesopotamian-traditions.html",
+      "type": "Develops the argument",
+      "why": "The Mesopotamian Eden comparisons extend the existing inquiry into the preservation and transformation of origin and catastrophe stories.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 17,
+          "endpoint": "reader:flood-inheritance-and-deep-time"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 17,
+          "endpoint": "static:big-religious-history-20261202/adam-eve-and-mesopotamian-traditions.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/gobekli-tepe-and-edens-neolithic-world.html",
+      "to": "reader:flood-inheritance-and-deep-time",
+      "type": "Develops the argument",
+      "why": "Both studies distinguish a proposed deep past from the dates of surviving objects, texts, and later interpretations.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 18,
+          "endpoint": "static:big-religious-history-20261202/gobekli-tepe-and-edens-neolithic-world.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 18,
+          "endpoint": "reader:flood-inheritance-and-deep-time"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "reader:flood-inheritance-and-deep-time",
+      "to": "static:big-religious-history-20261202/gobekli-tepe-and-edens-neolithic-world.html",
+      "type": "Develops the argument",
+      "why": "Both studies distinguish a proposed deep past from the dates of surviving objects, texts, and later interpretations.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 18,
+          "endpoint": "reader:flood-inheritance-and-deep-time"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 18,
+          "endpoint": "static:big-religious-history-20261202/gobekli-tepe-and-edens-neolithic-world.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/adam-eve-and-mesopotamian-traditions.html",
+      "to": "reader:sacred-inheritance-and-rival-continuations",
+      "type": "Develops the argument",
+      "why": "The regional comparisons investigate how communities preserve and change inherited sacred material while developing different identities.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 19,
+          "endpoint": "static:big-religious-history-20261202/adam-eve-and-mesopotamian-traditions.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 19,
+          "endpoint": "reader:sacred-inheritance-and-rival-continuations"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "reader:sacred-inheritance-and-rival-continuations",
+      "to": "static:big-religious-history-20261202/adam-eve-and-mesopotamian-traditions.html",
+      "type": "Develops the argument",
+      "why": "The regional comparisons investigate how communities preserve and change inherited sacred material while developing different identities.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 19,
+          "endpoint": "reader:sacred-inheritance-and-rival-continuations"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 19,
+          "endpoint": "static:big-religious-history-20261202/adam-eve-and-mesopotamian-traditions.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/eden-childhood-knowledge-and-original-sin.html",
+      "to": "static:religious-development/job-satan-and-moral-agency.html",
+      "type": "Develops the argument",
+      "why": "The Eden reception study connects moral discernment and responsibility with the existing investigation of agency and interpretations of evil.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 20,
+          "endpoint": "static:big-religious-history-20261202/eden-childhood-knowledge-and-original-sin.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 20,
+          "endpoint": "static:religious-development/job-satan-and-moral-agency.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:religious-development/job-satan-and-moral-agency.html",
+      "to": "static:big-religious-history-20261202/eden-childhood-knowledge-and-original-sin.html",
+      "type": "Develops the argument",
+      "why": "The Eden reception study connects moral discernment and responsibility with the existing investigation of agency and interpretations of evil.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 20,
+          "endpoint": "static:religious-development/job-satan-and-moral-agency.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 20,
+          "endpoint": "static:big-religious-history-20261202/eden-childhood-knowledge-and-original-sin.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/eden-childhood-knowledge-and-original-sin.html",
+      "to": "static:unsealed/unsealing-the-reader.html",
+      "type": "Develops the argument",
+      "why": "The movement from inherited innocence to changed understanding gives a developmental comparison for the unsealing of the reader.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 21,
+          "endpoint": "static:big-religious-history-20261202/eden-childhood-knowledge-and-original-sin.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 21,
+          "endpoint": "static:unsealed/unsealing-the-reader.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:unsealed/unsealing-the-reader.html",
+      "to": "static:big-religious-history-20261202/eden-childhood-knowledge-and-original-sin.html",
+      "type": "Develops the argument",
+      "why": "The movement from inherited innocence to changed understanding gives a developmental comparison for the unsealing of the reader.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 21,
+          "endpoint": "static:unsealed/unsealing-the-reader.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 21,
+          "endpoint": "static:big-religious-history-20261202/eden-childhood-knowledge-and-original-sin.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/from-garden-to-field.html",
+      "to": "reader:scripture-power-and-repair",
+      "type": "Develops the argument",
+      "why": "The distribution of labor and provision opens a practical question about authority, obligation, and repair.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 22,
+          "endpoint": "static:big-religious-history-20261202/from-garden-to-field.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 22,
+          "endpoint": "reader:scripture-power-and-repair"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "reader:scripture-power-and-repair",
+      "to": "static:big-religious-history-20261202/from-garden-to-field.html",
+      "type": "Develops the argument",
+      "why": "The distribution of labor and provision opens a practical question about authority, obligation, and repair.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 22,
+          "endpoint": "reader:scripture-power-and-repair"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 22,
+          "endpoint": "static:big-religious-history-20261202/from-garden-to-field.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/eden-childhood-and-responsibility.html",
+      "to": "reader:research-method",
+      "type": "Develops the argument",
+      "why": "The Eden interpretation is identified as an authorial proposal while the sources and the contributions of AI remain separately inspectable.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 23,
+          "endpoint": "static:big-religious-history-20261202/eden-childhood-and-responsibility.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 23,
+          "endpoint": "reader:research-method"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "reader:research-method",
+      "to": "static:big-religious-history-20261202/eden-childhood-and-responsibility.html",
+      "type": "Develops the argument",
+      "why": "The Eden interpretation is identified as an authorial proposal while the sources and the contributions of AI remain separately inspectable.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 23,
+          "endpoint": "reader:research-method"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 23,
+          "endpoint": "static:big-religious-history-20261202/eden-childhood-and-responsibility.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/index.html",
+      "to": "reader:home",
+      "type": "Develops the argument",
+      "why": "Big Religious History provides a continuous route through the wiki's regional studies and arguments about human responsibility.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 24,
+          "endpoint": "static:big-religious-history-20261202/index.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 24,
+          "endpoint": "reader:home"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "reader:home",
+      "to": "static:big-religious-history-20261202/index.html",
+      "type": "Develops the argument",
+      "why": "Big Religious History provides a continuous route through the wiki's regional studies and arguments about human responsibility.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 24,
+          "endpoint": "reader:home"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 24,
+          "endpoint": "static:big-religious-history-20261202/index.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/index.html",
+      "to": "reader:topic-origins",
+      "type": "Develops the argument",
+      "why": "The historical guide connects the origins collection to early communal life, regional religious worlds, and the interpretation of inherited stories.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 25,
+          "endpoint": "static:big-religious-history-20261202/index.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 25,
+          "endpoint": "reader:topic-origins"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "reader:topic-origins",
+      "to": "static:big-religious-history-20261202/index.html",
+      "type": "Develops the argument",
+      "why": "The historical guide connects the origins collection to early communal life, regional religious worlds, and the interpretation of inherited stories.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 25,
+          "endpoint": "reader:topic-origins"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 25,
+          "endpoint": "static:big-religious-history-20261202/index.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/index.html",
+      "to": "static:big-religious-history-20261202/eden-childhood-and-responsibility.html",
+      "type": "Develops the argument",
+      "why": "The childhood reading of Eden supplies the opening developmental investigation in Big Religious History.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 26,
+          "endpoint": "static:big-religious-history-20261202/index.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 26,
+          "endpoint": "static:big-religious-history-20261202/eden-childhood-and-responsibility.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/eden-childhood-and-responsibility.html",
+      "to": "static:big-religious-history-20261202/index.html",
+      "type": "Develops the argument",
+      "why": "The childhood reading of Eden supplies the opening developmental investigation in Big Religious History.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 26,
+          "endpoint": "static:big-religious-history-20261202/eden-childhood-and-responsibility.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 26,
+          "endpoint": "static:big-religious-history-20261202/index.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/index.html",
+      "to": "static:big-religious-history-20261202/personal-apocalypse-and-spiritual-transformation.html",
+      "type": "Develops the argument",
+      "why": "Personal transformation connects the broad historical narrative to changes within an individual's understanding and conduct.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 27,
+          "endpoint": "static:big-religious-history-20261202/index.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 27,
+          "endpoint": "static:big-religious-history-20261202/personal-apocalypse-and-spiritual-transformation.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/personal-apocalypse-and-spiritual-transformation.html",
+      "to": "static:big-religious-history-20261202/index.html",
+      "type": "Develops the argument",
+      "why": "Personal transformation connects the broad historical narrative to changes within an individual's understanding and conduct.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 27,
+          "endpoint": "static:big-religious-history-20261202/personal-apocalypse-and-spiritual-transformation.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 27,
+          "endpoint": "static:big-religious-history-20261202/index.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/index.html",
+      "to": "static:big-religious-history-20261202/mesopotamian-religion-and-human-responsibility.html",
+      "type": "Develops the argument",
+      "why": "The Mesopotamian introduction supplies regional and literary context for the larger history's creation, labor, and authority questions.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 28,
+          "endpoint": "static:big-religious-history-20261202/index.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 28,
+          "endpoint": "static:big-religious-history-20261202/mesopotamian-religion-and-human-responsibility.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/mesopotamian-religion-and-human-responsibility.html",
+      "to": "static:big-religious-history-20261202/index.html",
+      "type": "Develops the argument",
+      "why": "The Mesopotamian introduction supplies regional and literary context for the larger history's creation, labor, and authority questions.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 28,
+          "endpoint": "static:big-religious-history-20261202/mesopotamian-religion-and-human-responsibility.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 28,
+          "endpoint": "static:big-religious-history-20261202/index.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/index.html",
+      "to": "static:big-religious-history-20261202/indus-world-and-its-neighbors.html",
+      "type": "Develops the argument",
+      "why": "The Indus study widens the historical route through material evidence, undeciphered inscriptions, and regional contact.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 29,
+          "endpoint": "static:big-religious-history-20261202/index.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 29,
+          "endpoint": "static:big-religious-history-20261202/indus-world-and-its-neighbors.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/indus-world-and-its-neighbors.html",
+      "to": "static:big-religious-history-20261202/index.html",
+      "type": "Develops the argument",
+      "why": "The Indus study widens the historical route through material evidence, undeciphered inscriptions, and regional contact.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 29,
+          "endpoint": "static:big-religious-history-20261202/indus-world-and-its-neighbors.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 29,
+          "endpoint": "static:big-religious-history-20261202/index.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/index.html",
+      "to": "static:big-religious-history-20261202/collective-moral-compass.html",
+      "type": "Develops the argument",
+      "why": "The shared moral-compass proposal develops the contemporary ethical horizon of the historical inquiry.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 30,
+          "endpoint": "static:big-religious-history-20261202/index.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 30,
+          "endpoint": "static:big-religious-history-20261202/collective-moral-compass.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/collective-moral-compass.html",
+      "to": "static:big-religious-history-20261202/index.html",
+      "type": "Develops the argument",
+      "why": "The shared moral-compass proposal develops the contemporary ethical horizon of the historical inquiry.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 30,
+          "endpoint": "static:big-religious-history-20261202/collective-moral-compass.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 30,
+          "endpoint": "static:big-religious-history-20261202/index.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/index.html",
+      "to": "static:comparative-religion/index.html",
+      "type": "Develops the argument",
+      "why": "The existing comparative studies provide developed inquiries into revelation and transformation along the new historical route.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 31,
+          "endpoint": "static:big-religious-history-20261202/index.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 31,
+          "endpoint": "static:comparative-religion/index.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:comparative-religion/index.html",
+      "to": "static:big-religious-history-20261202/index.html",
+      "type": "Develops the argument",
+      "why": "The existing comparative studies provide developed inquiries into revelation and transformation along the new historical route.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 31,
+          "endpoint": "static:comparative-religion/index.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 31,
+          "endpoint": "static:big-religious-history-20261202/index.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/index.html",
+      "to": "static:comparative-religion/egypt-emanation/index.html",
+      "type": "Develops the argument",
+      "why": "The Egyptian collection supplies an established regional branch concerning judgment, transformation, and the ancestry of ideas.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 32,
+          "endpoint": "static:big-religious-history-20261202/index.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 32,
+          "endpoint": "static:comparative-religion/egypt-emanation/index.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:comparative-religion/egypt-emanation/index.html",
+      "to": "static:big-religious-history-20261202/index.html",
+      "type": "Develops the argument",
+      "why": "The Egyptian collection supplies an established regional branch concerning judgment, transformation, and the ancestry of ideas.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 32,
+          "endpoint": "static:comparative-religion/egypt-emanation/index.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 32,
+          "endpoint": "static:big-religious-history-20261202/index.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/index.html",
+      "to": "static:religious-development/index.html",
+      "type": "Develops the argument",
+      "why": "The religious-development collection connects historical interpretation with agency, responsibility, and the repair of a shared world.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 33,
+          "endpoint": "static:big-religious-history-20261202/index.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 33,
+          "endpoint": "static:religious-development/index.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:religious-development/index.html",
+      "to": "static:big-religious-history-20261202/index.html",
+      "type": "Develops the argument",
+      "why": "The religious-development collection connects historical interpretation with agency, responsibility, and the repair of a shared world.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 33,
+          "endpoint": "static:religious-development/index.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 33,
+          "endpoint": "static:big-religious-history-20261202/index.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/personal-apocalypse-and-spiritual-transformation.html",
+      "to": "static:big-religious-history-20261202/eden-childhood-and-responsibility.html",
+      "type": "Develops the argument",
+      "why": "The two articles compare entry into practical responsibility with a later transformation of how those responsibilities are understood.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 34,
+          "endpoint": "static:big-religious-history-20261202/personal-apocalypse-and-spiritual-transformation.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 34,
+          "endpoint": "static:big-religious-history-20261202/eden-childhood-and-responsibility.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/eden-childhood-and-responsibility.html",
+      "to": "static:big-religious-history-20261202/personal-apocalypse-and-spiritual-transformation.html",
+      "type": "Develops the argument",
+      "why": "The two articles compare entry into practical responsibility with a later transformation of how those responsibilities are understood.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 34,
+          "endpoint": "static:big-religious-history-20261202/eden-childhood-and-responsibility.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 34,
+          "endpoint": "static:big-religious-history-20261202/personal-apocalypse-and-spiritual-transformation.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/personal-apocalypse-and-spiritual-transformation.html",
+      "to": "static:big-religious-history-20261202/eden-childhood-knowledge-and-original-sin.html",
+      "type": "Develops the argument",
+      "why": "The interpretation of knowledge and childhood connects Eden's reception to later experiences of recognition and renewed understanding.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 35,
+          "endpoint": "static:big-religious-history-20261202/personal-apocalypse-and-spiritual-transformation.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 35,
+          "endpoint": "static:big-religious-history-20261202/eden-childhood-knowledge-and-original-sin.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/eden-childhood-knowledge-and-original-sin.html",
+      "to": "static:big-religious-history-20261202/personal-apocalypse-and-spiritual-transformation.html",
+      "type": "Develops the argument",
+      "why": "The interpretation of knowledge and childhood connects Eden's reception to later experiences of recognition and renewed understanding.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 35,
+          "endpoint": "static:big-religious-history-20261202/eden-childhood-knowledge-and-original-sin.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 35,
+          "endpoint": "static:big-religious-history-20261202/personal-apocalypse-and-spiritual-transformation.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/personal-apocalypse-and-spiritual-transformation.html",
+      "to": "static:unsealed/unsealing-the-reader.html",
+      "type": "Develops the argument",
+      "why": "Both studies examine how an inherited world of meaning can be transformed by a change in the reader's recognition.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 36,
+          "endpoint": "static:big-religious-history-20261202/personal-apocalypse-and-spiritual-transformation.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 36,
+          "endpoint": "static:unsealed/unsealing-the-reader.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:unsealed/unsealing-the-reader.html",
+      "to": "static:big-religious-history-20261202/personal-apocalypse-and-spiritual-transformation.html",
+      "type": "Develops the argument",
+      "why": "Both studies examine how an inherited world of meaning can be transformed by a change in the reader's recognition.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 36,
+          "endpoint": "static:unsealed/unsealing-the-reader.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 36,
+          "endpoint": "static:big-religious-history-20261202/personal-apocalypse-and-spiritual-transformation.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/personal-apocalypse-and-spiritual-transformation.html",
+      "to": "reader:cognitive-gnosticism",
+      "type": "Develops the argument",
+      "why": "The personal-apocalypse proposal extends the account of recognition into a life-course comparison with Eden and public responsibility.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 37,
+          "endpoint": "static:big-religious-history-20261202/personal-apocalypse-and-spiritual-transformation.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 37,
+          "endpoint": "reader:cognitive-gnosticism"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "reader:cognitive-gnosticism",
+      "to": "static:big-religious-history-20261202/personal-apocalypse-and-spiritual-transformation.html",
+      "type": "Develops the argument",
+      "why": "The personal-apocalypse proposal extends the account of recognition into a life-course comparison with Eden and public responsibility.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 37,
+          "endpoint": "reader:cognitive-gnosticism"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 37,
+          "endpoint": "static:big-religious-history-20261202/personal-apocalypse-and-spiritual-transformation.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/personal-apocalypse-and-spiritual-transformation.html",
+      "to": "reader:apocalyptic-repair-theology",
+      "type": "Develops the argument",
+      "why": "Personal recognition is connected to conduct, continuing care, and the public work of repair.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 38,
+          "endpoint": "static:big-religious-history-20261202/personal-apocalypse-and-spiritual-transformation.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 38,
+          "endpoint": "reader:apocalyptic-repair-theology"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "reader:apocalyptic-repair-theology",
+      "to": "static:big-religious-history-20261202/personal-apocalypse-and-spiritual-transformation.html",
+      "type": "Develops the argument",
+      "why": "Personal recognition is connected to conduct, continuing care, and the public work of repair.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 38,
+          "endpoint": "reader:apocalyptic-repair-theology"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 38,
+          "endpoint": "static:big-religious-history-20261202/personal-apocalypse-and-spiritual-transformation.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/personal-apocalypse-and-spiritual-transformation.html",
+      "to": "static:big-religious-history-20261202/collective-moral-compass.html",
+      "type": "Develops the argument",
+      "why": "The moral-compass proposal asks how individual recognition can be communicated and sustained through shared institutions.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 39,
+          "endpoint": "static:big-religious-history-20261202/personal-apocalypse-and-spiritual-transformation.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 39,
+          "endpoint": "static:big-religious-history-20261202/collective-moral-compass.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/collective-moral-compass.html",
+      "to": "static:big-religious-history-20261202/personal-apocalypse-and-spiritual-transformation.html",
+      "type": "Develops the argument",
+      "why": "The moral-compass proposal asks how individual recognition can be communicated and sustained through shared institutions.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 39,
+          "endpoint": "static:big-religious-history-20261202/collective-moral-compass.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 39,
+          "endpoint": "static:big-religious-history-20261202/personal-apocalypse-and-spiritual-transformation.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/mesopotamian-religion-and-human-responsibility.html",
+      "to": "static:big-religious-history-20261202/adam-eve-and-mesopotamian-traditions.html",
+      "type": "Develops the argument",
+      "why": "The regional introduction explains the wider social and literary setting of the specific Adam and Eve comparisons.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 40,
+          "endpoint": "static:big-religious-history-20261202/mesopotamian-religion-and-human-responsibility.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 40,
+          "endpoint": "static:big-religious-history-20261202/adam-eve-and-mesopotamian-traditions.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/adam-eve-and-mesopotamian-traditions.html",
+      "to": "static:big-religious-history-20261202/mesopotamian-religion-and-human-responsibility.html",
+      "type": "Develops the argument",
+      "why": "The regional introduction explains the wider social and literary setting of the specific Adam and Eve comparisons.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 40,
+          "endpoint": "static:big-religious-history-20261202/adam-eve-and-mesopotamian-traditions.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 40,
+          "endpoint": "static:big-religious-history-20261202/mesopotamian-religion-and-human-responsibility.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/mesopotamian-religion-and-human-responsibility.html",
+      "to": "reader:flood-inheritance-and-deep-time",
+      "type": "Develops the argument",
+      "why": "The Mesopotamian regional chapter gives context to the existing close comparison of flood traditions and deep time.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 41,
+          "endpoint": "static:big-religious-history-20261202/mesopotamian-religion-and-human-responsibility.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 41,
+          "endpoint": "reader:flood-inheritance-and-deep-time"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "reader:flood-inheritance-and-deep-time",
+      "to": "static:big-religious-history-20261202/mesopotamian-religion-and-human-responsibility.html",
+      "type": "Develops the argument",
+      "why": "The Mesopotamian regional chapter gives context to the existing close comparison of flood traditions and deep time.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 41,
+          "endpoint": "reader:flood-inheritance-and-deep-time"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 41,
+          "endpoint": "static:big-religious-history-20261202/mesopotamian-religion-and-human-responsibility.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/mesopotamian-religion-and-human-responsibility.html",
+      "to": "static:big-religious-history-20261202/indus-world-and-its-neighbors.html",
+      "type": "Develops the argument",
+      "why": "Material exchanges connect the two regional inquiries while their different textual evidence remains explicit.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 42,
+          "endpoint": "static:big-religious-history-20261202/mesopotamian-religion-and-human-responsibility.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 42,
+          "endpoint": "static:big-religious-history-20261202/indus-world-and-its-neighbors.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/indus-world-and-its-neighbors.html",
+      "to": "static:big-religious-history-20261202/mesopotamian-religion-and-human-responsibility.html",
+      "type": "Develops the argument",
+      "why": "Material exchanges connect the two regional inquiries while their different textual evidence remains explicit.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 42,
+          "endpoint": "static:big-religious-history-20261202/indus-world-and-its-neighbors.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 42,
+          "endpoint": "static:big-religious-history-20261202/mesopotamian-religion-and-human-responsibility.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/mesopotamian-religion-and-human-responsibility.html",
+      "to": "reader:topic-origins",
+      "type": "Develops the argument",
+      "why": "Mesopotamian literary contexts extend the origins collection's study of inherited narratives and historical settings.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 43,
+          "endpoint": "static:big-religious-history-20261202/mesopotamian-religion-and-human-responsibility.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 43,
+          "endpoint": "reader:topic-origins"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "reader:topic-origins",
+      "to": "static:big-religious-history-20261202/mesopotamian-religion-and-human-responsibility.html",
+      "type": "Develops the argument",
+      "why": "Mesopotamian literary contexts extend the origins collection's study of inherited narratives and historical settings.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 43,
+          "endpoint": "reader:topic-origins"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 43,
+          "endpoint": "static:big-religious-history-20261202/mesopotamian-religion-and-human-responsibility.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/indus-world-and-its-neighbors.html",
+      "to": "static:big-religious-history-20261202/animals-images-and-sacred-education.html",
+      "type": "Develops the argument",
+      "why": "Animal imagery and unresolved inscriptions offer a comparative case for asking how recognizable images can carry specialized social meanings.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 44,
+          "endpoint": "static:big-religious-history-20261202/indus-world-and-its-neighbors.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 44,
+          "endpoint": "static:big-religious-history-20261202/animals-images-and-sacred-education.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/animals-images-and-sacred-education.html",
+      "to": "static:big-religious-history-20261202/indus-world-and-its-neighbors.html",
+      "type": "Develops the argument",
+      "why": "Animal imagery and unresolved inscriptions offer a comparative case for asking how recognizable images can carry specialized social meanings.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 44,
+          "endpoint": "static:big-religious-history-20261202/animals-images-and-sacred-education.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 44,
+          "endpoint": "static:big-religious-history-20261202/indus-world-and-its-neighbors.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/indus-world-and-its-neighbors.html",
+      "to": "static:comparative-religion/index.html",
+      "type": "Develops the argument",
+      "why": "The Indus investigation expands the comparative collection through a regional study beginning with archaeological evidence.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 45,
+          "endpoint": "static:big-religious-history-20261202/indus-world-and-its-neighbors.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 45,
+          "endpoint": "static:comparative-religion/index.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:comparative-religion/index.html",
+      "to": "static:big-religious-history-20261202/indus-world-and-its-neighbors.html",
+      "type": "Develops the argument",
+      "why": "The Indus investigation expands the comparative collection through a regional study beginning with archaeological evidence.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 45,
+          "endpoint": "static:comparative-religion/index.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 45,
+          "endpoint": "static:big-religious-history-20261202/indus-world-and-its-neighbors.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/collective-moral-compass.html",
+      "to": "reader:apocalyptic-repair-theology",
+      "type": "Develops the argument",
+      "why": "The global moral-compass proposal extends the existing account of repair into cooperation across different religious and philosophical commitments.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 46,
+          "endpoint": "static:big-religious-history-20261202/collective-moral-compass.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 46,
+          "endpoint": "reader:apocalyptic-repair-theology"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "reader:apocalyptic-repair-theology",
+      "to": "static:big-religious-history-20261202/collective-moral-compass.html",
+      "type": "Develops the argument",
+      "why": "The global moral-compass proposal extends the existing account of repair into cooperation across different religious and philosophical commitments.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 46,
+          "endpoint": "reader:apocalyptic-repair-theology"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 46,
+          "endpoint": "static:big-religious-history-20261202/collective-moral-compass.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/collective-moral-compass.html",
+      "to": "reader:scripture-power-and-repair",
+      "type": "Develops the argument",
+      "why": "Both arguments ask how inherited moral commitments can become standards for evaluating authority and correcting harm.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 47,
+          "endpoint": "static:big-religious-history-20261202/collective-moral-compass.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 47,
+          "endpoint": "reader:scripture-power-and-repair"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "reader:scripture-power-and-repair",
+      "to": "static:big-religious-history-20261202/collective-moral-compass.html",
+      "type": "Develops the argument",
+      "why": "Both arguments ask how inherited moral commitments can become standards for evaluating authority and correcting harm.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 47,
+          "endpoint": "reader:scripture-power-and-repair"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 47,
+          "endpoint": "static:big-religious-history-20261202/collective-moral-compass.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/collective-moral-compass.html",
+      "to": "static:religious-development/mythic-literacy-and-political-judgment.html",
+      "type": "Develops the argument",
+      "why": "Education through sacred stories is connected to the capacity to evaluate public authority and sustain responsible leadership.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 48,
+          "endpoint": "static:big-religious-history-20261202/collective-moral-compass.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 48,
+          "endpoint": "static:religious-development/mythic-literacy-and-political-judgment.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:religious-development/mythic-literacy-and-political-judgment.html",
+      "to": "static:big-religious-history-20261202/collective-moral-compass.html",
+      "type": "Develops the argument",
+      "why": "Education through sacred stories is connected to the capacity to evaluate public authority and sustain responsible leadership.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 48,
+          "endpoint": "static:religious-development/mythic-literacy-and-political-judgment.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 48,
+          "endpoint": "static:big-religious-history-20261202/collective-moral-compass.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/collective-moral-compass.html",
+      "to": "static:religious-development/index.html",
+      "type": "Develops the argument",
+      "why": "The proposal for shared moral work develops the collection's questions about agency, obligation, and repair at a global scale.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 49,
+          "endpoint": "static:big-religious-history-20261202/collective-moral-compass.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 49,
+          "endpoint": "static:religious-development/index.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:religious-development/index.html",
+      "to": "static:big-religious-history-20261202/collective-moral-compass.html",
+      "type": "Develops the argument",
+      "why": "The proposal for shared moral work develops the collection's questions about agency, obligation, and repair at a global scale.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 49,
+          "endpoint": "static:religious-development/index.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 49,
+          "endpoint": "static:big-religious-history-20261202/collective-moral-compass.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/index.html",
+      "to": "static:big-religious-history-20261202/greater-works-and-moral-fruit.html",
+      "type": "Develops the argument",
+      "why": "The greater-works argument supplies historical examples through which the broad history can examine the ethical reception of a teaching.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 50,
+          "endpoint": "static:big-religious-history-20261202/index.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 50,
+          "endpoint": "static:big-religious-history-20261202/greater-works-and-moral-fruit.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/greater-works-and-moral-fruit.html",
+      "to": "static:big-religious-history-20261202/index.html",
+      "type": "Develops the argument",
+      "why": "The greater-works argument supplies historical examples through which the broad history can examine the ethical reception of a teaching.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 50,
+          "endpoint": "static:big-religious-history-20261202/greater-works-and-moral-fruit.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 50,
+          "endpoint": "static:big-religious-history-20261202/index.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/index.html",
+      "to": "static:big-religious-history-20261202/canon-conscience-and-revising-christianity.html",
+      "type": "Develops the argument",
+      "why": "The canon-and-conscience study develops the historical guide's proposal to evaluate inherited texts and teachings individually.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 51,
+          "endpoint": "static:big-religious-history-20261202/index.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 51,
+          "endpoint": "static:big-religious-history-20261202/canon-conscience-and-revising-christianity.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/canon-conscience-and-revising-christianity.html",
+      "to": "static:big-religious-history-20261202/index.html",
+      "type": "Develops the argument",
+      "why": "The canon-and-conscience study develops the historical guide's proposal to evaluate inherited texts and teachings individually.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 51,
+          "endpoint": "static:big-religious-history-20261202/canon-conscience-and-revising-christianity.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 51,
+          "endpoint": "static:big-religious-history-20261202/index.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/index.html",
+      "to": "static:big-religious-history-20261202/kingdom-practice-and-resurrection-belief.html",
+      "type": "Develops the argument",
+      "why": "Kingdom practice connects the broad narrative of responsibility to Gospel passages about action, mercy, and care.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 52,
+          "endpoint": "static:big-religious-history-20261202/index.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 52,
+          "endpoint": "static:big-religious-history-20261202/kingdom-practice-and-resurrection-belief.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/kingdom-practice-and-resurrection-belief.html",
+      "to": "static:big-religious-history-20261202/index.html",
+      "type": "Develops the argument",
+      "why": "Kingdom practice connects the broad narrative of responsibility to Gospel passages about action, mercy, and care.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 52,
+          "endpoint": "static:big-religious-history-20261202/kingdom-practice-and-resurrection-belief.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 52,
+          "endpoint": "static:big-religious-history-20261202/index.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/index.html",
+      "to": "static:big-religious-history-20261202/jesus-scripture-and-coming-son-of-man.html",
+      "type": "Develops the argument",
+      "why": "The Son of Man study supplies a focused comparison of scriptural interpretation and the formation of a portrait of Jesus.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 53,
+          "endpoint": "static:big-religious-history-20261202/index.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 53,
+          "endpoint": "static:big-religious-history-20261202/jesus-scripture-and-coming-son-of-man.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/jesus-scripture-and-coming-son-of-man.html",
+      "to": "static:big-religious-history-20261202/index.html",
+      "type": "Develops the argument",
+      "why": "The Son of Man study supplies a focused comparison of scriptural interpretation and the formation of a portrait of Jesus.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 53,
+          "endpoint": "static:big-religious-history-20261202/jesus-scripture-and-coming-son-of-man.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 53,
+          "endpoint": "static:big-religious-history-20261202/index.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/index.html",
+      "to": "static:big-religious-history-20261202/historical-memory-without-central-archive.html",
+      "type": "Develops the argument",
+      "why": "The study of distributed memory explains a proposed mechanism through which teaching and biography can develop differently.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 54,
+          "endpoint": "static:big-religious-history-20261202/index.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 54,
+          "endpoint": "static:big-religious-history-20261202/historical-memory-without-central-archive.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/historical-memory-without-central-archive.html",
+      "to": "static:big-religious-history-20261202/index.html",
+      "type": "Develops the argument",
+      "why": "The study of distributed memory explains a proposed mechanism through which teaching and biography can develop differently.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 54,
+          "endpoint": "static:big-religious-history-20261202/historical-memory-without-central-archive.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 54,
+          "endpoint": "static:big-religious-history-20261202/index.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/index.html",
+      "to": "static:big-religious-history-20261202/historical-jesus-criticism-and-teacher-hypothesis.html",
+      "type": "Develops the argument",
+      "why": "The source-criticism study connects the earlier-founder hypothesis to the broad project's investigation of sacred inheritance.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 55,
+          "endpoint": "static:big-religious-history-20261202/index.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 55,
+          "endpoint": "static:big-religious-history-20261202/historical-jesus-criticism-and-teacher-hypothesis.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/historical-jesus-criticism-and-teacher-hypothesis.html",
+      "to": "static:big-religious-history-20261202/index.html",
+      "type": "Develops the argument",
+      "why": "The source-criticism study connects the earlier-founder hypothesis to the broad project's investigation of sacred inheritance.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 55,
+          "endpoint": "static:big-religious-history-20261202/historical-jesus-criticism-and-teacher-hypothesis.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 55,
+          "endpoint": "static:big-religious-history-20261202/index.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/greater-works-and-moral-fruit.html",
+      "to": "static:big-religious-history-20261202/kingdom-practice-and-resurrection-belief.html",
+      "type": "Develops the argument",
+      "why": "Historical moral practice and close readings of kingdom passages jointly develop the proposal to assess teachings through responsible conduct.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 56,
+          "endpoint": "static:big-religious-history-20261202/greater-works-and-moral-fruit.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 56,
+          "endpoint": "static:big-religious-history-20261202/kingdom-practice-and-resurrection-belief.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/kingdom-practice-and-resurrection-belief.html",
+      "to": "static:big-religious-history-20261202/greater-works-and-moral-fruit.html",
+      "type": "Develops the argument",
+      "why": "Historical moral practice and close readings of kingdom passages jointly develop the proposal to assess teachings through responsible conduct.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 56,
+          "endpoint": "static:big-religious-history-20261202/kingdom-practice-and-resurrection-belief.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 56,
+          "endpoint": "static:big-religious-history-20261202/greater-works-and-moral-fruit.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/canon-conscience-and-revising-christianity.html",
+      "to": "static:big-religious-history-20261202/kingdom-practice-and-resurrection-belief.html",
+      "type": "Develops the argument",
+      "why": "The freedom to evaluate texts individually is applied to the relationship between kingdom practice and resurrection belief.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 57,
+          "endpoint": "static:big-religious-history-20261202/canon-conscience-and-revising-christianity.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 57,
+          "endpoint": "static:big-religious-history-20261202/kingdom-practice-and-resurrection-belief.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/kingdom-practice-and-resurrection-belief.html",
+      "to": "static:big-religious-history-20261202/canon-conscience-and-revising-christianity.html",
+      "type": "Develops the argument",
+      "why": "The freedom to evaluate texts individually is applied to the relationship between kingdom practice and resurrection belief.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 57,
+          "endpoint": "static:big-religious-history-20261202/kingdom-practice-and-resurrection-belief.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 57,
+          "endpoint": "static:big-religious-history-20261202/canon-conscience-and-revising-christianity.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/greater-works-and-moral-fruit.html",
+      "to": "static:big-religious-history-20261202/canon-conscience-and-revising-christianity.html",
+      "type": "Develops the argument",
+      "why": "The greater-works argument gives reasons to value particular teachings while the canon study distinguishes that judgment from blanket textual infallibility.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 58,
+          "endpoint": "static:big-religious-history-20261202/greater-works-and-moral-fruit.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 58,
+          "endpoint": "static:big-religious-history-20261202/canon-conscience-and-revising-christianity.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/canon-conscience-and-revising-christianity.html",
+      "to": "static:big-religious-history-20261202/greater-works-and-moral-fruit.html",
+      "type": "Develops the argument",
+      "why": "The greater-works argument gives reasons to value particular teachings while the canon study distinguishes that judgment from blanket textual infallibility.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 58,
+          "endpoint": "static:big-religious-history-20261202/canon-conscience-and-revising-christianity.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 58,
+          "endpoint": "static:big-religious-history-20261202/greater-works-and-moral-fruit.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/greater-works-and-moral-fruit.html",
+      "to": "static:big-religious-history-20261202/collective-moral-compass.html",
+      "type": "Develops the argument",
+      "why": "Historical acts of care provide cases for the proposal to make moral commitments durable through institutions.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 59,
+          "endpoint": "static:big-religious-history-20261202/greater-works-and-moral-fruit.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 59,
+          "endpoint": "static:big-religious-history-20261202/collective-moral-compass.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/collective-moral-compass.html",
+      "to": "static:big-religious-history-20261202/greater-works-and-moral-fruit.html",
+      "type": "Develops the argument",
+      "why": "Historical acts of care provide cases for the proposal to make moral commitments durable through institutions.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 59,
+          "endpoint": "static:big-religious-history-20261202/collective-moral-compass.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 59,
+          "endpoint": "static:big-religious-history-20261202/greater-works-and-moral-fruit.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/greater-works-and-moral-fruit.html",
+      "to": "static:big-religious-history-20261202/personal-apocalypse-and-spiritual-transformation.html",
+      "type": "Develops the argument",
+      "why": "The ethical effects of recognition are examined through documented actions and the proposal that understanding should change conduct.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 60,
+          "endpoint": "static:big-religious-history-20261202/greater-works-and-moral-fruit.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 60,
+          "endpoint": "static:big-religious-history-20261202/personal-apocalypse-and-spiritual-transformation.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/personal-apocalypse-and-spiritual-transformation.html",
+      "to": "static:big-religious-history-20261202/greater-works-and-moral-fruit.html",
+      "type": "Develops the argument",
+      "why": "The ethical effects of recognition are examined through documented actions and the proposal that understanding should change conduct.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 60,
+          "endpoint": "static:big-religious-history-20261202/personal-apocalypse-and-spiritual-transformation.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 60,
+          "endpoint": "static:big-religious-history-20261202/greater-works-and-moral-fruit.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/greater-works-and-moral-fruit.html",
+      "to": "static:big-religious-history-20261202/eden-childhood-and-responsibility.html",
+      "type": "Develops the argument",
+      "why": "The childhood-to-responsibility interpretation and the greater-works argument both ask how people become capable of sustaining care for others.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 61,
+          "endpoint": "static:big-religious-history-20261202/greater-works-and-moral-fruit.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 61,
+          "endpoint": "static:big-religious-history-20261202/eden-childhood-and-responsibility.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/eden-childhood-and-responsibility.html",
+      "to": "static:big-religious-history-20261202/greater-works-and-moral-fruit.html",
+      "type": "Develops the argument",
+      "why": "The childhood-to-responsibility interpretation and the greater-works argument both ask how people become capable of sustaining care for others.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 61,
+          "endpoint": "static:big-religious-history-20261202/eden-childhood-and-responsibility.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 61,
+          "endpoint": "static:big-religious-history-20261202/greater-works-and-moral-fruit.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/greater-works-and-moral-fruit.html",
+      "to": "reader:apocalyptic-repair-theology",
+      "type": "Develops the argument",
+      "why": "The historical case studies make the repair argument concrete through continuing care and moral reform.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 62,
+          "endpoint": "static:big-religious-history-20261202/greater-works-and-moral-fruit.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 62,
+          "endpoint": "reader:apocalyptic-repair-theology"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "reader:apocalyptic-repair-theology",
+      "to": "static:big-religious-history-20261202/greater-works-and-moral-fruit.html",
+      "type": "Develops the argument",
+      "why": "The historical case studies make the repair argument concrete through continuing care and moral reform.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 62,
+          "endpoint": "reader:apocalyptic-repair-theology"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 62,
+          "endpoint": "static:big-religious-history-20261202/greater-works-and-moral-fruit.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/greater-works-and-moral-fruit.html",
+      "to": "reader:christ-as-an-inner-model",
+      "type": "Develops the argument",
+      "why": "The examples investigate how an internalized account of Jesus can shape practical action and moral judgment.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 63,
+          "endpoint": "static:big-religious-history-20261202/greater-works-and-moral-fruit.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 63,
+          "endpoint": "reader:christ-as-an-inner-model"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "reader:christ-as-an-inner-model",
+      "to": "static:big-religious-history-20261202/greater-works-and-moral-fruit.html",
+      "type": "Develops the argument",
+      "why": "The examples investigate how an internalized account of Jesus can shape practical action and moral judgment.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 63,
+          "endpoint": "reader:christ-as-an-inner-model"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 63,
+          "endpoint": "static:big-religious-history-20261202/greater-works-and-moral-fruit.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/canon-conscience-and-revising-christianity.html",
+      "to": "static:big-religious-history-20261202/collective-moral-compass.html",
+      "type": "Develops the argument",
+      "why": "Conscience and textual judgment contribute to a shared moral practice that remains open to correction across traditions.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 64,
+          "endpoint": "static:big-religious-history-20261202/canon-conscience-and-revising-christianity.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 64,
+          "endpoint": "static:big-religious-history-20261202/collective-moral-compass.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/collective-moral-compass.html",
+      "to": "static:big-religious-history-20261202/canon-conscience-and-revising-christianity.html",
+      "type": "Develops the argument",
+      "why": "Conscience and textual judgment contribute to a shared moral practice that remains open to correction across traditions.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 64,
+          "endpoint": "static:big-religious-history-20261202/collective-moral-compass.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 64,
+          "endpoint": "static:big-religious-history-20261202/canon-conscience-and-revising-christianity.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/canon-conscience-and-revising-christianity.html",
+      "to": "reader:research-method",
+      "type": "Develops the argument",
+      "why": "The canon inquiry distinguishes authorial judgment, source testimony, historical attribution, and theological commitment.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 65,
+          "endpoint": "static:big-religious-history-20261202/canon-conscience-and-revising-christianity.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 65,
+          "endpoint": "reader:research-method"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "reader:research-method",
+      "to": "static:big-religious-history-20261202/canon-conscience-and-revising-christianity.html",
+      "type": "Develops the argument",
+      "why": "The canon inquiry distinguishes authorial judgment, source testimony, historical attribution, and theological commitment.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 65,
+          "endpoint": "reader:research-method"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 65,
+          "endpoint": "static:big-religious-history-20261202/canon-conscience-and-revising-christianity.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/canon-conscience-and-revising-christianity.html",
+      "to": "static:jesus-ethics-20261105/early-resurrection-accounts-and-source-criticism.html",
+      "type": "Develops the argument",
+      "why": "The new constructive argument uses the earlier source study's distinctions among early resurrection proclamation and later narrative forms.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 66,
+          "endpoint": "static:big-religious-history-20261202/canon-conscience-and-revising-christianity.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 66,
+          "endpoint": "static:jesus-ethics-20261105/early-resurrection-accounts-and-source-criticism.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:jesus-ethics-20261105/early-resurrection-accounts-and-source-criticism.html",
+      "to": "static:big-religious-history-20261202/canon-conscience-and-revising-christianity.html",
+      "type": "Develops the argument",
+      "why": "The new constructive argument uses the earlier source study's distinctions among early resurrection proclamation and later narrative forms.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 66,
+          "endpoint": "static:jesus-ethics-20261105/early-resurrection-accounts-and-source-criticism.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 66,
+          "endpoint": "static:big-religious-history-20261202/canon-conscience-and-revising-christianity.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/canon-conscience-and-revising-christianity.html",
+      "to": "static:jesus-ethics-20261105/christianity-after-bodily-resurrection.html",
+      "type": "Develops the argument",
+      "why": "The earlier discussion of possible Christian futures is extended through numbered principles for evaluating texts and traditions.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 67,
+          "endpoint": "static:big-religious-history-20261202/canon-conscience-and-revising-christianity.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 67,
+          "endpoint": "static:jesus-ethics-20261105/christianity-after-bodily-resurrection.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:jesus-ethics-20261105/christianity-after-bodily-resurrection.html",
+      "to": "static:big-religious-history-20261202/canon-conscience-and-revising-christianity.html",
+      "type": "Develops the argument",
+      "why": "The earlier discussion of possible Christian futures is extended through numbered principles for evaluating texts and traditions.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 67,
+          "endpoint": "static:jesus-ethics-20261105/christianity-after-bodily-resurrection.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 67,
+          "endpoint": "static:big-religious-history-20261202/canon-conscience-and-revising-christianity.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/canon-conscience-and-revising-christianity.html",
+      "to": "static:jesus-resurrection-empire-20261109/canon-coercion-and-nag-hammadi-survival.html",
+      "type": "Develops the argument",
+      "why": "The institutional history of canon boundaries supplies context for present decisions about canonical and noncanonical reading.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 68,
+          "endpoint": "static:big-religious-history-20261202/canon-conscience-and-revising-christianity.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 68,
+          "endpoint": "static:jesus-resurrection-empire-20261109/canon-coercion-and-nag-hammadi-survival.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:jesus-resurrection-empire-20261109/canon-coercion-and-nag-hammadi-survival.html",
+      "to": "static:big-religious-history-20261202/canon-conscience-and-revising-christianity.html",
+      "type": "Develops the argument",
+      "why": "The institutional history of canon boundaries supplies context for present decisions about canonical and noncanonical reading.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 68,
+          "endpoint": "static:jesus-resurrection-empire-20261109/canon-coercion-and-nag-hammadi-survival.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 68,
+          "endpoint": "static:big-religious-history-20261202/canon-conscience-and-revising-christianity.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/canon-conscience-and-revising-christianity.html",
+      "to": "reader:gnostic-canonical-gospels-telling-the-truth",
+      "type": "Develops the argument",
+      "why": "Both studies examine whether canonical membership determines a text's historical or ethical authority.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 69,
+          "endpoint": "static:big-religious-history-20261202/canon-conscience-and-revising-christianity.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 69,
+          "endpoint": "reader:gnostic-canonical-gospels-telling-the-truth"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "reader:gnostic-canonical-gospels-telling-the-truth",
+      "to": "static:big-religious-history-20261202/canon-conscience-and-revising-christianity.html",
+      "type": "Develops the argument",
+      "why": "Both studies examine whether canonical membership determines a text's historical or ethical authority.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 69,
+          "endpoint": "reader:gnostic-canonical-gospels-telling-the-truth"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 69,
+          "endpoint": "static:big-religious-history-20261202/canon-conscience-and-revising-christianity.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/kingdom-practice-and-resurrection-belief.html",
+      "to": "static:big-religious-history-20261202/personal-apocalypse-and-spiritual-transformation.html",
+      "type": "Develops the argument",
+      "why": "The reading of kingdom practice connects personal transformation to concrete conduct and responsibility.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 70,
+          "endpoint": "static:big-religious-history-20261202/kingdom-practice-and-resurrection-belief.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 70,
+          "endpoint": "static:big-religious-history-20261202/personal-apocalypse-and-spiritual-transformation.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/personal-apocalypse-and-spiritual-transformation.html",
+      "to": "static:big-religious-history-20261202/kingdom-practice-and-resurrection-belief.html",
+      "type": "Develops the argument",
+      "why": "The reading of kingdom practice connects personal transformation to concrete conduct and responsibility.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 70,
+          "endpoint": "static:big-religious-history-20261202/personal-apocalypse-and-spiritual-transformation.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 70,
+          "endpoint": "static:big-religious-history-20261202/kingdom-practice-and-resurrection-belief.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/kingdom-practice-and-resurrection-belief.html",
+      "to": "reader:apocalyptic-repair-theology",
+      "type": "Develops the argument",
+      "why": "The Gospel readings give the repair proposal particular passages concerning mercy, action, and care.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 71,
+          "endpoint": "static:big-religious-history-20261202/kingdom-practice-and-resurrection-belief.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 71,
+          "endpoint": "reader:apocalyptic-repair-theology"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "reader:apocalyptic-repair-theology",
+      "to": "static:big-religious-history-20261202/kingdom-practice-and-resurrection-belief.html",
+      "type": "Develops the argument",
+      "why": "The Gospel readings give the repair proposal particular passages concerning mercy, action, and care.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 71,
+          "endpoint": "reader:apocalyptic-repair-theology"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 71,
+          "endpoint": "static:big-religious-history-20261202/kingdom-practice-and-resurrection-belief.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/kingdom-practice-and-resurrection-belief.html",
+      "to": "static:jesus-ethics-20261105/christianity-after-bodily-resurrection.html",
+      "type": "Develops the argument",
+      "why": "The new close reading develops the earlier proposal for Christian practice amid different understandings of resurrection.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 72,
+          "endpoint": "static:big-religious-history-20261202/kingdom-practice-and-resurrection-belief.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 72,
+          "endpoint": "static:jesus-ethics-20261105/christianity-after-bodily-resurrection.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:jesus-ethics-20261105/christianity-after-bodily-resurrection.html",
+      "to": "static:big-religious-history-20261202/kingdom-practice-and-resurrection-belief.html",
+      "type": "Develops the argument",
+      "why": "The new close reading develops the earlier proposal for Christian practice amid different understandings of resurrection.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 72,
+          "endpoint": "static:jesus-ethics-20261105/christianity-after-bodily-resurrection.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 72,
+          "endpoint": "static:big-religious-history-20261202/kingdom-practice-and-resurrection-belief.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/kingdom-practice-and-resurrection-belief.html",
+      "to": "static:jesus-ethics-20261105/would-jesus-oppose-the-resurrection-gospel.html",
+      "type": "Develops the argument",
+      "why": "The studies compare the authority of Easter proclamation with Gospel demands concerning conduct and mercy.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 73,
+          "endpoint": "static:big-religious-history-20261202/kingdom-practice-and-resurrection-belief.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 73,
+          "endpoint": "static:jesus-ethics-20261105/would-jesus-oppose-the-resurrection-gospel.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:jesus-ethics-20261105/would-jesus-oppose-the-resurrection-gospel.html",
+      "to": "static:big-religious-history-20261202/kingdom-practice-and-resurrection-belief.html",
+      "type": "Develops the argument",
+      "why": "The studies compare the authority of Easter proclamation with Gospel demands concerning conduct and mercy.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 73,
+          "endpoint": "static:jesus-ethics-20261105/would-jesus-oppose-the-resurrection-gospel.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 73,
+          "endpoint": "static:big-religious-history-20261202/kingdom-practice-and-resurrection-belief.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/kingdom-practice-and-resurrection-belief.html",
+      "to": "reader:topic-jesus",
+      "type": "Develops the argument",
+      "why": "The Jesus collection gains a focused argument about participation in kingdom practice and differing resurrection commitments.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 74,
+          "endpoint": "static:big-religious-history-20261202/kingdom-practice-and-resurrection-belief.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 74,
+          "endpoint": "reader:topic-jesus"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "reader:topic-jesus",
+      "to": "static:big-religious-history-20261202/kingdom-practice-and-resurrection-belief.html",
+      "type": "Develops the argument",
+      "why": "The Jesus collection gains a focused argument about participation in kingdom practice and differing resurrection commitments.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 74,
+          "endpoint": "reader:topic-jesus"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 74,
+          "endpoint": "static:big-religious-history-20261202/kingdom-practice-and-resurrection-belief.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/jesus-scripture-and-coming-son-of-man.html",
+      "to": "static:big-religious-history-20261202/historical-jesus-criticism-and-teacher-hypothesis.html",
+      "type": "Develops the argument",
+      "why": "Different Son of Man formulations inform the inquiry into how a teacher's later identity and remembered biography were constructed.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 75,
+          "endpoint": "static:big-religious-history-20261202/jesus-scripture-and-coming-son-of-man.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 75,
+          "endpoint": "static:big-religious-history-20261202/historical-jesus-criticism-and-teacher-hypothesis.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/historical-jesus-criticism-and-teacher-hypothesis.html",
+      "to": "static:big-religious-history-20261202/jesus-scripture-and-coming-son-of-man.html",
+      "type": "Develops the argument",
+      "why": "Different Son of Man formulations inform the inquiry into how a teacher's later identity and remembered biography were constructed.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 75,
+          "endpoint": "static:big-religious-history-20261202/historical-jesus-criticism-and-teacher-hypothesis.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 75,
+          "endpoint": "static:big-religious-history-20261202/jesus-scripture-and-coming-son-of-man.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/jesus-scripture-and-coming-son-of-man.html",
+      "to": "static:big-religious-history-20261202/collective-moral-compass.html",
+      "type": "Develops the argument",
+      "why": "The comparison of judgment on authority with responsible conduct opens a route to the collective moral-compass proposal.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 76,
+          "endpoint": "static:big-religious-history-20261202/jesus-scripture-and-coming-son-of-man.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 76,
+          "endpoint": "static:big-religious-history-20261202/collective-moral-compass.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/collective-moral-compass.html",
+      "to": "static:big-religious-history-20261202/jesus-scripture-and-coming-son-of-man.html",
+      "type": "Develops the argument",
+      "why": "The comparison of judgment on authority with responsible conduct opens a route to the collective moral-compass proposal.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 76,
+          "endpoint": "static:big-religious-history-20261202/collective-moral-compass.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 76,
+          "endpoint": "static:big-religious-history-20261202/jesus-scripture-and-coming-son-of-man.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/jesus-scripture-and-coming-son-of-man.html",
+      "to": "static:prophecy-patterns-20261105/prophecy-recurring-patterns-and-corrective-word.html",
+      "type": "Develops the argument",
+      "why": "Danielic imagery and Gospel interpretation provide a textual comparison for the existing recurring-pattern prophecy argument.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 77,
+          "endpoint": "static:big-religious-history-20261202/jesus-scripture-and-coming-son-of-man.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 77,
+          "endpoint": "static:prophecy-patterns-20261105/prophecy-recurring-patterns-and-corrective-word.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:prophecy-patterns-20261105/prophecy-recurring-patterns-and-corrective-word.html",
+      "to": "static:big-religious-history-20261202/jesus-scripture-and-coming-son-of-man.html",
+      "type": "Develops the argument",
+      "why": "Danielic imagery and Gospel interpretation provide a textual comparison for the existing recurring-pattern prophecy argument.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 77,
+          "endpoint": "static:prophecy-patterns-20261105/prophecy-recurring-patterns-and-corrective-word.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 77,
+          "endpoint": "static:big-religious-history-20261202/jesus-scripture-and-coming-son-of-man.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/jesus-scripture-and-coming-son-of-man.html",
+      "to": "reader:daniel-jubilee-and-the-teachers-time",
+      "type": "Develops the argument",
+      "why": "Both studies examine Danielic interpretation while distinguishing scriptural imagery from specific chronological reconstructions.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 78,
+          "endpoint": "static:big-religious-history-20261202/jesus-scripture-and-coming-son-of-man.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 78,
+          "endpoint": "reader:daniel-jubilee-and-the-teachers-time"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "reader:daniel-jubilee-and-the-teachers-time",
+      "to": "static:big-religious-history-20261202/jesus-scripture-and-coming-son-of-man.html",
+      "type": "Develops the argument",
+      "why": "Both studies examine Danielic interpretation while distinguishing scriptural imagery from specific chronological reconstructions.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 78,
+          "endpoint": "reader:daniel-jubilee-and-the-teachers-time"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 78,
+          "endpoint": "static:big-religious-history-20261202/jesus-scripture-and-coming-son-of-man.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/jesus-scripture-and-coming-son-of-man.html",
+      "to": "reader:topic-jesus",
+      "type": "Develops the argument",
+      "why": "The Jesus collection gains a study of scriptural competence and the debate over the coming Son of Man.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 79,
+          "endpoint": "static:big-religious-history-20261202/jesus-scripture-and-coming-son-of-man.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 79,
+          "endpoint": "reader:topic-jesus"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "reader:topic-jesus",
+      "to": "static:big-religious-history-20261202/jesus-scripture-and-coming-son-of-man.html",
+      "type": "Develops the argument",
+      "why": "The Jesus collection gains a study of scriptural competence and the debate over the coming Son of Man.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 79,
+          "endpoint": "reader:topic-jesus"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 79,
+          "endpoint": "static:big-religious-history-20261202/jesus-scripture-and-coming-son-of-man.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/historical-memory-without-central-archive.html",
+      "to": "static:big-religious-history-20261202/historical-jesus-criticism-and-teacher-hypothesis.html",
+      "type": "Develops the argument",
+      "why": "The proposed mechanics of distributed memory provide a setting for assessing whether a founder's biography could have been chronologically relocated.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 80,
+          "endpoint": "static:big-religious-history-20261202/historical-memory-without-central-archive.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 80,
+          "endpoint": "static:big-religious-history-20261202/historical-jesus-criticism-and-teacher-hypothesis.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/historical-jesus-criticism-and-teacher-hypothesis.html",
+      "to": "static:big-religious-history-20261202/historical-memory-without-central-archive.html",
+      "type": "Develops the argument",
+      "why": "The proposed mechanics of distributed memory provide a setting for assessing whether a founder's biography could have been chronologically relocated.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 80,
+          "endpoint": "static:big-religious-history-20261202/historical-jesus-criticism-and-teacher-hypothesis.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 80,
+          "endpoint": "static:big-religious-history-20261202/historical-memory-without-central-archive.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/historical-memory-without-central-archive.html",
+      "to": "reader:earlier-teacher-displaced-biography",
+      "type": "Develops the argument",
+      "why": "The new memory study develops the existing displaced-biography proposal through concrete ancient accounts of testimony and narrative arrangement.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 81,
+          "endpoint": "static:big-religious-history-20261202/historical-memory-without-central-archive.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 81,
+          "endpoint": "reader:earlier-teacher-displaced-biography"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "reader:earlier-teacher-displaced-biography",
+      "to": "static:big-religious-history-20261202/historical-memory-without-central-archive.html",
+      "type": "Develops the argument",
+      "why": "The new memory study develops the existing displaced-biography proposal through concrete ancient accounts of testimony and narrative arrangement.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 81,
+          "endpoint": "reader:earlier-teacher-displaced-biography"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 81,
+          "endpoint": "static:big-religious-history-20261202/historical-memory-without-central-archive.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/historical-memory-without-central-archive.html",
+      "to": "reader:jesus-teacher-of-righteousness-hypothesis",
+      "type": "Develops the argument",
+      "why": "The full Teacher identity hypothesis gains a focused examination of its proposed mechanism of historical memory and preservation.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 82,
+          "endpoint": "static:big-religious-history-20261202/historical-memory-without-central-archive.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 82,
+          "endpoint": "reader:jesus-teacher-of-righteousness-hypothesis"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "reader:jesus-teacher-of-righteousness-hypothesis",
+      "to": "static:big-religious-history-20261202/historical-memory-without-central-archive.html",
+      "type": "Develops the argument",
+      "why": "The full Teacher identity hypothesis gains a focused examination of its proposed mechanism of historical memory and preservation.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 82,
+          "endpoint": "reader:jesus-teacher-of-righteousness-hypothesis"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 82,
+          "endpoint": "static:big-religious-history-20261202/historical-memory-without-central-archive.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/historical-memory-without-central-archive.html",
+      "to": "reader:manuscripts-movements-and-survival",
+      "type": "Develops the argument",
+      "why": "Both studies investigate how communities preserve texts and teachings through disruption and dispersed transmission.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 83,
+          "endpoint": "static:big-religious-history-20261202/historical-memory-without-central-archive.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 83,
+          "endpoint": "reader:manuscripts-movements-and-survival"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "reader:manuscripts-movements-and-survival",
+      "to": "static:big-religious-history-20261202/historical-memory-without-central-archive.html",
+      "type": "Develops the argument",
+      "why": "Both studies investigate how communities preserve texts and teachings through disruption and dispersed transmission.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 83,
+          "endpoint": "reader:manuscripts-movements-and-survival"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 83,
+          "endpoint": "static:big-religious-history-20261202/historical-memory-without-central-archive.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/historical-memory-without-central-archive.html",
+      "to": "reader:tor-thomas-and-gnostic-transmission",
+      "type": "Develops the argument",
+      "why": "The account of distributed memory develops the transmission questions connecting the Teacher hypothesis with later interpretive traditions.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 84,
+          "endpoint": "static:big-religious-history-20261202/historical-memory-without-central-archive.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 84,
+          "endpoint": "reader:tor-thomas-and-gnostic-transmission"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "reader:tor-thomas-and-gnostic-transmission",
+      "to": "static:big-religious-history-20261202/historical-memory-without-central-archive.html",
+      "type": "Develops the argument",
+      "why": "The account of distributed memory develops the transmission questions connecting the Teacher hypothesis with later interpretive traditions.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 84,
+          "endpoint": "reader:tor-thomas-and-gnostic-transmission"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 84,
+          "endpoint": "static:big-religious-history-20261202/historical-memory-without-central-archive.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/historical-memory-without-central-archive.html",
+      "to": "reader:flood-inheritance-and-deep-time",
+      "type": "Develops the argument",
+      "why": "The earlier flood inquiry and the new memory study both distinguish preservation of a story from preservation of its original historical setting.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 85,
+          "endpoint": "static:big-religious-history-20261202/historical-memory-without-central-archive.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 85,
+          "endpoint": "reader:flood-inheritance-and-deep-time"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "reader:flood-inheritance-and-deep-time",
+      "to": "static:big-religious-history-20261202/historical-memory-without-central-archive.html",
+      "type": "Develops the argument",
+      "why": "The earlier flood inquiry and the new memory study both distinguish preservation of a story from preservation of its original historical setting.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 85,
+          "endpoint": "reader:flood-inheritance-and-deep-time"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 85,
+          "endpoint": "static:big-religious-history-20261202/historical-memory-without-central-archive.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/historical-jesus-criticism-and-teacher-hypothesis.html",
+      "to": "reader:jesus-teacher-of-righteousness-hypothesis",
+      "type": "Develops the argument",
+      "why": "The central same-founder conjecture is extended by a source-by-source assessment of what criticisms could favor it over competing explanations.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 86,
+          "endpoint": "static:big-religious-history-20261202/historical-jesus-criticism-and-teacher-hypothesis.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 86,
+          "endpoint": "reader:jesus-teacher-of-righteousness-hypothesis"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "reader:jesus-teacher-of-righteousness-hypothesis",
+      "to": "static:big-religious-history-20261202/historical-jesus-criticism-and-teacher-hypothesis.html",
+      "type": "Develops the argument",
+      "why": "The central same-founder conjecture is extended by a source-by-source assessment of what criticisms could favor it over competing explanations.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 86,
+          "endpoint": "reader:jesus-teacher-of-righteousness-hypothesis"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 86,
+          "endpoint": "static:big-religious-history-20261202/historical-jesus-criticism-and-teacher-hypothesis.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/historical-jesus-criticism-and-teacher-hypothesis.html",
+      "to": "reader:earlier-teacher-displaced-biography",
+      "type": "Develops the argument",
+      "why": "The new assessment clarifies how particular findings about sources could strengthen the proposed relocation of an earlier founder's biography.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 87,
+          "endpoint": "static:big-religious-history-20261202/historical-jesus-criticism-and-teacher-hypothesis.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 87,
+          "endpoint": "reader:earlier-teacher-displaced-biography"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "reader:earlier-teacher-displaced-biography",
+      "to": "static:big-religious-history-20261202/historical-jesus-criticism-and-teacher-hypothesis.html",
+      "type": "Develops the argument",
+      "why": "The new assessment clarifies how particular findings about sources could strengthen the proposed relocation of an earlier founder's biography.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 87,
+          "endpoint": "reader:earlier-teacher-displaced-biography"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 87,
+          "endpoint": "static:big-religious-history-20261202/historical-jesus-criticism-and-teacher-hypothesis.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/historical-jesus-criticism-and-teacher-hypothesis.html",
+      "to": "reader:daniel-jubilee-and-the-teachers-time",
+      "type": "Develops the argument",
+      "why": "The criticism study preserves the earlier chronological variants and asks how their textual anchors affect the historical comparison.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 88,
+          "endpoint": "static:big-religious-history-20261202/historical-jesus-criticism-and-teacher-hypothesis.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 88,
+          "endpoint": "reader:daniel-jubilee-and-the-teachers-time"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "reader:daniel-jubilee-and-the-teachers-time",
+      "to": "static:big-religious-history-20261202/historical-jesus-criticism-and-teacher-hypothesis.html",
+      "type": "Develops the argument",
+      "why": "The criticism study preserves the earlier chronological variants and asks how their textual anchors affect the historical comparison.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 88,
+          "endpoint": "reader:daniel-jubilee-and-the-teachers-time"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 88,
+          "endpoint": "static:big-religious-history-20261202/historical-jesus-criticism-and-teacher-hypothesis.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/historical-jesus-criticism-and-teacher-hypothesis.html",
+      "to": "reader:james-and-contested-succession",
+      "type": "Develops the argument",
+      "why": "Paul's references to James and the Lord's brothers connect the identity conjecture to specific questions about kinship, titles, and succession.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 89,
+          "endpoint": "static:big-religious-history-20261202/historical-jesus-criticism-and-teacher-hypothesis.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 89,
+          "endpoint": "reader:james-and-contested-succession"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "reader:james-and-contested-succession",
+      "to": "static:big-religious-history-20261202/historical-jesus-criticism-and-teacher-hypothesis.html",
+      "type": "Develops the argument",
+      "why": "Paul's references to James and the Lord's brothers connect the identity conjecture to specific questions about kinship, titles, and succession.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 89,
+          "endpoint": "reader:james-and-contested-succession"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 89,
+          "endpoint": "static:big-religious-history-20261202/historical-jesus-criticism-and-teacher-hypothesis.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/historical-jesus-criticism-and-teacher-hypothesis.html",
+      "to": "static:big-religious-history-20261202/canon-conscience-and-revising-christianity.html",
+      "type": "Develops the argument",
+      "why": "The two studies distinguish historical judgments about a founder and sources from ethical judgments about what readers should preserve.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 90,
+          "endpoint": "static:big-religious-history-20261202/historical-jesus-criticism-and-teacher-hypothesis.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 90,
+          "endpoint": "static:big-religious-history-20261202/canon-conscience-and-revising-christianity.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
+    },
+    {
+      "from": "static:big-religious-history-20261202/canon-conscience-and-revising-christianity.html",
+      "to": "static:big-religious-history-20261202/historical-jesus-criticism-and-teacher-hypothesis.html",
+      "type": "Develops the argument",
+      "why": "The two studies distinguish historical judgments about a founder and sources from ethical judgments about what readers should preserve.",
+      "evidence": [
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 90,
+          "endpoint": "static:big-religious-history-20261202/canon-conscience-and-revising-christianity.html"
+        },
+        {
+          "path": "big-religious-history-20261202/curated-relationships.json",
+          "relationshipIndex": 90,
+          "endpoint": "static:big-religious-history-20261202/historical-jesus-criticism-and-teacher-hypothesis.html"
+        }
+      ],
+      "origin": "Editorial relationship",
+      "edition": "big-religious-history-20261202"
     }
   ]
 }

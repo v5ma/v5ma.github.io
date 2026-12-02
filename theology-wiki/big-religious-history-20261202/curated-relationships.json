@@ -1,0 +1,462 @@
+{
+  "schema": 1,
+  "edition": "big-religious-history-20261202",
+  "date": "2026-12-02",
+  "relationships": [
+    {
+      "from": "static:big-religious-history-20261202/eden-childhood-and-responsibility.html",
+      "to": "static:big-religious-history-20261202/gobekli-tepe-and-edens-neolithic-world.html",
+      "why": "The childhood interpretation gives the archaeological inquiry its question about provision, learning, and the beginning of responsibility."
+    },
+    {
+      "from": "static:big-religious-history-20261202/eden-childhood-and-responsibility.html",
+      "to": "static:big-religious-history-20261202/from-garden-to-field.html",
+      "why": "The garden-to-field study develops the childhood proposal through the difference between protected participation and full subsistence responsibility."
+    },
+    {
+      "from": "static:big-religious-history-20261202/eden-childhood-and-responsibility.html",
+      "to": "static:big-religious-history-20261202/animals-images-and-sacred-education.html",
+      "why": "The proposed use of animal images in teaching explains how an Eden-like story could acquire different meanings across a person's life."
+    },
+    {
+      "from": "static:big-religious-history-20261202/eden-childhood-and-responsibility.html",
+      "to": "static:big-religious-history-20261202/adam-eve-and-mesopotamian-traditions.html",
+      "why": "Specific Mesopotamian comparisons place the Eden interpretation beside earlier questions about creation, labor, plants, knowledge, and life."
+    },
+    {
+      "from": "static:big-religious-history-20261202/eden-childhood-and-responsibility.html",
+      "to": "static:big-religious-history-20261202/eden-childhood-knowledge-and-original-sin.html",
+      "why": "The childhood reading is developed alongside interpretations of knowledge, moral agency, disobedience, and inherited sin."
+    },
+    {
+      "from": "static:big-religious-history-20261202/gobekli-tepe-and-edens-neolithic-world.html",
+      "to": "static:big-religious-history-20261202/from-garden-to-field.html",
+      "why": "Cereal processing and communal activity provide an archaeological setting for investigating provision, labor, and the agricultural transition."
+    },
+    {
+      "from": "static:big-religious-history-20261202/gobekli-tepe-and-edens-neolithic-world.html",
+      "to": "static:big-religious-history-20261202/animals-images-and-sacred-education.html",
+      "why": "Gobekli Tepe's animal imagery supplies the material case for the proposed investigation of learning through familiar sacred images."
+    },
+    {
+      "from": "static:big-religious-history-20261202/from-garden-to-field.html",
+      "to": "static:big-religious-history-20261202/adam-eve-and-mesopotamian-traditions.html",
+      "why": "Mesopotamian creation stories explicitly connect human origins to work, giving the garden-to-field comparison a concrete literary counterpart."
+    },
+    {
+      "from": "static:big-religious-history-20261202/animals-images-and-sacred-education.html",
+      "to": "static:big-religious-history-20261202/eden-childhood-knowledge-and-original-sin.html",
+      "why": "Teaching through images and the development of moral discernment are complementary parts of the childhood interpretation."
+    },
+    {
+      "from": "static:big-religious-history-20261202/adam-eve-and-mesopotamian-traditions.html",
+      "to": "static:big-religious-history-20261202/eden-childhood-knowledge-and-original-sin.html",
+      "why": "Comparing earlier origin stories with later interpretations of Eden helps distinguish literary motifs, moral readings, and inherited doctrinal claims."
+    },
+    {
+      "from": "static:big-religious-history-20261202/eden-childhood-and-responsibility.html",
+      "to": "reader:home",
+      "why": "The Eden proposal opens a new route from the wiki's central inquiry into childhood, inherited stories, and responsibility."
+    },
+    {
+      "from": "static:big-religious-history-20261202/eden-childhood-and-responsibility.html",
+      "to": "reader:topic-origins",
+      "why": "The origins collection gains a developmental Eden hypothesis grounded in a specific archaeological and literary investigation."
+    },
+    {
+      "from": "static:big-religious-history-20261202/eden-childhood-and-responsibility.html",
+      "to": "static:purpose/index.html",
+      "why": "The Eden reading develops the purpose letter's search for an interpretation that changes inherited understanding."
+    },
+    {
+      "from": "static:big-religious-history-20261202/eden-childhood-and-responsibility.html",
+      "to": "reader:connected-arguments",
+      "why": "The childhood proposal connects the wiki's arguments about knowledge, responsibility, sacred inheritance, and repair."
+    },
+    {
+      "from": "static:big-religious-history-20261202/eden-childhood-and-responsibility.html",
+      "to": "static:prophecy-patterns-20261105/prophecy-recurring-patterns-and-corrective-word.html",
+      "why": "The Eden proposal considers a recurring experience within human lives, providing a developmental comparison for recurring-pattern interpretation."
+    },
+    {
+      "from": "static:big-religious-history-20261202/animals-images-and-sacred-education.html",
+      "to": "reader:cognitive-gnosticism",
+      "why": "Changing understanding of familiar images connects sacred education with the wiki's account of recognition and cognitive transformation."
+    },
+    {
+      "from": "static:big-religious-history-20261202/animals-images-and-sacred-education.html",
+      "to": "static:religious-development/mythic-literacy-and-political-judgment.html",
+      "why": "Both inquiries ask how learning a story can develop into the capacity to interpret symbols and judge authority."
+    },
+    {
+      "from": "static:big-religious-history-20261202/adam-eve-and-mesopotamian-traditions.html",
+      "to": "reader:flood-inheritance-and-deep-time",
+      "why": "The Mesopotamian Eden comparisons extend the existing inquiry into the preservation and transformation of origin and catastrophe stories."
+    },
+    {
+      "from": "static:big-religious-history-20261202/gobekli-tepe-and-edens-neolithic-world.html",
+      "to": "reader:flood-inheritance-and-deep-time",
+      "why": "Both studies distinguish a proposed deep past from the dates of surviving objects, texts, and later interpretations."
+    },
+    {
+      "from": "static:big-religious-history-20261202/adam-eve-and-mesopotamian-traditions.html",
+      "to": "reader:sacred-inheritance-and-rival-continuations",
+      "why": "The regional comparisons investigate how communities preserve and change inherited sacred material while developing different identities."
+    },
+    {
+      "from": "static:big-religious-history-20261202/eden-childhood-knowledge-and-original-sin.html",
+      "to": "static:religious-development/job-satan-and-moral-agency.html",
+      "why": "The Eden reception study connects moral discernment and responsibility with the existing investigation of agency and interpretations of evil."
+    },
+    {
+      "from": "static:big-religious-history-20261202/eden-childhood-knowledge-and-original-sin.html",
+      "to": "static:unsealed/unsealing-the-reader.html",
+      "why": "The movement from inherited innocence to changed understanding gives a developmental comparison for the unsealing of the reader."
+    },
+    {
+      "from": "static:big-religious-history-20261202/from-garden-to-field.html",
+      "to": "reader:scripture-power-and-repair",
+      "why": "The distribution of labor and provision opens a practical question about authority, obligation, and repair."
+    },
+    {
+      "from": "static:big-religious-history-20261202/eden-childhood-and-responsibility.html",
+      "to": "reader:research-method",
+      "why": "The Eden interpretation is identified as an authorial proposal while the sources and the contributions of AI remain separately inspectable."
+    },
+    {
+      "from": "static:big-religious-history-20261202/index.html",
+      "to": "reader:home",
+      "why": "Big Religious History provides a continuous route through the wiki's regional studies and arguments about human responsibility."
+    },
+    {
+      "from": "static:big-religious-history-20261202/index.html",
+      "to": "reader:topic-origins",
+      "why": "The historical guide connects the origins collection to early communal life, regional religious worlds, and the interpretation of inherited stories."
+    },
+    {
+      "from": "static:big-religious-history-20261202/index.html",
+      "to": "static:big-religious-history-20261202/eden-childhood-and-responsibility.html",
+      "why": "The childhood reading of Eden supplies the opening developmental investigation in Big Religious History."
+    },
+    {
+      "from": "static:big-religious-history-20261202/index.html",
+      "to": "static:big-religious-history-20261202/personal-apocalypse-and-spiritual-transformation.html",
+      "why": "Personal transformation connects the broad historical narrative to changes within an individual's understanding and conduct."
+    },
+    {
+      "from": "static:big-religious-history-20261202/index.html",
+      "to": "static:big-religious-history-20261202/mesopotamian-religion-and-human-responsibility.html",
+      "why": "The Mesopotamian introduction supplies regional and literary context for the larger history's creation, labor, and authority questions."
+    },
+    {
+      "from": "static:big-religious-history-20261202/index.html",
+      "to": "static:big-religious-history-20261202/indus-world-and-its-neighbors.html",
+      "why": "The Indus study widens the historical route through material evidence, undeciphered inscriptions, and regional contact."
+    },
+    {
+      "from": "static:big-religious-history-20261202/index.html",
+      "to": "static:big-religious-history-20261202/collective-moral-compass.html",
+      "why": "The shared moral-compass proposal develops the contemporary ethical horizon of the historical inquiry."
+    },
+    {
+      "from": "static:big-religious-history-20261202/index.html",
+      "to": "static:comparative-religion/index.html",
+      "why": "The existing comparative studies provide developed inquiries into revelation and transformation along the new historical route."
+    },
+    {
+      "from": "static:big-religious-history-20261202/index.html",
+      "to": "static:comparative-religion/egypt-emanation/index.html",
+      "why": "The Egyptian collection supplies an established regional branch concerning judgment, transformation, and the ancestry of ideas."
+    },
+    {
+      "from": "static:big-religious-history-20261202/index.html",
+      "to": "static:religious-development/index.html",
+      "why": "The religious-development collection connects historical interpretation with agency, responsibility, and the repair of a shared world."
+    },
+    {
+      "from": "static:big-religious-history-20261202/personal-apocalypse-and-spiritual-transformation.html",
+      "to": "static:big-religious-history-20261202/eden-childhood-and-responsibility.html",
+      "why": "The two articles compare entry into practical responsibility with a later transformation of how those responsibilities are understood."
+    },
+    {
+      "from": "static:big-religious-history-20261202/personal-apocalypse-and-spiritual-transformation.html",
+      "to": "static:big-religious-history-20261202/eden-childhood-knowledge-and-original-sin.html",
+      "why": "The interpretation of knowledge and childhood connects Eden's reception to later experiences of recognition and renewed understanding."
+    },
+    {
+      "from": "static:big-religious-history-20261202/personal-apocalypse-and-spiritual-transformation.html",
+      "to": "static:unsealed/unsealing-the-reader.html",
+      "why": "Both studies examine how an inherited world of meaning can be transformed by a change in the reader's recognition."
+    },
+    {
+      "from": "static:big-religious-history-20261202/personal-apocalypse-and-spiritual-transformation.html",
+      "to": "reader:cognitive-gnosticism",
+      "why": "The personal-apocalypse proposal extends the account of recognition into a life-course comparison with Eden and public responsibility."
+    },
+    {
+      "from": "static:big-religious-history-20261202/personal-apocalypse-and-spiritual-transformation.html",
+      "to": "reader:apocalyptic-repair-theology",
+      "why": "Personal recognition is connected to conduct, continuing care, and the public work of repair."
+    },
+    {
+      "from": "static:big-religious-history-20261202/personal-apocalypse-and-spiritual-transformation.html",
+      "to": "static:big-religious-history-20261202/collective-moral-compass.html",
+      "why": "The moral-compass proposal asks how individual recognition can be communicated and sustained through shared institutions."
+    },
+    {
+      "from": "static:big-religious-history-20261202/mesopotamian-religion-and-human-responsibility.html",
+      "to": "static:big-religious-history-20261202/adam-eve-and-mesopotamian-traditions.html",
+      "why": "The regional introduction explains the wider social and literary setting of the specific Adam and Eve comparisons."
+    },
+    {
+      "from": "static:big-religious-history-20261202/mesopotamian-religion-and-human-responsibility.html",
+      "to": "reader:flood-inheritance-and-deep-time",
+      "why": "The Mesopotamian regional chapter gives context to the existing close comparison of flood traditions and deep time."
+    },
+    {
+      "from": "static:big-religious-history-20261202/mesopotamian-religion-and-human-responsibility.html",
+      "to": "static:big-religious-history-20261202/indus-world-and-its-neighbors.html",
+      "why": "Material exchanges connect the two regional inquiries while their different textual evidence remains explicit."
+    },
+    {
+      "from": "static:big-religious-history-20261202/mesopotamian-religion-and-human-responsibility.html",
+      "to": "reader:topic-origins",
+      "why": "Mesopotamian literary contexts extend the origins collection's study of inherited narratives and historical settings."
+    },
+    {
+      "from": "static:big-religious-history-20261202/indus-world-and-its-neighbors.html",
+      "to": "static:big-religious-history-20261202/animals-images-and-sacred-education.html",
+      "why": "Animal imagery and unresolved inscriptions offer a comparative case for asking how recognizable images can carry specialized social meanings."
+    },
+    {
+      "from": "static:big-religious-history-20261202/indus-world-and-its-neighbors.html",
+      "to": "static:comparative-religion/index.html",
+      "why": "The Indus investigation expands the comparative collection through a regional study beginning with archaeological evidence."
+    },
+    {
+      "from": "static:big-religious-history-20261202/collective-moral-compass.html",
+      "to": "reader:apocalyptic-repair-theology",
+      "why": "The global moral-compass proposal extends the existing account of repair into cooperation across different religious and philosophical commitments."
+    },
+    {
+      "from": "static:big-religious-history-20261202/collective-moral-compass.html",
+      "to": "reader:scripture-power-and-repair",
+      "why": "Both arguments ask how inherited moral commitments can become standards for evaluating authority and correcting harm."
+    },
+    {
+      "from": "static:big-religious-history-20261202/collective-moral-compass.html",
+      "to": "static:religious-development/mythic-literacy-and-political-judgment.html",
+      "why": "Education through sacred stories is connected to the capacity to evaluate public authority and sustain responsible leadership."
+    },
+    {
+      "from": "static:big-religious-history-20261202/collective-moral-compass.html",
+      "to": "static:religious-development/index.html",
+      "why": "The proposal for shared moral work develops the collection's questions about agency, obligation, and repair at a global scale."
+    },
+    {
+      "from": "static:big-religious-history-20261202/index.html",
+      "to": "static:big-religious-history-20261202/greater-works-and-moral-fruit.html",
+      "why": "The greater-works argument supplies historical examples through which the broad history can examine the ethical reception of a teaching."
+    },
+    {
+      "from": "static:big-religious-history-20261202/index.html",
+      "to": "static:big-religious-history-20261202/canon-conscience-and-revising-christianity.html",
+      "why": "The canon-and-conscience study develops the historical guide's proposal to evaluate inherited texts and teachings individually."
+    },
+    {
+      "from": "static:big-religious-history-20261202/index.html",
+      "to": "static:big-religious-history-20261202/kingdom-practice-and-resurrection-belief.html",
+      "why": "Kingdom practice connects the broad narrative of responsibility to Gospel passages about action, mercy, and care."
+    },
+    {
+      "from": "static:big-religious-history-20261202/index.html",
+      "to": "static:big-religious-history-20261202/jesus-scripture-and-coming-son-of-man.html",
+      "why": "The Son of Man study supplies a focused comparison of scriptural interpretation and the formation of a portrait of Jesus."
+    },
+    {
+      "from": "static:big-religious-history-20261202/index.html",
+      "to": "static:big-religious-history-20261202/historical-memory-without-central-archive.html",
+      "why": "The study of distributed memory explains a proposed mechanism through which teaching and biography can develop differently."
+    },
+    {
+      "from": "static:big-religious-history-20261202/index.html",
+      "to": "static:big-religious-history-20261202/historical-jesus-criticism-and-teacher-hypothesis.html",
+      "why": "The source-criticism study connects the earlier-founder hypothesis to the broad project's investigation of sacred inheritance."
+    },
+    {
+      "from": "static:big-religious-history-20261202/greater-works-and-moral-fruit.html",
+      "to": "static:big-religious-history-20261202/kingdom-practice-and-resurrection-belief.html",
+      "why": "Historical moral practice and close readings of kingdom passages jointly develop the proposal to assess teachings through responsible conduct."
+    },
+    {
+      "from": "static:big-religious-history-20261202/canon-conscience-and-revising-christianity.html",
+      "to": "static:big-religious-history-20261202/kingdom-practice-and-resurrection-belief.html",
+      "why": "The freedom to evaluate texts individually is applied to the relationship between kingdom practice and resurrection belief."
+    },
+    {
+      "from": "static:big-religious-history-20261202/greater-works-and-moral-fruit.html",
+      "to": "static:big-religious-history-20261202/canon-conscience-and-revising-christianity.html",
+      "why": "The greater-works argument gives reasons to value particular teachings while the canon study distinguishes that judgment from blanket textual infallibility."
+    },
+    {
+      "from": "static:big-religious-history-20261202/greater-works-and-moral-fruit.html",
+      "to": "static:big-religious-history-20261202/collective-moral-compass.html",
+      "why": "Historical acts of care provide cases for the proposal to make moral commitments durable through institutions."
+    },
+    {
+      "from": "static:big-religious-history-20261202/greater-works-and-moral-fruit.html",
+      "to": "static:big-religious-history-20261202/personal-apocalypse-and-spiritual-transformation.html",
+      "why": "The ethical effects of recognition are examined through documented actions and the proposal that understanding should change conduct."
+    },
+    {
+      "from": "static:big-religious-history-20261202/greater-works-and-moral-fruit.html",
+      "to": "static:big-religious-history-20261202/eden-childhood-and-responsibility.html",
+      "why": "The childhood-to-responsibility interpretation and the greater-works argument both ask how people become capable of sustaining care for others."
+    },
+    {
+      "from": "static:big-religious-history-20261202/greater-works-and-moral-fruit.html",
+      "to": "reader:apocalyptic-repair-theology",
+      "why": "The historical case studies make the repair argument concrete through continuing care and moral reform."
+    },
+    {
+      "from": "static:big-religious-history-20261202/greater-works-and-moral-fruit.html",
+      "to": "reader:christ-as-an-inner-model",
+      "why": "The examples investigate how an internalized account of Jesus can shape practical action and moral judgment."
+    },
+    {
+      "from": "static:big-religious-history-20261202/canon-conscience-and-revising-christianity.html",
+      "to": "static:big-religious-history-20261202/collective-moral-compass.html",
+      "why": "Conscience and textual judgment contribute to a shared moral practice that remains open to correction across traditions."
+    },
+    {
+      "from": "static:big-religious-history-20261202/canon-conscience-and-revising-christianity.html",
+      "to": "reader:research-method",
+      "why": "The canon inquiry distinguishes authorial judgment, source testimony, historical attribution, and theological commitment."
+    },
+    {
+      "from": "static:big-religious-history-20261202/canon-conscience-and-revising-christianity.html",
+      "to": "static:jesus-ethics-20261105/early-resurrection-accounts-and-source-criticism.html",
+      "why": "The new constructive argument uses the earlier source study's distinctions among early resurrection proclamation and later narrative forms."
+    },
+    {
+      "from": "static:big-religious-history-20261202/canon-conscience-and-revising-christianity.html",
+      "to": "static:jesus-ethics-20261105/christianity-after-bodily-resurrection.html",
+      "why": "The earlier discussion of possible Christian futures is extended through numbered principles for evaluating texts and traditions."
+    },
+    {
+      "from": "static:big-religious-history-20261202/canon-conscience-and-revising-christianity.html",
+      "to": "static:jesus-resurrection-empire-20261109/canon-coercion-and-nag-hammadi-survival.html",
+      "why": "The institutional history of canon boundaries supplies context for present decisions about canonical and noncanonical reading."
+    },
+    {
+      "from": "static:big-religious-history-20261202/canon-conscience-and-revising-christianity.html",
+      "to": "reader:gnostic-canonical-gospels-telling-the-truth",
+      "why": "Both studies examine whether canonical membership determines a text's historical or ethical authority."
+    },
+    {
+      "from": "static:big-religious-history-20261202/kingdom-practice-and-resurrection-belief.html",
+      "to": "static:big-religious-history-20261202/personal-apocalypse-and-spiritual-transformation.html",
+      "why": "The reading of kingdom practice connects personal transformation to concrete conduct and responsibility."
+    },
+    {
+      "from": "static:big-religious-history-20261202/kingdom-practice-and-resurrection-belief.html",
+      "to": "reader:apocalyptic-repair-theology",
+      "why": "The Gospel readings give the repair proposal particular passages concerning mercy, action, and care."
+    },
+    {
+      "from": "static:big-religious-history-20261202/kingdom-practice-and-resurrection-belief.html",
+      "to": "static:jesus-ethics-20261105/christianity-after-bodily-resurrection.html",
+      "why": "The new close reading develops the earlier proposal for Christian practice amid different understandings of resurrection."
+    },
+    {
+      "from": "static:big-religious-history-20261202/kingdom-practice-and-resurrection-belief.html",
+      "to": "static:jesus-ethics-20261105/would-jesus-oppose-the-resurrection-gospel.html",
+      "why": "The studies compare the authority of Easter proclamation with Gospel demands concerning conduct and mercy."
+    },
+    {
+      "from": "static:big-religious-history-20261202/kingdom-practice-and-resurrection-belief.html",
+      "to": "reader:topic-jesus",
+      "why": "The Jesus collection gains a focused argument about participation in kingdom practice and differing resurrection commitments."
+    },
+    {
+      "from": "static:big-religious-history-20261202/jesus-scripture-and-coming-son-of-man.html",
+      "to": "static:big-religious-history-20261202/historical-jesus-criticism-and-teacher-hypothesis.html",
+      "why": "Different Son of Man formulations inform the inquiry into how a teacher's later identity and remembered biography were constructed."
+    },
+    {
+      "from": "static:big-religious-history-20261202/jesus-scripture-and-coming-son-of-man.html",
+      "to": "static:big-religious-history-20261202/collective-moral-compass.html",
+      "why": "The comparison of judgment on authority with responsible conduct opens a route to the collective moral-compass proposal."
+    },
+    {
+      "from": "static:big-religious-history-20261202/jesus-scripture-and-coming-son-of-man.html",
+      "to": "static:prophecy-patterns-20261105/prophecy-recurring-patterns-and-corrective-word.html",
+      "why": "Danielic imagery and Gospel interpretation provide a textual comparison for the existing recurring-pattern prophecy argument."
+    },
+    {
+      "from": "static:big-religious-history-20261202/jesus-scripture-and-coming-son-of-man.html",
+      "to": "reader:daniel-jubilee-and-the-teachers-time",
+      "why": "Both studies examine Danielic interpretation while distinguishing scriptural imagery from specific chronological reconstructions."
+    },
+    {
+      "from": "static:big-religious-history-20261202/jesus-scripture-and-coming-son-of-man.html",
+      "to": "reader:topic-jesus",
+      "why": "The Jesus collection gains a study of scriptural competence and the debate over the coming Son of Man."
+    },
+    {
+      "from": "static:big-religious-history-20261202/historical-memory-without-central-archive.html",
+      "to": "static:big-religious-history-20261202/historical-jesus-criticism-and-teacher-hypothesis.html",
+      "why": "The proposed mechanics of distributed memory provide a setting for assessing whether a founder's biography could have been chronologically relocated."
+    },
+    {
+      "from": "static:big-religious-history-20261202/historical-memory-without-central-archive.html",
+      "to": "reader:earlier-teacher-displaced-biography",
+      "why": "The new memory study develops the existing displaced-biography proposal through concrete ancient accounts of testimony and narrative arrangement."
+    },
+    {
+      "from": "static:big-religious-history-20261202/historical-memory-without-central-archive.html",
+      "to": "reader:jesus-teacher-of-righteousness-hypothesis",
+      "why": "The full Teacher identity hypothesis gains a focused examination of its proposed mechanism of historical memory and preservation."
+    },
+    {
+      "from": "static:big-religious-history-20261202/historical-memory-without-central-archive.html",
+      "to": "reader:manuscripts-movements-and-survival",
+      "why": "Both studies investigate how communities preserve texts and teachings through disruption and dispersed transmission."
+    },
+    {
+      "from": "static:big-religious-history-20261202/historical-memory-without-central-archive.html",
+      "to": "reader:tor-thomas-and-gnostic-transmission",
+      "why": "The account of distributed memory develops the transmission questions connecting the Teacher hypothesis with later interpretive traditions."
+    },
+    {
+      "from": "static:big-religious-history-20261202/historical-memory-without-central-archive.html",
+      "to": "reader:flood-inheritance-and-deep-time",
+      "why": "The earlier flood inquiry and the new memory study both distinguish preservation of a story from preservation of its original historical setting."
+    },
+    {
+      "from": "static:big-religious-history-20261202/historical-jesus-criticism-and-teacher-hypothesis.html",
+      "to": "reader:jesus-teacher-of-righteousness-hypothesis",
+      "why": "The central same-founder conjecture is extended by a source-by-source assessment of what criticisms could favor it over competing explanations."
+    },
+    {
+      "from": "static:big-religious-history-20261202/historical-jesus-criticism-and-teacher-hypothesis.html",
+      "to": "reader:earlier-teacher-displaced-biography",
+      "why": "The new assessment clarifies how particular findings about sources could strengthen the proposed relocation of an earlier founder's biography."
+    },
+    {
+      "from": "static:big-religious-history-20261202/historical-jesus-criticism-and-teacher-hypothesis.html",
+      "to": "reader:daniel-jubilee-and-the-teachers-time",
+      "why": "The criticism study preserves the earlier chronological variants and asks how their textual anchors affect the historical comparison."
+    },
+    {
+      "from": "static:big-religious-history-20261202/historical-jesus-criticism-and-teacher-hypothesis.html",
+      "to": "reader:james-and-contested-succession",
+      "why": "Paul's references to James and the Lord's brothers connect the identity conjecture to specific questions about kinship, titles, and succession."
+    },
+    {
+      "from": "static:big-religious-history-20261202/historical-jesus-criticism-and-teacher-hypothesis.html",
+      "to": "static:big-religious-history-20261202/canon-conscience-and-revising-christianity.html",
+      "why": "The two studies distinguish historical judgments about a founder and sources from ethical judgments about what readers should preserve."
+    }
+  ]
+}

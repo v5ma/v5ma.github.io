@@ -1,0 +1,164 @@
+{
+  "schema": 1,
+  "publicationDate": "2026-12-02",
+  "baseRevision": "4047b8465d4d443c9cc9713a423b7fcb13ccb2ac",
+  "title": "Big Religious History: Sacred Stories and Human Responsibility",
+  "summary": "A connected account of sacred stories, childhood, work, personal revelation, and the pursuit of durable moral responsibility.",
+  "author": "Micah Blumberg",
+  "status": "Authorial research edition developed with AI assistance",
+  "pages": [
+    {
+      "slug": "big-religious-history",
+      "title": "Big Religious History: Sacred Stories and Human Responsibility",
+      "navLabel": "Big Religious History",
+      "summary": "A connected account of sacred stories, childhood, work, personal revelation, and the pursuit of durable moral responsibility.",
+      "group": "Guide",
+      "source": "sources/big-religious-history.md",
+      "output": "index.html"
+    },
+    {
+      "slug": "eden-childhood-and-responsibility",
+      "title": "Eden, Childhood, and the Birth of Responsibility",
+      "navLabel": "Childhood and responsibility",
+      "summary": "Develop the garden as protected childhood and departure as entry into productive and moral responsibility.",
+      "group": "Eden and responsibility",
+      "source": "sources/eden-childhood-and-responsibility.md",
+      "output": "eden-childhood-and-responsibility.html"
+    },
+    {
+      "slug": "gobekli-tepe-and-edens-neolithic-world",
+      "title": "Gobekli Tepe, Eden's Rivers, and the Neolithic World",
+      "navLabel": "Gobekli Tepe and Eden",
+      "summary": "Investigate Upper Mesopotamia, animal imagery, Eden's rivers, and the transition toward agriculture.",
+      "group": "Eden and responsibility",
+      "source": "sources/gobekli-tepe-and-edens-neolithic-world.md",
+      "output": "gobekli-tepe-and-edens-neolithic-world.html"
+    },
+    {
+      "slug": "from-garden-to-field",
+      "title": "From Garden to Field: Agriculture and the Burden of Work",
+      "navLabel": "From garden to field",
+      "summary": "Compare protected participation, subsistence labor, and the social distribution of responsibility.",
+      "group": "Eden and responsibility",
+      "source": "sources/from-garden-to-field.md",
+      "output": "from-garden-to-field.html"
+    },
+    {
+      "slug": "animals-images-and-sacred-education",
+      "title": "Before Writing: Animals, Images, and Sacred Education",
+      "navLabel": "Images and education",
+      "summary": "Explore how familiar animal images could teach different meanings as people grow into new roles.",
+      "group": "Eden and responsibility",
+      "source": "sources/animals-images-and-sacred-education.md",
+      "output": "animals-images-and-sacred-education.html"
+    },
+    {
+      "slug": "adam-eve-and-mesopotamian-traditions",
+      "title": "Adam and Eve in Mesopotamian Tradition",
+      "navLabel": "Mesopotamian comparisons",
+      "summary": "Read specific Sumerian and Akkadian comparisons concerning labor, plants, knowledge, and human limits.",
+      "group": "Eden and responsibility",
+      "source": "sources/adam-eve-and-mesopotamian-traditions.md",
+      "output": "adam-eve-and-mesopotamian-traditions.html"
+    },
+    {
+      "slug": "eden-childhood-knowledge-and-original-sin",
+      "title": "Reading Eden: Childhood, Knowledge, and Original Sin",
+      "navLabel": "Knowledge and original sin",
+      "summary": "Compare childhood, discernment, and inherited sin through Genesis, Theophilus, Ezekiel, and Paul.",
+      "group": "Eden and responsibility",
+      "source": "sources/eden-childhood-knowledge-and-original-sin.md",
+      "output": "eden-childhood-knowledge-and-original-sin.html"
+    },
+    {
+      "slug": "mesopotamian-religion-and-human-responsibility",
+      "title": "Mesopotamian Religion: Cities, Gods, and Human Responsibility",
+      "navLabel": "Mesopotamian religion",
+      "summary": "Place origin stories in a regional inquiry into cities, divine authority, human work, and literary inheritance.",
+      "group": "An interconnected world",
+      "source": "sources/mesopotamian-religion-and-human-responsibility.md",
+      "output": "mesopotamian-religion-and-human-responsibility.html"
+    },
+    {
+      "slug": "indus-world-and-its-neighbors",
+      "title": "The Indus World and Its Neighbors",
+      "navLabel": "The Indus world",
+      "summary": "Begin with objects, undeciphered inscriptions, and documented regional exchanges in ancient South Asia.",
+      "group": "An interconnected world",
+      "source": "sources/indus-world-and-its-neighbors.md",
+      "output": "indus-world-and-its-neighbors.html"
+    },
+    {
+      "slug": "personal-apocalypse-and-spiritual-transformation",
+      "title": "Personal Apocalypse and Spiritual Transformation",
+      "navLabel": "Personal apocalypse",
+      "summary": "Connect Eden's developmental interpretation to recognition, present transformation, and responsible conduct.",
+      "group": "Awakening and moral life",
+      "source": "sources/personal-apocalypse-and-spiritual-transformation.md",
+      "output": "personal-apocalypse-and-spiritual-transformation.html"
+    },
+    {
+      "slug": "collective-moral-compass",
+      "title": "A Collective Moral Compass",
+      "navLabel": "A collective moral compass",
+      "summary": "Develop the hope of sustained moral leadership through education, scrutiny, correction, succession, and shared care.",
+      "group": "Awakening and moral life",
+      "source": "sources/collective-moral-compass.md",
+      "output": "collective-moral-compass.html"
+    },
+    {
+      "slug": "greater-works-and-moral-fruit",
+      "title": "Greater Works and Moral Fruit: How a Teaching Continues Through Its Followers",
+      "navLabel": "Greater works and moral fruit",
+      "summary": "Examine Christian care and reform as evidence for the practical value of teachings, with historical case studies.",
+      "group": "Christianity and ethical renewal",
+      "source": "sources/greater-works-and-moral-fruit.md",
+      "output": "greater-works-and-moral-fruit.html"
+    },
+    {
+      "slug": "canon-conscience-and-revising-christianity",
+      "title": "Canon, Conscience, and Revising Christianity",
+      "navLabel": "Canon and conscience",
+      "summary": "Develop numbered arguments for evaluating sacred texts, disputed authorship, miracle traditions, and ethical inheritance.",
+      "group": "Christianity and ethical renewal",
+      "source": "sources/canon-conscience-and-revising-christianity.md",
+      "output": "canon-conscience-and-revising-christianity.html"
+    },
+    {
+      "slug": "kingdom-practice-and-resurrection-belief",
+      "title": "Kingdom Practice and Resurrection Belief",
+      "navLabel": "Kingdom practice",
+      "summary": "Consider an invitation to mercy and responsibility without first requiring certainty about bodily resurrection.",
+      "group": "Christianity and ethical renewal",
+      "source": "sources/kingdom-practice-and-resurrection-belief.md",
+      "output": "kingdom-practice-and-resurrection-belief.html"
+    },
+    {
+      "slug": "jesus-scripture-and-coming-son-of-man",
+      "title": "Jesus, Scripture, and the Coming Son of Man",
+      "navLabel": "Jesus and the Son of Man",
+      "summary": "Compare scriptural interpretation and Gospel sayings about a coming figure with different narrative identifications.",
+      "group": "Historical origins and memory",
+      "source": "sources/jesus-scripture-and-coming-son-of-man.md",
+      "output": "jesus-scripture-and-coming-son-of-man.html"
+    },
+    {
+      "slug": "historical-memory-without-central-archive",
+      "title": "Historical Memory Without a Central Archive",
+      "navLabel": "Disrupted historical memory",
+      "summary": "Explore how distributed traditions can preserve teachings while biographies and chronologies are reshaped.",
+      "group": "Historical origins and memory",
+      "source": "sources/historical-memory-without-central-archive.md",
+      "output": "historical-memory-without-central-archive.html"
+    },
+    {
+      "slug": "historical-jesus-criticism-and-teacher-hypothesis",
+      "title": "Historical Jesus Criticism and the Teacher Hypothesis",
+      "navLabel": "The earlier-teacher hypothesis",
+      "summary": "Examine how source criticism bears on the Teacher of Righteousness identity conjecture and competing explanations.",
+      "group": "Historical origins and memory",
+      "source": "sources/historical-jesus-criticism-and-teacher-hypothesis.md",
+      "output": "historical-jesus-criticism-and-teacher-hypothesis.html"
+    }
+  ]
+}
