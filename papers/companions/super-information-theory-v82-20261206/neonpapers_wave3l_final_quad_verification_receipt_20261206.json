@@ -1,0 +1,78 @@
+{
+  "clean_dir_deposit_tests": {
+    "1_manifest": {
+      "rc": 0,
+      "tail": "[PASS] MANIFEST_SHA256: 152/152 files verified exact\n[PASS] RESERVE_C_FIREWALL: 0 Reserve C rows in observational CSVs"
+    },
+    "2_standalone_lean": {
+      "rc": 0,
+      "tail": "  \"nativeDecideCount\": 0,\n  \"bareImportMathlibCount\": 0,\n  \"customAxiomCount\": 0,\n  \"pythonVerifierScriptsPresentCount\": 7,\n  \"pythonVerifiersExecutedCount\": 0\n}"
+    },
+    "3_stage6_closure": {
+      "rc": 0,
+      "tail": "[PASS] STAGE6_MODULES: 6/6 verified (0 sorry, 0 admit, 0 native_decide, 0 custom axiom)\n[PASS] COMBINED_STAGE3_TO_6_CLOSURE: 104/104 local Lean 4.30 modules resolved with 0 missing imports"
+    },
+    "4_sympy_canon_byte_identical_to_w3k_38of38": {
+      "byte_identical_to_w3k_verified_38of38": true,
+      "changed_members_vs_w3k": [
+        "MANIFEST_SHA256.json",
+        "README_REPRODUCIBILITY.md"
+      ]
+    },
+    "5_lt13_replay": {
+      "rc": 0,
+      "tail": "[PASS] ARCHIVED_CROSSWAVE_PARITY_LT13-W3G-CROSSTEST-READBACK.json: 0.0 km/s difference across all 909 predictions\n[PASS] ARCHIVED_CROSSWAVE_PARITY_LT13-W3J-CROSSTEST-READBACK.json: 0.0 km/s difference across all 909 predictions\n[PASS] GAP10_POOLED_182: RMS=23.42 vs 25.03 km/s | chi2=7295.8 vs 8038.7 | chi2/182=40.09 vs 44.17\n[PASS] DDO50_INFLUENCE: 128.92% net SSE, 172.2% net chi2 | Excl-DDO50 9-gal reversal=23.45 vs 22.64 km/s\n[PASS] IC1613_AND_GATES: r_1/2=1.387 kpc v=27.17 km/s (+4.89 sigma, B5 FAIL) | Taibi 2.00 kpc v=35.49 km/s | Primary Gates=2/6 PASS\nALL_CLEAN_DIR_LT13_REPLAY_CHECKS_PASSED=True"
+    }
+  },
+  "dark_matter_disproof_claimed": false,
+  "defect_count": 0,
+  "files": {
+    "Paper_115_Version_81_Erratum.md": {
+      "bytes": 29378,
+      "sha256": "94242355b4b7cb61dab0d10e508f6ecb1634cfdee7bc92e382c9df2954ef89fd"
+    },
+    "Paper_115_Version_81_Erratum.pdf": {
+      "bytes": 133347,
+      "sha256": "936327a9b64d5f879f2c1e4ff6994a757206103fcbd4bb37b66c75d8852216e9"
+    },
+    "SIT_82_Companion_B-Source.zip": {
+      "bytes": 1760289,
+      "sha256": "ae7935c00573b047e2412608c8d091023a81fb86d5e2ba25c582f12e50ac818c"
+    },
+    "SIT_82_Companion_B.pdf": {
+      "bytes": 295036,
+      "sha256": "3bde982020d106abd89869b804164aa0970d4c323431ea01fbf69f60805eb437"
+    },
+    "SIT_82_LT13_Out_of_Sample_CrossTest-Source.zip": {
+      "bytes": 523540,
+      "sha256": "bd34c7f0ad964c99af372dd4472e0adfc6f92bbd152e9636f942a0f4344c3567"
+    },
+    "SIT_82_LT13_Out_of_Sample_CrossTest.pdf": {
+      "bytes": 301291,
+      "sha256": "8ea86acde28b1319bcc1a929f0cb0a107c3591f4a912df028f500a7268867123"
+    },
+    "SIT_82_Public_Reproducibility_Deposit_20261206.zip": {
+      "bytes": 1489492,
+      "members": 153,
+      "sha256": "9d006656849d0869594a2e1396f38b0edb026cda55d926d457a8e4e7e43e978b"
+    },
+    "Super_Information_Theory_82-source.zip": {
+      "bytes": 607114,
+      "sha256": "6f3c6ccf060e001c85c7c78ca271cb205a2d441e23f2b694d6c1347c58f24c02"
+    },
+    "Super_Information_Theory_82.pdf": {
+      "bytes": 1795015,
+      "sha256": "9f1ae26681d6a250226da7e8eb6b08edda3c76ca7b8eea8ff851a2c1ff825e1b"
+    }
+  },
+  "immutable_paper115_untouched": true,
+  "overlays": {
+    "companion_b": "R113",
+    "lt13_crosstest": "R114",
+    "monograph_and_erratum": "R117"
+  },
+  "portfolio_head": "R117",
+  "reserve_c_speeds_accessed": false,
+  "schema": "neonpapers_wave3l_final_quad_verification_receipt_v1",
+  "verdict": "CERTIFY_PASS"
+}

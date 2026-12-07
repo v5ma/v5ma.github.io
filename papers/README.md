@@ -1,9 +1,9 @@
-# Micah Blumberg Research Papers 1–115
+# Micah Blumberg Research Papers 1–118
 
-This folder contains exact, checksum-verified copies of the current public PDF for Papers 1–115 as of September 23, 2026.
+This folder contains exact, checksum-verified copies of the current public PDF for Papers 1–118 as of September 23, 2026.
 
 - Searchable catalog: [pub.svgn.io](https://pub.svgn.io/)
-- Unified OSF archive: [Papers 1–115](https://osf.io/3vsar/)
+- Unified OSF archive: [Papers 1–118](https://osf.io/3vsar/)
 - Machine-readable inventory: [`PUBLIC-PAPER-MANIFEST.json`](./PUBLIC-PAPER-MANIFEST.json)
 - Integrity list: [`SHA256SUMS.txt`](./SHA256SUMS.txt)
 
@@ -181,3 +181,15 @@ Coordinated verified version upgrades for eleven existing Super Information Theo
 - Paper 055 (v2.0): [QGTCD Constraints Note](./055%20-%20QGTCD%20Constraints%20Note%20-%20v2.0.pdf) · [Zenodo](https://zenodo.org/records/24454292) (DOI 10.5281/zenodo.24454292, concept DOI 10.5281/zenodo.21683886) · [OSF](https://osf.io/3vsar/files/osfstorage/6b03bdd09e795cdc85c7708c) · [Companion](https://github.com/v5ma/v5ma.github.io/tree/master/papers/companions/sit-intervening-papers-20261120/paper-055)
 - Paper 062 (v2.0): [Physics in Review: Quantum Entropic-Force Models, QGTCD, and Super Information Theory](./062%20-%20Physics%20in%20Review%20Quantum%20Entropic-Force%20Models%2C%20QGTCD%2C%20and%20Super%20Information%20Theory%20-%20v2.0.pdf) · [Zenodo](https://zenodo.org/records/24454293) (DOI 10.5281/zenodo.24454293, concept DOI 10.5281/zenodo.21683906) · [OSF](https://osf.io/3vsar/files/osfstorage/6b03bde28e9ff9ec70c770aa) · [Companion](https://github.com/v5ma/v5ma.github.io/tree/master/papers/companions/sit-intervening-papers-20261120/paper-062)
 - Paper 063 (v2.0): [Physics in Review: Harper's Beyond Square-Root Conjecture and Super Information Theory](./063%20-%20Physics%20in%20Review%20Harper%27s%20Beyond%20Square-Root%20Conjecture%20and%20Super%20Information%20Theory%20-%20v2.0.pdf) · [Zenodo](https://zenodo.org/records/24454294) (DOI 10.5281/zenodo.24454294, concept DOI 10.5281/zenodo.21683910) · [OSF](https://osf.io/3vsar/files/osfstorage/6b03bdfbc2f27fa11ca3a06c) · [Companion](https://github.com/v5ma/v5ma.github.io/tree/master/papers/companions/sit-intervening-papers-20261120/paper-063)
+
+## Super Information Theory: Version 82 Suite (Papers 116-118 + Paper 115 Erratum) - 6 December 2026
+
+116. [Super Information Theory (Version 82): Coherence, Time Density, Gravity, and the Research Program](./116%20-%20Super%20Information%20Theory%20Version%2082.pdf) - [Zenodo](https://zenodo.org/records/24910690) (DOI 10.5281/zenodo.24910690) · [OSF page](https://osf.io/3vsar/files/osfstorage/6b16064272b2a037d364edc3) · [Sources, reproducibility deposit, and receipts](https://github.com/v5ma/v5ma.github.io/tree/master/papers/companions/super-information-theory-v82-20261206).
+
+117. [SIT 82 Companion B: Phase Transport, Field Delivery, and the Persistence of Galactic Gravity](./117%20-%20SIT%2082%20Companion%20B.pdf) - [Zenodo](https://zenodo.org/records/24910799) (DOI 10.5281/zenodo.24910799) · [OSF page](https://osf.io/3vsar/files/osfstorage/6b160641d99763b96c64ed66) · [Sources, reproducibility deposit, and receipts](https://github.com/v5ma/v5ma.github.io/tree/master/papers/companions/super-information-theory-v82-20261206).
+
+118. [Out-of-Sample, Zero-Refit Cross-Test of the Frozen SIT 82 Wave 3 Equilibrium Formula (with Evaluation-Side Boundary Extension) on 13 LITTLE THINGS Galaxies Outside the Selected SPARC Comparison Sample (329 Rings)](./118%20-%20SIT%2082%20LT13%20Out-of-Sample%20Cross-Test.pdf) - [Zenodo](https://zenodo.org/records/24910880) (DOI 10.5281/zenodo.24910880) · [OSF page](https://osf.io/3vsar/files/osfstorage/6b1606acd99763b96c64ed6e) · [Sources, reproducibility deposit, and receipts](https://github.com/v5ma/v5ma.github.io/tree/master/papers/companions/super-information-theory-v82-20261206).
+
+- **Standalone Erratum for Paper 115 (Version 81):** [Erratum Notice: Super Information Theory (Version 81, Paper 115)](./115%20-%20Super%20Information%20Theory%20Version%2081%20Erratum.pdf) - [Zenodo](https://zenodo.org/records/24910975) (DOI 10.5281/zenodo.24910975) · [OSF page](https://osf.io/3vsar/files/osfstorage/6b1606aca88a76f9ff8d3c1a). Immutable Paper 115 (`10.5281/zenodo.24406082`) remains untouched.
+
+Working research preprints (not peer reviewed). Includes the clean-directory-verified Public Reproducibility Deposit (104-module Stage 3-6 Lean 4.30 formalization, 74/74 ADM, 38/38 SymPy, and pure-stdlib 909/909 live LT13 replay at 0.00 km/s drift). Strictly blind Reserve C observed speeds remain sealed under Gate G2 hold (`96cc61b85083793efb0087f3576448978b655cf038be2ab693594b19e4476e23`) and excluded from all public files. All 115 previous paper selections remain unchanged.

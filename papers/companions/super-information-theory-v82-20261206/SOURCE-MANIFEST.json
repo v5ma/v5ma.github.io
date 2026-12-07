@@ -1,0 +1,59 @@
+{
+  "version": "82",
+  "date": "2026-12-06",
+  "portfolio_head": "R117",
+  "companion_overlays": {
+    "paper_116_and_erratum": "R117",
+    "paper_117": "R113",
+    "paper_118": "R114"
+  },
+  "reserve_c_lock_sha256": "96cc61b85083793efb0087f3576448978b655cf038be2ab693594b19e4476e23",
+  "reserve_c_speeds_accessed": false,
+  "files": [
+    {
+      "path": "Paper_115_Version_81_Erratum.md",
+      "bytes": 29378,
+      "sha256": "94242355b4b7cb61dab0d10e508f6ecb1634cfdee7bc92e382c9df2954ef89fd"
+    },
+    {
+      "path": "Paper_115_Version_81_Erratum.tex",
+      "bytes": 25932,
+      "sha256": "1d805aa47d2cb861435e3de6382b5ad373297290633bbef5eff6b8ca800a9111"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3376,
+      "sha256": "4be633e17722bf6a4f43d7c3893bd0dee7eea9b730360b291b0d1d3ff5e4fe40"
+    },
+    {
+      "path": "SHA256SUMS.txt",
+      "bytes": 1051,
+      "sha256": "155d18282cec49815c7b92ab803a83125c97df2b2e54886c9678e99cc30e604e"
+    },
+    {
+      "path": "SIT_82_Companion_B-Source.zip",
+      "bytes": 1760289,
+      "sha256": "ae7935c00573b047e2412608c8d091023a81fb86d5e2ba25c582f12e50ac818c"
+    },
+    {
+      "path": "SIT_82_LT13_Out_of_Sample_CrossTest-Source.zip",
+      "bytes": 523540,
+      "sha256": "bd34c7f0ad964c99af372dd4472e0adfc6f92bbd152e9636f942a0f4344c3567"
+    },
+    {
+      "path": "SIT_82_Public_Reproducibility_Deposit_20261206.zip",
+      "bytes": 1489492,
+      "sha256": "9d006656849d0869594a2e1396f38b0edb026cda55d926d457a8e4e7e43e978b"
+    },
+    {
+      "path": "Super_Information_Theory_82-source.zip",
+      "bytes": 607114,
+      "sha256": "6f3c6ccf060e001c85c7c78ca271cb205a2d441e23f2b694d6c1347c58f24c02"
+    },
+    {
+      "path": "neonpapers_wave3l_final_quad_verification_receipt_20261206.json",
+      "bytes": 3454,
+      "sha256": "0519eb1e534836933075bb3447c41483866120d3cd12f8b9a41255e9c3b31f8c"
+    }
+  ]
+}

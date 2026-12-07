@@ -1,0 +1,151 @@
+\PassOptionsToPackage{unicode,hypertexnames=false}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+\documentclass[10pt,letterpaper]{article}
+\usepackage[margin=0.70in]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{lmodern}
+\usepackage[T1]{fontenc}
+\usepackage{booktabs,array,enumitem}
+\usepackage{fancyhdr}
+\usepackage[hyphens]{xurl}
+\usepackage{hyperref}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot[C]{\small Erratum Notice: Super Information Theory (Version 81, Paper 115) --- Page \thepage}
+\renewcommand{\headrulewidth}{0pt}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{3.2pt plus 1pt minus 1pt}
+\setlength{\emergencystretch}{3em}
+\sloppy
+\urlstyle{same}
+
+\hypersetup{
+  pdftitle={Erratum Notice: Super Information Theory (Version 81, Paper 115)},
+  pdfsubject={Standalone Mathematical, Sign, Dimensional, Formal-Source, and Editorial Erratum Notice for Super Information Theory Version 81 (Paper 115, doi:10.5281/zenodo.24406082), Integrated in Version 82 (Paper 116)},
+  pdfauthor={Micah Blumberg},
+  pdflang={en-US},
+  colorlinks=true,
+  linkcolor={blue},
+  urlcolor={blue}
+}
+
+\newcommand{\Rcoh}{R_{\mathrm{coh}}}
+
+\begin{document}
+
+\begin{center}
+{\LARGE\bfseries Erratum Notice\par}
+\vspace{0.25em}
+{\large\itshape Super Information Theory: The Coherence Conservation Law Unifying the Wave Function, Gravity, and Time (Version 81, Paper 115)\par}
+\vspace{0.45em}
+{\small\textbf{Author:} Micah Blumberg \quad|\quad Self Aware Networks Research Institute \quad|\quad \url{https://selfawarenetworks.com}\par}
+{\small\textbf{Notice Date:} December 6, 2026 \quad|\quad \textbf{Applies to:} Paper~115 (Zenodo DOI \nolinkurl{10.5281/zenodo.24406082}) \quad|\quad \textbf{Integrated in:} Version~82 (Paper~116)\par}
+{\footnotesize\textbf{Immutable Paper~115 Digests:} PDF SHA-256 \nolinkurl{9c76d6116003810465887d51ab4ccf55bc505ffd20bc3de634f98adda9786ab0};\\
+Source Archive SHA-256 \nolinkurl{5b03d50be2ba9448305f8f2c9c490dba44e4861e8b9874dd880743878d4f825e}\par}
+\end{center}
+\vspace{0.15em}
+\hrule
+\vspace{0.55em}
+
+\textbf{Scope and Preservation Statement.} A multi-workflow internal computational full-corpus audit (distinct from independent scientific replication by external research groups) covering mathematical, sign, dimensional, numerical, formal-source, and editorial verification of immutable published Version~81 (Paper~115, Zenodo DOI \nolinkurl{10.5281/zenodo.24406082}) confirmed that the canonical continuum action \nolinkurl{M_AUTH_SIT_EFT_v1} (Eqs.~(17)--(23)), the principal Euler--Lagrange equations, the vacuum Hessian and determinant structure, the curved $3+1$D ADM Legendre closure (SymPy $74/74$ PASS), and the Stage~4--6 Lean~4.30 kernel proofs all survive intact. At the same time, the audit verified localized technical errors, transcription sign and coefficient slips, dimensional defects, formal-source misattributions, scope overstatements, and mechanical LaTeX defects across twelve of the thirteen inherited Version~81 section files (\nolinkurl{sections/01}--\nolinkurl{12}). This notice catalogs strictly those defects verified byte-for-byte inside immutable published Paper~115; Version~82-only chapters and companion-volume updates are intentionally excluded. In the integrated successor \textit{Super Information Theory (Version~82)} (Paper~116), all items below are corrected directly in place while preserving \nolinkurl{sections/00_abstract_and_note.tex} (1 of 13 inherited section files) and all 4 of 4 inherited figures (\nolinkurl{fig1}, \nolinkurl{fig2}, \nolinkurl{fig3}, \nolinkurl{fig6}) 100\% byte-identically to immutable Paper~115.
+
+\section*{Part I. Core Structural Errata (Items 1--5)}
+
+\begin{enumerate}[leftmargin=1.8em, itemsep=4pt]
+\item \textbf{Section 5.6 (\nolinkurl{sections/02_part1_sec04_to_08.tex}, L333) --- Electromagnetic Holonomy from the Coherence Phase.}
+Paper~115 stated that on any simply connected pure-gauge patch where $F_{\mu\nu} = 0$, one may set $A_\mu = \hat{q}^{-1}\partial_\mu\theta$ to recover Aharonov--Bohm phase holonomy.
+\emph{Correction:} Flatness $F_{\mu\nu} = 0$ on a simply connected patch implies only $A_\mu = \partial_\mu\Lambda$ (locally pure gauge), leaving the gauge-invariant phase gradient $\partial_\mu\theta - \hat{q} A_\mu$ freely nonzero. For $|\psi| > 0$ and $\hat{q} \neq 0$, the equality $A_\mu = \hat{q}^{-1}\partial_\mu\theta$ is equivalent to vanishing gauge-invariant phase gradient $\partial_\mu\theta - \hat{q} A_\mu = 0$ (equivalently $J^\mu_{\mathrm{coh}} = 0$), and does not force $\partial_\mu|\psi| = 0$ (unlike the stronger condition $D_\mu\psi = 0$). Nontrivial Aharonov--Bohm holonomy $\exp(i\hat{q}\oint_\gamma A_\mu\,dx^\mu) \neq 1$ arises on a \emph{non-simply-connected} region excluding the magnetic flux core and is trivial on any simply connected flat patch.
+
+\item \textbf{Section 9.2 (\nolinkurl{sections/03_part1_sec09_to_15.tex}, L42) --- Exact Scope of Noether Charge Conservation.}
+Paper~115 wrote the conserved global $U(1)$ charge as $Q_{\mathrm{coh}} = \int_\Sigma J^0_{\mathrm{coh}}\sqrt{q}\,d^3x$ without the ADM lapse factor $N$.
+\emph{Correction:} Restores $Q_{\mathrm{coh}} = -\int_\Sigma n_\mu J^\mu_{\mathrm{coh}}\sqrt{q}\,d^3x = \int_\Sigma N J^0_{\mathrm{coh}}\sqrt{q}\,d^3x$, where $n_\mu = (-N,0,0,0)$ is the future-directed unit normal to $\Sigma$ in $(-,+,+,+)$ signature (reducing to $\int_\Sigma J^0_{\mathrm{coh}}\sqrt{q}\,d^3x$ only on unit-lapse $N=1$ slices), and notes compact-slice Gauss-law neutrality ($Q_{\mathrm{tot}}=0$) when $\hat{q}\neq 0$.
+
+\item \textbf{Sections 9.4 \& 9.6 (\nolinkurl{sections/03_part1_sec09_to_15.tex}, L64--77, L99) --- Shift Symmetry in $\rho_t$.}
+Paper~115 wrote $J^\mu_{(\rho_t)} = \partial^\mu\rho_t\,\beta$ without the canonical factor $-\kappa_t$ and treated it as conserved whenever $V(\rho_t)$ is constant, omitting the portal coupling $U_{\mathrm{link}}(\rho_t,\psi)$ in Eq.~(23).
+\emph{Correction:} Restores the literal Noether shift current $J^\mu_{\mathrm{shift}} = -\kappa_t\beta\nabla^\mu\rho_t$ with on-shell divergence $\nabla_\mu J^\mu_{\mathrm{shift}} = -\beta\,\partial_{\rho_t} V_{\mathrm{tot}}(\rho_t,|\psi|)$, separating canonical normalization, action-level shift symmetry (requiring \emph{both} $V(\rho_t)=\mathrm{const}$ \emph{and} $m_{\mathrm{link}}=0$), and special on-shell harmonic solutions ($\Box_g\rho_t=0$).
+
+\item \textbf{Section 10.2 (\nolinkurl{sections/03}, L138--145) \& Section 19.1 (\nolinkurl{sections/04}, L296--305) --- Three-Case 7-Mode Spectrum.}
+Paper~115 claimed a massless Goldstone phase mode $\theta$ at $v_0=0$, claimed $\det(H)>0$ across all vacua (although $\det(H)\propto v_0^2 = 0$ at $v_0=0$), omitted the ungauged broken case $\hat{q}=0$, and wrote $-6(\partial_t\Psi)^2$ in Section~10.2.
+\emph{Correction:} Replaces both passages with the exact three-case 7-mode pure-SIT bosonic spectrum: \textbf{Case~A} ($v_0=0$, unbroken $U(1)$, $\det(H)=0$): no Goldstone mode; 2 massless TT gravitons, 2 massless Maxwell polarizations, 1 massive temporal scalar $\delta\rho_t$ ($m^2=(2\lambda_\rho\rho_0^2+m_{\mathrm{link}}^2)/\kappa_t$), and 2 massless Cartesian scalars $(\psi_1,\psi_2)$ with nonlinear interactions at $\mathcal{O}((\delta\rho_t)^3,(\delta\rho_t)^4,\delta\rho_t|\psi|^2,|\psi|^4)$; \textbf{Case~B} ($v_0>0, \hat{q}=0, \det(H)>0, m_A=0$): 2 TT gravitons, 2 massless Maxwell polarizations, 1 genuine massless Goldstone mode $\theta$, and 2 massive radial scalars $(\delta\rho_t,\delta|\psi|)$; \textbf{Case~C} ($v_0>0, \hat{q}\neq 0, \det(H)>0$): 2 TT gravitons, 3 massive Proca polarizations ($m_A=\sqrt{\kappa_c/f_{\mathrm{EM}}(R_0)}\,|\hat{q}|v_0$), and 2 massive radial scalars. Also fixes $-6(\partial_t\Psi)^2 \to -\frac{3}{\kappa_G}(\partial_t\Psi)^2$ in Section~10.2.
+
+\item \textbf{Section 18.2 (\nolinkurl{sections/04}, L257--263), Appendix K.2 (\nolinkurl{sections/10}, L595--603), Appendices H \& I, and Part III --- Operational Separation.}
+Paper~115 asserted cross-scale mathematical identity between detector boundaries, cortical waves, and gravitational singularity prevention in Section~18.2, presented Appendix~K.2's BEC/thermal mapping without labeling it as an independent ansatz, and included unverified cross-scale figures in Appendices~H, I, T.2 and Sections~30--43.
+\emph{Correction:} Retracts the Section~18.2 cross-scale identity and singularity-prevention claims (harmonizing with Section~15.6 \nolinkurl{OPEN-5} and Section~36.3), labels Appendix~K.2 strictly as an independent phenomenological sensitivity ansatz (reconciling with Section~27), and removes unverified numerical and cross-scale overclaims in Appendices~H, I, T.2 and Sections~30--43.
+\end{enumerate}
+
+\section*{Part II. Newly Verified Mathematical, Sign, Dimensional, and Numerical Errata (Items 6--27)}
+
+\begin{enumerate}[leftmargin=1.8em, itemsep=2.0pt, start=6]
+\item \textbf{Section 9.6 (\nolinkurl{sections/03}, L98, L106):} Restores gauge-covariant $D^\mu\psi$ in the tabulated $J^\mu_{\mathrm{coh}}$, clarifies that modulus-only $U(\Rcoh)$, $f_{\mathrm{EM}}(\Rcoh)$, and $f_{\mathrm{SM}}(\Rcoh)$ preserve $U(1)$ identically, and removes the unquantified ``approximately conserved'' assertion.
+
+\item \textbf{Sections 5.5 \& 8.6.5 (\nolinkurl{sections/02}, L308--314, L598--604) and Section 9.5 (\nolinkurl{sections/03}, L80--88):} Standardizes on canonical $\hat{q}\chi$ (\nolinkurl{OPEN-6B}), removes the invalid $\partial\mathcal{L}_{\mathrm{matter}}/\partial(\partial_\mu\psi)$ term and legacy $f_1,f_2$ notation, defines the dressed current $J^\nu_{\mathrm{EM,SM}} := \frac{1}{\sqrt{-g}}\frac{\delta(\sqrt{-g}f_{\mathrm{SM}}\mathcal{L}_{\mathrm{matter}})}{\delta A_\nu} = f_{\mathrm{SM}}J^{\nu,\mathrm{bare}}_{\mathrm{EM,SM}}$ (zero for neutral matter), replaces $\partial^\nu\theta \to \nabla^\nu\theta$, and displays the globally smooth form of $J^\nu_{\mathrm{coh}}$ in Eq.~(58).
+
+\item \textbf{Section 52.1 (\nolinkurl{sections/08}, L112):} Fixes the ADM gravitational canonical momentum sign from $-\frac{\sqrt{q}}{2\kappa_G}(K^{ij}-q^{ij}K)$ to $\pi^{ij} = +\frac{\sqrt{q}}{2\kappa_G}(K^{ij}-q^{ij}K)$, matching Lean~4 \nolinkurl{Pillar2Legendre.lean} and the $74/74$ PASS SymPy ADM closure.
+
+\item \textbf{Appendix D.1, Paper~115 Eq.~(159) / Paper~116 Eq.~(161) (\nolinkurl{sections/10}, L112):} Fixes the inverted gauge-variation bracket sign to $+\bigl[\nabla_\mu(f_{\mathrm{EM}}F^{\mu\nu}) + \hat{q}J^\nu_{\mathrm{coh}}\allowbreak + J^\nu_{\mathrm{EM,SM}}\bigr]\delta A_\nu$ (holding Standard Model matter fields $\Psi_{\mathrm{SM}}$ fixed in the bosonic variation, or including $\delta S_{\mathrm{matter}}/\delta\Psi_{\mathrm{SM}}$).
+
+\item \textbf{Section 8.6.5 (\nolinkurl{sections/02}, L606):} Qualifies the decoupled dispersion $\omega^2 = \mathbf{k}^2 + m_\rho^2/\kappa_t$ strictly to the zero-mixing limit; general broken-vacuum stability is governed by the coupled $2\times 2$ generalized eigenmasses of $(H,K)$.
+
+\item \textbf{Sections 7.1 \& 8.6.4 (\nolinkurl{sections/02}, L509, L593):} Distinguishes $\lambda_{\mathrm{portal}}=0$ (stationary unstable saddle at $(\rho_0,0)$) from $\lambda_{\mathrm{portal}}>0$ (non-stationary because $\partial_{\rho_t}U_{\mathrm{link}}\neq 0$).
+
+\item \textbf{Appendix E.1 (\nolinkurl{sections/10}, L160--200):} Replaces the legacy matter/gradient action with canonical $S_{\mathrm{AUTH}}$ and explicit GR-recovery truncation, and fixes the Yukawa mass squared to $m_t^2 = (V''(\rho_0)+m_{\mathrm{link}}^2)/\kappa_t = H_{11}/\kappa_t$.
+
+\item \textbf{Section 25.3 (\nolinkurl{sections/04}, L546):} Fixes the numerical transcription of the Planck frequency $1/t_P$ from $5.4\times 10^{43}\,\mathrm{s}^{-1}$ to $1.855\times 10^{43}\,\mathrm{s}^{-1}$ ($t_P = 5.391\times 10^{-44}\,\mathrm{s}$).
+
+\item \textbf{Sections 4.3 \& 6.5 (\nolinkurl{sections/02}, L101, L432--481) and Appendix D.2 (\nolinkurl{sections/10}, L130, L137):} Restores the $\psi_0^{-1}$ chain-rule factor; fixes Conformal Models C1 and C2 from anti-screening negative powers to screening-compatible positive powers $A = f_{\mathrm{SM}}^{+1/2}$ ($g^{(J)}=f_{\mathrm{SM}}g^{(E)}$) and $A = f_{\mathrm{SM}}^{+1}$ ($g^{(J)}=f_{\mathrm{SM}}^2 g^{(E)}$); qualifies massless-photon Weyl invariance ($\hat{q}v_0=0$ or \nolinkurl{OPEN-6B}) and Section~4.3 GP4 scope.
+
+\item \textbf{Section 6.1 (\nolinkurl{sections/02}, L379):} Fixes the stiff-portal asymptotic remainder to $+2\lambda_\rho\rho_0^2\sqrt{\lambda_{\mathrm{portal}}}v_0^2/m_{\mathrm{link}}^3 + \mathcal{O}(m_{\mathrm{link}}^{-4})$ and restores the third hierarchy condition $4\lambda_{\mathrm{portal}}\lambda_\rho\rho_0^2 \ll \lambda_\psi m_{\mathrm{link}}^2$.
+
+\item \textbf{Section 8.1 (\nolinkurl{sections/02}, L520):} Clarifies that $U_{\mathrm{link}}$ explicitly generates $\rho_t|\psi|^2$ and linear $\rho_t$ terms; only independent odd operators outside $U_{\mathrm{link}}$ are omitted.
+
+\item \textbf{Section 12.2, Eq.~(70) (\nolinkurl{sections/03}, L224--228):} Replaces sign-indefinite Lorentzian kinetic contractions inside the positive energy density with positive-definite Hamiltonian kinetic/gradient terms and restores $\psi_0^2$ dimensional normalization.
+
+\item \textbf{Section 14, Eq.~(75) (\nolinkurl{sections/03}, L294--299; \nolinkurl{sections/01, 02, 04}):} Retires the dimensionally invalid and $0/0$-singular action-density formula; frames $\omega = \omega_0\rho_0/\rho_t$ strictly as a positive-domain ($\rho_t>0$) local phenomenological response ansatz near $\rho_0$ (\nolinkurl{OPEN-6B/C}).
+
+\item \textbf{Sections 16.6--16.12 (\nolinkurl{sections/04}, L100--178):} Removes empty Section~16.6; reframes Sections~16.7--16.12 as a heuristic dissipative analogy; restores $\kappa_t$ in $\kappa_t\Box_g\rho_t$; fixes the synchronous pair-averaging ($M = I - \frac{\gamma}{2}L$) convergence condition for real-valued node data on a finite connected undirected graph with Laplacian $L$ to $0 < \gamma < 4/\lambda_{\max}(L)$ with exact worst-case mean-zero contraction factor $\max_{k \ge 2}|1 - \gamma\lambda_k(L)/2|$ ($0 < \gamma < 1/d$ is uniformly sufficient on any $d$-dimensional cubic lattice and sharp on bipartite/even periodic cubic lattices with $\lambda_{\max}(L)=4d$, whereas an odd $3\times 3$ periodic square lattice has $\lambda_{\max}(L)=6$ so $\gamma=0.6>1/2$ converges with eigenvalues $1, 0.1, -0.8$ and contraction factor $0.8$, controlled by $\lambda_{\max}$ rather than $\lambda_2$ alone); separately states that for a normalized nonnegative probability vector $p$, non-decreasing Shannon entropy $H(Mp) \ge H(p)$ (with $0\ln 0 = 0$, matching continuum $dH/dt \ge 0$) additionally requires $M$ to be entrywise nonnegative and doubly stochastic, holding on an unweighted loop-free graph iff $0 \le \gamma \le 2/d_{\max}$ ($0 \le \gamma \le 1/d$ on a $d$-dimensional cubic lattice; at $\gamma=0.6>1/2$ on the odd $3\times 3$ lattice, a point mass maps to $-0.2$ and $+0.3$ at its four neighbors, leaving Shannon entropy undefined).
+
+\item \textbf{Sections 22.1--22.2, Paper~115 Eqs.~(91) \& (96) / Paper~116 Eqs.~(89) \& (94) (\nolinkurl{sections/04}, L342, L448--495; \nolinkurl{sections/02}, L251):} Fixes 1-loop $\beta_{\tilde{\lambda}_\rho} = (3\tilde{\lambda}_\rho^2 + 8\tilde{\lambda}_\rho\alpha_Y^2 - 48\alpha_Y^4 + \frac{3}{2}\lambda_{c\rho}^2)/(16\pi^2)$ under explicit $\tilde{\lambda}_\rho = 6\lambda_\rho$ normalization (noting that under \nolinkurl{M_AUTH_SIT_EFT_v1}'s half-normalized kinetic term $-\frac{1}{2}|\partial\psi|^2$ with canonically normalized $\psi = u + iv$, the portal $\frac{\lambda_{c\rho}}{4}(\delta\rho_t)^2|\psi|^2$ gives $+6\lambda_{c\rho}^2/(16\pi^2)$, whereas $\frac{\lambda_{c\rho}}{2}(\delta\rho_t)^2|\psi|^2$ gives $+24\lambda_{c\rho}^2/(16\pi^2)$); clarifies 1-loop scalar-coupled gravity counterterms versus 2-loop pure-gravity Goroff--Sagnotti; qualifies Eq.~(29) as a tree-level algebraic ratio, specifies the Euclidean elliptic operator and $+\frac{1}{30}\Box_g R$ in Paper~115 Eq.~(96) / Paper~116 Eq.~(94), scopes Weinberg power counting, and notes broken-vacuum dimension-5 operators (clarifying that non-analytic linear $|\psi|$ couplings at the unbroken origin are excluded by analyticity in $(u,v)$).
+
+\item \textbf{Sections 33, 34, 38, \& 40 (\nolinkurl{sections/06}, L92--98, L119--124, L142--146, L315--327, L447--462):} Fixes $(-\Box + \gamma\partial_t + \mu_R^2)$ sign; retires the identically zero antisymmetric sine double sum; marks Eq.~(A4) retired (violates contracted Bianchi identity); fixes parabolic diffusion ($\mathrm{Re}\,\omega = 0$) and mobility units $\mu_{\mathrm{mob}}$; fixes the interference sum and clarifies Eq.~(A6) 3D tilt vs Fisher $\eta$.
+
+\item \textbf{Section 45.1, Paper~115 Eq.~(106) / Paper~116 Eq.~(104) (\nolinkurl{sections/07}, L55--68):} Fixes the capillary dimensional factor ($\kappa_{\mathrm{cap}}$), adds $\nabla\cdot\mathbf{v}=0$, removes the false $H^1 \to L^\infty$ 3D embedding claim, and restricts Lions' $\alpha \ge 5/4$ global regularity theorem strictly to fixed-coefficient incompressible hyperdissipative Navier--Stokes.
+
+\item \textbf{Sections 48.1--48.2, Paper~115 Eqs.~(110)--(114) / Paper~116 Eqs.~(108)--(112) (\nolinkurl{sections/07}, L172--189, L249--268):} Restores $\psi_0^2$, azimuthal winding, and $-g_{\mu\nu}V_{\mathrm{tot}}$ in P115~(110)/P116~(108); fixes P115~(111)/P116~(109) to $\mathcal{E}_{\mathrm{vortex}} = \pi\kappa_c v_0^2 n^2\ln(r_\infty/r_0) + \mathcal{E}_{\mathrm{core}} > 0$ and retires the exponential ansatz; fixes $\mathcal{H}_{\mathrm{static}}$, $\psi_0^2$, and $I_R/E_0$ in P115~(112)--(114)/P116~(110)--(112); and explicitly discloses Derrick's (1964) 3D pure-scalar soliton no-go theorem.
+
+\item \textbf{Sections 48.4 \& 55.3 (\nolinkurl{sections/07}, L305; \nolinkurl{sections/09}, L286):} Fixes the Neuberger overlap hypothesis at both sites by distinguishing the unnormalized Hermitian Wilson kernel $K_W = \gamma_5 D_W$ (Hermitian since $D_W$ is $\gamma_5$-Hermitian, but not generally unitary) from its \emph{Hermitian unitary} spectral sign operator $\epsilon_W = \mathrm{sgn}(K_W) = K_W(K_W^2)^{-1/2}$ (assuming $K_W$ invertible, or under an explicit zero-mode convention), giving $D_{\mathrm{ov}} = \frac{1}{a}(I - \gamma_5\epsilon_W)$ with $\gamma_5$-Hermitian unitary $V = \gamma_5\epsilon_W$ (explicitly distinguishing the $\epsilon_W$ position---where $i\sigma_2$ fails Ginsparg--Wilson---from the $V = \gamma_5\epsilon_W$ position of $D = \frac{1}{a}(I - V)$, where any $\gamma_5$-Hermitian unitary operator satisfies Ginsparg--Wilson identically); Lean's abstract finite-matrix symbol $H_W$ stands for this normalized Hermitian unitary sign operator $\epsilon_W$ ($H_W^\dagger = H_W$, $H_W^2 = I$).
+
+\item \textbf{Appendices E.4 \& E.5, Paper~115 Eq.~(162) / Paper~116 Eq.~(164) (\nolinkurl{sections/10}, L282, L288, L328--365):} Resolves the internal sign contradiction in the linearized Einstein operator consistently with $\Box\bar{h}_{\mu\nu} = -16\pi G T_{\mu\nu}^{\mathrm{eff}}$, restores $\delta$ in $+\delta\phi\Box\phi$, and disambiguates $J_R = (J_\rho, J_{\Rcoh})^\top$.
+
+\item \textbf{Appendices Q \& R (\nolinkurl{sections/11}, L40--95):} Restores dimensional diffusivity $D_\rho$ and discloses the exact frozen-winding obstruction in Appendix~Q; disambiguates $|\psi|$ versus gauge $A(t)$, states temporal-gauge fixed-winding scope, fixes Euler--Maruyama noise scaling to $\mathrm{Var}\propto \mathrm{noise\_amp}/(\Delta x\,\Delta t)$, clarifies that in a fixed gauge the integer winding number $\nu(t)$ is constant while $|\psi|>0$ on the ring, requires $|\psi|$ to vanish somewhere on the ring to change, and changes by $\pm 1$ across a single isolated, nondegenerate spacetime zero (more generally by the sum of the local winding indices: degenerate or tangent zeros can leave winding unchanged---for example, $\psi(x,t)=t+i(1-\cos x)$ at $(x,t)=(0,0)$ leaves $\nu=0$ on both sides---whereas higher-order degenerate zeros can change $\nu$ by more than one), in contrast with the continuous integrated current $\mathcal{C}(t)=\int_0^L\mathrm{Im}(\psi^*(\partial_x-iA)\psi)\,dx$ (e.g.\ $\psi(x)=b+e^{ix}$ at $A=0$, for real $b$, has $\nu=1$ when $|b|<1$ and $\nu=0$ when $|b|>1$, undefined at $b=\pm 1$, jumping $\nu:1\to 0$ across the isolated nondegenerate zero at $(x,b)=(\pi,1)$ with $\mathcal{C}=2\pi$ constant), and adds the closing periodic wrap-around bond $(N-1\to 0)$ to the discrete winding pseudocode in Appendix~R.
+
+\item \textbf{Section 25.2 (\nolinkurl{sections/04}, L518--543) and Appendices A \& L (\nolinkurl{sections/10}, L29, L607, L657, L671, L678):} Restores the $-1$ pure-GR subtraction in $\alpha_\Phi := d\ln\nu/d(\Phi/c^2) - 1$ at all five sites, adds $-K_\alpha\,\delta f_{\mathrm{clock}}/f_{\mathrm{clock}}$ in Section~25.2, and replaces legacy clock-coupling notation with $f_{\mathrm{clock}}(\rho_t)$ throughout.
+\end{enumerate}
+
+\section*{Part III. Inherited Scope Qualifications, Formal-Source Attributions, and Mechanical Fixes}
+
+\begin{center}
+\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.17\textwidth}>{\raggedright\arraybackslash}p{0.23\textwidth}>{\raggedright\arraybackslash}p{0.54\textwidth}@{}}
+\toprule
+\textbf{Category} & \textbf{Paper 115 Sites} & \textbf{Resolution Integrated in Version 82 (Paper 116)} \\
+\midrule
+Scope Qualifications & \nolinkurl{sections/01}--\nolinkurl{05}, \nolinkurl{07}, \nolinkurl{09}--\nolinkurl{11} & Clarifies EBK Maslov index and phase-winding vs kinetic circulation ($r_n = n^2 a_B(f_{\mathrm{EM}0})/Z$); labels Sec.~11 as tree-level/mean-field closure; notes Bell non-uniqueness (PR-box CHSH $S=4$); scopes dipole scaling and $[C_{\mathrm{dip}}]=[M]^2$; scopes bosonic energy conditions, symmetric hyperbolicity (\nolinkurl{OPEN-2/2B}), and null-laser/BEC gravity (\nolinkurl{OPEN-6B/C}); restricts mutual information to finite registers and Eq.~(5) to expected conditional point-process intensity; distinguishes algebraic truncation from dynamical decoupling; reconciles $\zeta$ vs $\tilde{\zeta}=\zeta/\psi_0$ and $\rho_g^{\mathrm{GR}}$ vs $\rho_m$; fixes App.~N spatial integral and spatial measures $V_0^{-1}\sqrt{q}\,d^3x$. \\
+\addlinespace[4pt]
+Formal-Source Attributions & \nolinkurl{sections/07} (L303, L328, L352--358), \nolinkurl{08} (L70--87, L176, L221), \nolinkurl{09} (L135), \nolinkurl{12} (L124) & Attributes Sec.~51.3 (P115 Eq.~(129) / P116 Eq.~(127)) to external literature (\nolinkurl{HexagonMath 2611.00175v1}); updates Lean Stage~3 declaration count $51\to 66$ and $x_{0,4}\to x_{0,3}$; distinguishes Abelian Lean vs continuum non-Abelian Legendre scope (P115~(116)/P116~(114)) and Stage~3/Stage~5/SymPy ADM binding (Sec.~52.2); fixes Sec.~49.2 (P115~(119)/P116~(117)) and Sec.~53.4 (P115~(152)/P116~(150)) to \nolinkurl{su2GaugeGroup}, $4\times(6\times 2)=48$ case split, and explicit $\kappa_c$ baseline; reconciles $16=14+2$ ADM DOF via the real SM test scalar $\phi_m$; updates $\lambda_2 = 6.976475\times 10^{-33}\,\mathrm{m}$. \\
+\addlinespace[3pt]
+Dual-Edition Equation Crosswalk (P115: 164 eqs; P116: 166 eqs) & \nolinkurl{sections/04}, \nolinkurl{07}--\nolinkurl{11}, \nolinkurl{v82-model.tex} & Machine-verified counter map (excluding tagged (A2)--(A6)): Sec.~22.1 P115~(91)/P116~(89); Sec.~22.2 P115~(96)/P116~(94); Sec.~45.1 P115~(106)/P116~(104); Secs.~48.1--48.2 P115~(110)--(114)/P116~(108)--(112); Sec.~49.2 P115~(119)/P116~(117); Sec.~51.3 P115~(129)/P116~(127); Sec.~53.4 P115~(152)/P116~(150); Sec.~55.1 P115~(157)/P116~(155); Sec.~55.2 P115~(158)/P116~(156); Sec.~56 new P116~(157) (\nolinkurl{v82:action}); App.~D.1 P115~(159)/P116~(161); App.~E.5 P115~(162)/P116~(164); App.~N P115~(163)/P116~(165); App.~V.1 P115~(164)/P116~(166). \\
+\addlinespace[4pt]
+LaTeX Counter \& Typo Fixes & \nolinkurl{sections/02}, \nolinkurl{04}, \nolinkurl{05}, \nolinkurl{10}--\nolinkurl{12} & Fixes broken \emph{Appendix~AB} section counter via \texttt{\textbackslash refstepcounter\{section\}} so \texttt{\textbackslash ref\{app:epistemic-ledger-lean\}} renders \emph{Appendix~AB} (instead of a malformed post-Z label); fixes \emph{Leray--Choquet-Bruhat}, \emph{Influential Works}, \emph{Version-81}, \emph{six pieces}, \emph{Appendix~E.4/L/M}, \emph{Section~47}, \emph{Figs.~J.1--J.3}, \emph{Figs.~R1--R5}; removes empty Sec.~28.7, orphan \texttt{\textbackslash subsubsection}, and unreferenced \texttt{appendix:B} label; smooths legacy wording at \nolinkurl{sections/11} L315. \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\section*{Part IV. Archival Provenance and Lineage}
+
+\textbf{Exact Live Paper~115 Preservation in Version~82.} In \textit{Super Information Theory (Version~82)} (Paper~116), $1/13$ inherited section file (\nolinkurl{sections/00_abstract_and_note.tex}) and $4/4$ inherited figures (\nolinkurl{fig1.pdf}, \nolinkurl{fig2.pdf}, \nolinkurl{fig3.pdf}, \nolinkurl{fig6.pdf}) remain 100\% byte-identical to immutable published Paper~115 (\nolinkurl{5b03d50be2ba9448305f8f2c9c490dba44e4861e8b9874dd880743878d4f825e}); the remaining $12/13$ inherited section files (\nolinkurl{sections/01}--\nolinkurl{12}) incorporate exclusively the verified Paper~115 errata, scope qualifications, formal-source attributions, and mechanical repairs cataloged above.
+
+\textbf{Lineage Citations.} Readers consulting the compact conformal benchmark should cite Paper~002~v2.0 (\textit{Super Information Theory: Coherence, Time Density, Informational Dissipation, and Gravity}, Zenodo DOI \nolinkurl{10.5281/zenodo.24454255}, superseding v1.0 \nolinkurl{10.5281/zenodo.21693867}) and Paper~003~v4.0 (\textit{Level 0 SIT: A Physical-Frame Model and Condensate-Source Falsification Contract}, Zenodo DOI \nolinkurl{10.5281/zenodo.24454264}) within their stated models. Readers consulting the full continuum and 4D Haar Wilson lattice monograph should read immutable Paper~115 (\nolinkurl{10.5281/zenodo.24406082}) alongside this notice or consult the integrated successor \textit{Super Information Theory (Version~82)} (Paper~116) and its companion volumes.
+
+\end{document}
