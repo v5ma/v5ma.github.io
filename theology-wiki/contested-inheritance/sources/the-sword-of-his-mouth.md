@@ -36,6 +36,14 @@ The Enochic witnesses disagree in ways worth keeping. In [1 Enoch 62](https://en
 
 The change in interpretation is this: the hearers need not wait passively for someone else to win. Their part is to recognize the demand for false allegiance, make what is happening knowable, withhold their own cooperation where they can, and support people who would otherwise bear the cost alone. This is a substantive role, open to Christians, people of other faiths, and people of none. It does not make the witnesses identical with the rider or give anyone a divine warrant over a political opponent. The language of [Isaiah 11:4 and 49:2](https://www.biblegateway.com/passage/?search=Isaiah+11%3A4%2CIsaiah+49%3A2&version=NRSVUE) strengthens the connection between speech and judgment; it does not erase the violent finish depicted in Revelation. For the close textual comparison, see [The Word That Breaks the Beast](../revelation-testimony-and-judgment.html).
 
+## A real war, a sword of speech
+
+[Russia’s war against Ukraine](https://digitallibrary.un.org/record/3965290/) is real. So were the wars and the suffering that this framework reads through the recurring pattern of the Sons of Darkness. Calling the sword figurative does not make invasion, death, or displacement figurative. Nor does the personal apocalypse replace the historical one: a person can see through a lie while a war still rages.
+
+The sword comes from the rider’s mouth. In Micah’s reading, that locates the answer in the tongue: speech that names the aggression rather than hiding it, makes its justifications answer to evidence, and brings people together who can act on what they now know. Words matter because hearers can turn them into public accountability, support for those under attack, and terms for peace that do not reward conquest.
+
+That does not ask Ukrainians to give up defending themselves, confuse the aggressor with the people resisting invasion, or promise that saying the truth will by itself stop an attack. It says the remedy is not simply to raise another army: the decisive work is to tell the truth and act together on it. See the Wiki’s [Ukraine case study on terror and bargaining](../../event-forecast-register/index.html#ukraine-terror-and-bargaining).
+
 ## Nag Hammadi: when the end comes to a person
 
 Nag Hammadi preserves different texts, not a single doctrine. Their endings show several ways a person's relation to power can change even when the public order is not yet overturned.
