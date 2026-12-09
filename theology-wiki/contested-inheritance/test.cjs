@@ -66,9 +66,42 @@ test('related reader notes follow the intended passages and leave the previous a
   assert.equal(new URL(box.children[0].children[0].href).hash,'#'+targetFragment);
   assert.equal(mounted.has('contested-inheritance-related'),['source-atlas','evidence-workbench'].includes(slug));
  }
+ const two=[
+   ['Josephus preserves disagreements inside the evidence','josephus-preserves-disagreements-inside-the-evidence','which-onias-founded-the-temple'],
+   ['After the sanctuary closes','after-the-sanctuary-closes','when-rome-closed-the-sanctuary'],
+ ];
+ const slug='onias-egypt-and-priestly-continuity', egypt=read('onias-to-hermetic-witnesses.html');
+ headings=two.map(([title,back,to])=>{
+   assert.ok(read('../public-corpus/pages/'+slug+'.md').includes('## '+title+'\n'));
+   assert.ok(egypt.includes('id="'+to+'"'));
+   assert.ok(egypt.includes('san-reader.html?page='+slug+'#'+back));
+   return {textContent:title,nextElementSibling:{tagName:'P',after(b){place(b,title);}}};
+ });
+ listeners.get('theology:page')({detail:{slug}});
+ for (const [i,[title,,to]] of two.entries()){
+   const id='contested-inheritance-passage'+(i?'-'+i:'');
+   const box=mounted.get(id);
+   assert.ok(box);
+   assert.equal(placements.findLast(p=>p.box===box).target,title);
+   assert.equal(new URL(box.children[0].children[0].href).hash,'#'+to);
+ }
+ listeners.get('theology:loading')();
+ assert.equal(mounted.size,0);
  headings=[];
  listeners.get('theology:page')({detail:{slug:'source-atlas'}});
  assert.equal(placements.at(-1).target,'after article');
  listeners.get('theology:page')({detail:{slug:'unrelated'}});
  assert.equal(mounted.size,0);
+});
+
+
+test('Onias history separates founder, closure, map and identity with exact return paths',()=>{
+ const page=read('onias-to-hermetic-witnesses.html'), timelines=read('three-timelines.html'), james=read('james-witnesses-and-carriers.html');
+ for(const id of ['which-onias-founded-the-temple','when-rome-closed-the-sanctuary','how-far-apart-are-the-egyptian-witnesses','a-predecessor-a-prototype-or-the-same-person']) assert.ok(page.includes('id="'+id+'"'),id);
+ for(const detail of ['usual working identification is Onias IV','son of Simon','343 years','Trajanic diaspora revolt','474 km, or 295 miles','176 BCE, before a killing around 171 BCE']) assert.ok(page.includes(detail),detail);
+ assert.ok(timelines.includes('onias-to-hermetic-witnesses.html#which-onias-founded-the-temple'));
+ assert.ok(james.includes('onias-to-hermetic-witnesses.html#how-far-apart-are-the-egyptian-witnesses'));
+ assert.ok(page.includes('three-timelines.html#james-and-egypt'));
+ assert.ok(page.includes('james-witnesses-and-carriers.html#where-could-the-inheritance-have-traveled'));
+ assert.ok(james.includes('id="who-had-proposed-a-similar-chronology"'));
 });

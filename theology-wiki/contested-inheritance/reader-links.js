@@ -26,6 +26,11 @@
     'gmirkin-hellenistic-bible-theory': ['cross-cultural-references-and-polemics.html','Current editorial direction','This older item is retained as an archived discussion. Its dating theory is not used in the current studies.'],
   };
   const passageRows = {
+    'onias-egypt-and-priestly-continuity': [
+      ['Josephus preserves disagreements inside the evidence','onias-to-hermetic-witnesses.html#which-onias-founded-the-temple','Compare the two Onias founder accounts','Read the son of Simon in War beside the younger Onias in Antiquities.'],
+      ['After the sanctuary closes','onias-to-hermetic-witnesses.html#when-rome-closed-the-sanctuary','Check when the sanctuary closed','Separate Vespasian’s order and the successive closures from the Trajanic revolt decades later.'],
+    ],
+    'earlier-teacher-displaced-biography': ['Five dates that must remain distinguishable','onias-to-hermetic-witnesses.html#a-predecessor-a-prototype-or-the-same-person','Compare Onias as predecessor, prototype, or proposed identity','A literary parallel, a conditional chronological calculation and a shared identity require different tests.'],
     'living-jesus-thomas-john-and-synoptics': ['Three questions that should remain distinct','jesus-against-the-powers.html#what-this-adds-to-the-existing-wiki','Apply these distinctions in Jesus Against the Powers','See where readings are compatible, what can be attributed, and what still requires evidence of transmission.'],
     'sacred-inheritance-and-rival-continuations': ['Historical continuity and moral faithfulness are different questions','jesus-against-the-powers.html#conflict-without-two-ultimate-gods','Compare claims about hostile power','A shared account of truth and error can frame a moral comparison without proving the groups shared an institution.'],
     'source-atlas': ['Greek First Apocalypse of James fragments: 2017 report','james-witnesses-and-carriers.html#a-closer-look-at-leaf-g','Compare the Greek leaf with the Coptic witnesses','The 2017 announcement and later Oxford catalogue describe the same object. The leaf comparison marks which details are preserved or restored.'],
@@ -34,6 +39,7 @@
   function clear() {
     document.querySelector('#contested-inheritance-related')?.remove();
     document.querySelector('#contested-inheritance-passage')?.remove();
+    document.querySelector('#contested-inheritance-passage-1')?.remove();
   }
   function relatedBox(id, route, label, note) {
     const box=document.createElement('aside');
@@ -56,15 +62,17 @@
     }
     const passage=passageRows[slug];
     if(!passage) return;
-    const [headingText,...route]=passage;
-    const heading=Array.from(article.querySelectorAll('h2,h3')).find(h=>h.textContent.trim()===headingText);
-    const box=relatedBox('contested-inheritance-passage',...route);
-    if(heading) {
-      const first=heading.nextElementSibling;
-      (first?.tagName==='P' ? first : heading).after(box);
-    } else {
-      article.after(box);
-    }
+    const notes=Array.isArray(passage[0]) ? passage : [passage];
+    notes.forEach(([headingText,...route],i)=>{
+      const heading=Array.from(article.querySelectorAll('h2,h3')).find(h=>h.textContent.trim()===headingText);
+      const box=relatedBox('contested-inheritance-passage'+(i ? '-'+i : ''),...route);
+      if(heading) {
+        const first=heading.nextElementSibling;
+        (first?.tagName==='P' ? first : heading).after(box);
+      } else {
+        article.after(box);
+      }
+    });
   }
   window.addEventListener('theology:loading',clear);
   window.addEventListener('theology:page',e=>show(e.detail?.slug));

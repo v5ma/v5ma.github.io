@@ -526,6 +526,20 @@
       "after": "6cf4dcd5d7469d3ae1d91281148b31411253a0ace0225a773ef367680f13b434",
       "baseRevision": "a01331e32e69f356e5cbc0e83ebbc9cc401d9429",
       "reason": "Link Living Jesus, Sacred Inheritance, Source Atlas and Evidence Workbench to their exact adopted public Contested Inheritance passages; preserve the historical editions."
+    },
+    {
+      "path": "theology-wiki/index.html",
+      "before": "3237e4135485d57140e9e1f0cc392fefdc01a10f76d3949274e79af6bc621cd4",
+      "after": "ca63c069fa08597cf20ae5000b8d8530658e61bf748a1f472c167fc33d406393",
+      "baseRevision": "6293a98dcf22708d713fe090a37cc0c761686215",
+      "reason": "Integrate checked Onias founding and closure evidence, Egyptian geography and reciprocal passage routes"
+    },
+    {
+      "path": "theology-wiki/san-reader.html",
+      "before": "6cf4dcd5d7469d3ae1d91281148b31411253a0ace0225a773ef367680f13b434",
+      "after": "50015c83f92c76e133d8d50cbceddbff307d76446626d98c6a62f86eeecf821d",
+      "baseRevision": "6293a98dcf22708d713fe090a37cc0c761686215",
+      "reason": "Integrate checked Onias founding and closure evidence, Egyptian geography and reciprocal passage routes"
     }
   ]
 }
