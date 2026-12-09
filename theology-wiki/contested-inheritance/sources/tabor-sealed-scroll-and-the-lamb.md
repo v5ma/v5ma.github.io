@@ -38,3 +38,5 @@ For the Wiki, the distinction is between **suffering as testimony that calls for
 - [Jesus against the powers: what Jesus challenged about sacrifice](/theology-wiki/contested-inheritance/jesus-against-the-powers.html#what-jesus-challenged-about-sacrifice)
 - [Prophecy, recurring patterns and the corrective word: the Four Horsemen](/theology-wiki/prophecy-patterns-20261105/prophecy-recurring-patterns-and-corrective-word.html#the-four-horsemen-as-a-sequence-of-consequences)
 - [Clouds, a thousand years and symbolic language](/theology-wiki/clouds-and-millennium-20261109/clouds-and-millennium.html)
+
+**Continue the comparison:** [The Sword of His Mouth](../the-sword-of-his-mouth.html) follows the rider’s word from 4 Ezra to the inner apocalypses; [The Word That Breaks the Beast](../revelation-testimony-and-judgment.html) compares five turning points in the two editions of Revelation.

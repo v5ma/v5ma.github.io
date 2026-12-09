@@ -470,6 +470,20 @@
       "after": "fd03823262e6a0e60361e74c0be80f18ed4686ba7fa42d7a8b56ec415f49c753",
       "baseRevision": "58b06c84a3110e24c7e3885bdd203be36d3d4ae4",
       "reason": "Publish the requested Tabor and Revelation source comparison with reciprocal reading links and the release log."
+    },
+    {
+      "path": "theology-wiki/latest/index.html",
+      "before": "bb42b59553b544a9b1a9fd38d07ff60ee823d8c9aff0dedde0fd076dbeeb3cd4",
+      "after": "61cae12c24ad3fefdba729d9cda040d18f83c91ab1d9b027094d9e75859d5f90",
+      "baseRevision": "124415b75b3f11cb0f6206d5b65a818d77bcee33",
+      "reason": "Publish the approved comparative mouth-sword and Revelation studies with exact related reading links"
+    },
+    {
+      "path": "theology-wiki/prophecy-patterns-20261105/prophecy-recurring-patterns-and-corrective-word.html",
+      "before": "083ff71575cb268daab0f498d17cbf26d3e73247d6f27bb0b88219e31709d686",
+      "after": "e28e30df6dec1cab7084fb005ea7efeb6fe46019aee90ab22e2c39ef22375eba",
+      "baseRevision": "124415b75b3f11cb0f6206d5b65a818d77bcee33",
+      "reason": "Publish the approved comparative mouth-sword and Revelation studies with exact related reading links"
     }
   ]
 }
