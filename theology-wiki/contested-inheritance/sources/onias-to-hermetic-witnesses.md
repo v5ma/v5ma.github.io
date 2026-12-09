@@ -31,6 +31,8 @@ That timing gives the reunion hypothesis two distinct branches. A meeting at the
 
 *[Return to what could persist after the sanctuary closed](/theology-wiki/san-reader.html?page=onias-egypt-and-priestly-continuity#after-the-sanctuary-closes).*
 
+[Could disrupted custody explain a later chronology?](paul-and-the-missing-emperor.html#what-would-move-the-timeline) The Pauline audit sets out what a manuscript trail would need to show.
+
 ### How far apart are the Egyptian witnesses?
 
 Using the published points for [Tell el-Yahudiya, Petrie’s proposed site](https://www.ucl.ac.uk/museums-static/digitalegypt/tellelyahudiyeh/index.html) (30°17′ N, 31°20′ E) and [Jabal al-Tarif, the reported Nag Hammadi discovery area](https://4care-skos.mf.no/4care-sites/34/) (26.106154° N, 32.310994° E), the great-circle distance is **about 474 km, or 295 miles**. That is a straight-line calculation between those points, not a measured Nile journey. [Piotrkowski questions the traditional temple-site identification](https://doi.org/10.1177/1868103420913773); [Goodacre assesses the competing modern discovery accounts](https://doi.org/10.1177/0142064X13482243). Do not substitute a second site also called Leontopolis, or convert the discovery area into the place a text was composed. The map cannot establish boat mileage, travel time, a stop in Alexandria or transmission by a particular community.

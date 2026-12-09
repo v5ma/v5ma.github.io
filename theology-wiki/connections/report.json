@@ -1,21 +1,21 @@
 {
-  "pages": 643,
-  "servedPageAddresses": 646,
+  "pages": 644,
+  "servedPageAddresses": 647,
   "aliases": {
     "static:alternative-inheritances-20261109/index.html": "static:alternative-inheritances-20261109/alternative-inheritances.html",
     "static:clouds-and-millennium-20261109/index.html": "static:clouds-and-millennium-20261109/clouds-and-millennium.html",
     "static:rppa-power-20261109/index.html": "static:rppa-power-20261109/rppa-battles-economic-power-and-gaza.html"
   },
   "readerPages": 443,
-  "standalonePages": 203,
+  "standalonePages": 204,
   "directedConnections": 9210,
   "reciprocalPairs": 4605,
   "minimum": 0,
   "median": 9,
   "maximum": 89,
   "at100": 0,
-  "under12": 367,
-  "zero": 117,
+  "under12": 368,
+  "zero": 118,
   "linkTypes": {
     "Existing reading link": 781,
     "Shared subject": 6630,
@@ -1004,6 +1004,12 @@
       "title": "Parallel timelines and versions",
       "connections": 3,
       "reason": "Only these supported connections were found; no quota padding"
+    },
+    {
+      "id": "static:contested-inheritance/paul-and-the-missing-emperor.html",
+      "title": "Paul Names No Roman Emperor: What the Seven Letters Can Date",
+      "connections": 0,
+      "reason": "No qualifying narrow-topic or authored relationship in available text"
     },
     {
       "id": "reader:paul-s-antichristian-message",

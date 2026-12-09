@@ -105,3 +105,14 @@ test('Onias history separates founder, closure, map and identity with exact retu
  assert.ok(page.includes('james-witnesses-and-carriers.html#where-could-the-inheritance-have-traveled'));
  assert.ok(james.includes('id="who-had-proposed-a-similar-chronology"'));
 });
+
+test('the Pauline audit covers the seven letters and is linked from its parent studies',()=>{
+ const page=read('paul-and-the-missing-emperor.html');
+ for(const heading of ['audit-the-seven-letters','which-evidence-favors-which-date','authorship-is-not-the-same-question-as-the-date','what-would-move-the-timeline']){
+  assert.ok(page.includes('id="'+heading+'"'),heading);
+ }
+ assert.equal((page.match(/<tbody>[\s\S]*?<\/tbody>/)[0].match(/<tr[\s>]/g)||[]).length,7);
+ for(const route of ['index.html','three-timelines.html','onias-to-hermetic-witnesses.html']) assert.match(read(route),/href="paul-and-the-missing-emperor\.html/);
+ assert.match(page,/tree\/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/);
+ assert.match(read('../discover/data.js'),/contested-inheritance\/paul-and-the-missing-emperor\.html/);
+});
