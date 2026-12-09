@@ -14,6 +14,8 @@ A related but different test concerns the Enochic *Book of the Watchers*. [Amar 
 
 ## Five comparisons that sharpen the distinction
 
+For a different kind of comparison, [follow Adapa from the Amarna tablet to the Eden question](../three-timelines.html#what-the-amarna-tablet-can-tell-us-about-eden). The find places an Akkadian story in Egypt, and reading marks suggest it was used there; the changed roles in Genesis are a literary comparison, not proof that the biblical writer used that tablet.
+
 ### A shared formula: Lotan and Leviathan
 
 In the Ugaritic Baal Cycle, [KTU 1.5 i 1–3](https://cdli.earth/artifacts/607397), Mot recalls Baal's defeat of the monster with a pair of names or epithets usually translated as the fleeing and twisting serpent. [Isaiah 27:1](https://www.sefaria.org/Isaiah.27.1?lang=bi) uses the corresponding pair for Leviathan, whom YHWH will strike. The close sequence of wording across two related languages carries more weight than the shared presence of a serpent. [Wilson-Wright and Huehnergard](https://brill.com/downloadpdf/view/journals/vt/72/1/article-p151_8.pdf#page=2) argue for an inherited Northwest Semitic poetic formula. Isaiah puts it to work in a different divine setting. That can be a theological claim without being a hidden citation of the surviving Ugaritic tablet or a provable attack on a specific Baal text.

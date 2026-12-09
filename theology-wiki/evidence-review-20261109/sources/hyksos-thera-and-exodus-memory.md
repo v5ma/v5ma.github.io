@@ -262,6 +262,8 @@ Foster and colleagues report ten Tell Hebua pumice samples sourced to the Minoan
 
 **Working synthesis:** A storm-memory connection remains an explicit scholarly proposal, but this page does not use it as a fixed starting date. Test the departure-and-transmission hypothesis both with and without a Thera trigger; if it depends entirely on simultaneity rejected by the chosen chronology, revise that version rather than silently shifting dates.
 
+[Return to the four-date timeline and its thirty-year check](../contested-inheritance/three-timelines.html#ahmose-the-storm-and-the-record). That comparison keeps the onset of the crisis separate from the record of rebuilding and compares the hypothetical storm dates with Manning’s 2024 eruption ranges.
+
 ## Josephus: evidence for an ancient identification, not contemporary confirmation
 
 In Against Apion 1.73–105, Josephus quotes and argues with material attributed to Manetho about the expelled shepherd-rulers. He identifies those people with his own ancestors. This establishes that the connection was made in antiquity. It does not supply an eyewitness identification from the second millennium BCE: Josephus writes many centuries later, in a polemical defense of Jewish antiquity, and transmits Manetho through that argument. [Josephus, Against Apion I](https://penelope.uchicago.edu/Josephus/apion-1.html).

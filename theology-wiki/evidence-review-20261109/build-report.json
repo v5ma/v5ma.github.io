@@ -41,8 +41,8 @@
     },
     {
       "path": "hyksos-thera-and-exodus-memory.html",
-      "bytes": 81136,
-      "sha256": "b4255909ecd68ef00b0826a6d844d4381c3fd0dcc29497262de174ef7a3cff88"
+      "bytes": 81461,
+      "sha256": "93e96e30541750ca4932df7dc8f6143bfd4de6d5cc6c1a0618713b01e235e899"
     },
     {
       "path": "apiru-amarna-and-israel-the-late-bronze-bridge.html",
@@ -76,13 +76,13 @@
     },
     {
       "path": "search-index.json",
-      "bytes": 214795,
-      "sha256": "f62605ad757dae5274335a3d4f513162b48ed7414da8abd211aa27fc276dbe3e"
+      "bytes": 215021,
+      "sha256": "ab8b6322f6e3711418810a1ab9a5fe1df5740b27946854aca7b709079b0c564d"
     },
     {
       "path": "search-data.js",
-      "bytes": 210641,
-      "sha256": "296002a7a31fcf775c8e7e68bc406279c3ff08be8da4ac383ff3669aad236565"
+      "bytes": 210867,
+      "sha256": "ea2e6132a5a2467312b8d571ac9262298154dec4bc02bb757e5e4ef0813c2b1a"
     },
     {
       "path": "reader-guide.js",
