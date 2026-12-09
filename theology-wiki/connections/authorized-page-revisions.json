@@ -484,6 +484,20 @@
       "after": "e28e30df6dec1cab7084fb005ea7efeb6fe46019aee90ab22e2c39ef22375eba",
       "baseRevision": "124415b75b3f11cb0f6206d5b65a818d77bcee33",
       "reason": "Publish the approved comparative mouth-sword and Revelation studies with exact related reading links"
+    },
+    {
+      "path": "theology-wiki/latest/index.html",
+      "before": "61cae12c24ad3fefdba729d9cda040d18f83c91ab1d9b027094d9e75859d5f90",
+      "after": "9aec2fb126f3a7314309fdff1e50130740d95ce45f5207b5b76b0da5f67cac59",
+      "baseRevision": "98ba974efda9e92a74a622deefad98215362df87",
+      "reason": "Publish the verified three-case corrective-word pilot and link the existing validation protocol"
+    },
+    {
+      "path": "theology-wiki/prophecy-patterns-20261105/pattern-validation-protocol.html",
+      "before": "0a02711336666e22b6dd97b85eb2bc4d2436d73fe9b3c562d37ea958aff3905c",
+      "after": "f5560767144414fcc8e48247b9ffb0664caa20541817bc50c10ac80478f405c2",
+      "baseRevision": "98ba974efda9e92a74a622deefad98215362df87",
+      "reason": "Publish the verified three-case corrective-word pilot and link the existing validation protocol"
     }
   ]
 }
