@@ -25,3 +25,50 @@ test('the visual and cross-cultural additions have public links, with no private
  assert.equal((read('sphere-of-core-alignment.html').match(/<img /g)||[]).length,4);
  for(const f of fs.readdirSync(__dirname).filter(f=>f.endsWith('.html'))) assert.doesNotMatch(read(f),/v5ma2026|personal-chat-wiki|Gmirkin|noindex/i,f);
 });
+
+test('related reader notes follow the intended passages and leave the previous article clean',()=>{
+ const vm=require('node:vm');
+ const mounted=new Map(), listeners=new Map(), placements=[];
+ function place(box, target) {
+  mounted.set(box.id,box); placements.push({box,target});
+ }
+ function elem(tagName) {
+  return {tagName,children:[],append(...args){this.children.push(...args);},setAttribute(){},remove(){mounted.delete(this.id);}};
+ }
+ let headings=[];
+ const article={querySelectorAll(){return headings;},after(b){place(b,'after article');},before(b){place(b,'before article');}};
+ const ctx={
+  document:{querySelector(s){return mounted.get(s.slice(1));},getElementById(id){return id==='article-body'?article:null;},createElement:elem},
+  window:{addEventListener(name,fn){listeners.set(name,fn);}},
+  location:{href:'https://v5ma.github.io/theology-wiki/san-reader.html?page=home'}, URL,
+ };
+ vm.runInNewContext(read('reader-links.js'),ctx);
+ const cases=[
+  ['living-jesus-thomas-john-and-synoptics','Three questions that should remain distinct','three-questions-that-should-remain-distinct','jesus-against-the-powers.html','what-this-adds-to-the-existing-wiki'],
+  ['sacred-inheritance-and-rival-continuations','Historical continuity and moral faithfulness are different questions','historical-continuity-and-moral-faithfulness-are-different-questions','jesus-against-the-powers.html','conflict-without-two-ultimate-gods'],
+  ['source-atlas','Greek First Apocalypse of James fragments: 2017 report','greek-first-apocalypse-of-james-fragments-2017-report','james-witnesses-and-carriers.html','a-closer-look-at-leaf-g'],
+  ['evidence-workbench','A copied James revelation and proposed educational use','a-copied-james-revelation-and-proposed-educational-use','james-witnesses-and-carriers.html','a-closer-look-at-leaf-g'],
+ ];
+ for(const [slug, title, fragment, target, targetFragment] of cases) {
+  assert.match(read('../public-corpus/pages/'+slug+'.md'),new RegExp('^## '+title+'$', 'm'));
+  const page=read(target);
+  assert.ok(page.includes('id="'+targetFragment+'"'));
+  assert.ok(page.includes('san-reader.html?page='+slug+'#'+fragment));
+  headings=[{textContent:'Unrelated section',after(){assert.fail('wrong heading');}},
+    {textContent:title,nextElementSibling:{tagName:'P',after(b){place(b,'first paragraph');}}}];
+  listeners.get('theology:loading')();
+  assert.equal(mounted.size,0);
+  listeners.get('theology:page')({detail:{slug}});
+  const {box,target:placement}=placements.at(-1);
+  assert.equal(placement,'first paragraph');
+  assert.equal(box.id,'contested-inheritance-passage');
+  assert.equal(new URL(box.children[0].children[0].href).pathname,'/theology-wiki/contested-inheritance/'+target);
+  assert.equal(new URL(box.children[0].children[0].href).hash,'#'+targetFragment);
+  assert.equal(mounted.has('contested-inheritance-related'),['source-atlas','evidence-workbench'].includes(slug));
+ }
+ headings=[];
+ listeners.get('theology:page')({detail:{slug:'source-atlas'}});
+ assert.equal(placements.at(-1).target,'after article');
+ listeners.get('theology:page')({detail:{slug:'unrelated'}});
+ assert.equal(mounted.size,0);
+});

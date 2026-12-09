@@ -512,6 +512,20 @@
       "after": "b17652a0afa5ed6881d4eb164f6d76aaf37948bae0830166e66b314ffa04f386",
       "baseRevision": "41cbb47bbc4a1fd972a319f3267371dedf028824",
       "reason": "Add exact reciprocal links between existing audience-facing study passages; preserve older text and anchors."
+    },
+    {
+      "path": "theology-wiki/index.html",
+      "before": "93f694d2619c0e7166d02386029cb2c06479c59bdac335d9fdb8d358eec63905",
+      "after": "3237e4135485d57140e9e1f0cc392fefdc01a10f76d3949274e79af6bc621cd4",
+      "baseRevision": "a01331e32e69f356e5cbc0e83ebbc9cc401d9429",
+      "reason": "Link Living Jesus, Sacred Inheritance, Source Atlas and Evidence Workbench to their exact adopted public Contested Inheritance passages; preserve the historical editions."
+    },
+    {
+      "path": "theology-wiki/san-reader.html",
+      "before": "29aebff4496574cf0eb3c3910ccd8285b7da5339a6c394243e6c066904376259",
+      "after": "6cf4dcd5d7469d3ae1d91281148b31411253a0ace0225a773ef367680f13b434",
+      "baseRevision": "a01331e32e69f356e5cbc0e83ebbc9cc401d9429",
+      "reason": "Link Living Jesus, Sacred Inheritance, Source Atlas and Evidence Workbench to their exact adopted public Contested Inheritance passages; preserve the historical editions."
     }
   ]
 }

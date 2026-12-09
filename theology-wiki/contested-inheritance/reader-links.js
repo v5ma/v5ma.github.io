@@ -25,20 +25,46 @@
     'book-contents': ['index.html','New reading route: Contested Inheritance','Begin with parallel accounts of Eden or James before following their source trails.'],
     'gmirkin-hellenistic-bible-theory': ['cross-cultural-references-and-polemics.html','Current editorial direction','This older item is retained as an archived discussion. Its dating theory is not used in the current studies.'],
   };
-  function clear() { document.querySelector('#contested-inheritance-related')?.remove(); }
-  function show(slug) {
-    clear();
-    const row=rows[slug], article=document.getElementById('article-body');
-    if(!row || !article) return;
-    const [route,label,note]=row;
+  const passageRows = {
+    'living-jesus-thomas-john-and-synoptics': ['Three questions that should remain distinct','jesus-against-the-powers.html#what-this-adds-to-the-existing-wiki','Apply these distinctions in Jesus Against the Powers','See where readings are compatible, what can be attributed, and what still requires evidence of transmission.'],
+    'sacred-inheritance-and-rival-continuations': ['Historical continuity and moral faithfulness are different questions','jesus-against-the-powers.html#conflict-without-two-ultimate-gods','Compare claims about hostile power','A shared account of truth and error can frame a moral comparison without proving the groups shared an institution.'],
+    'source-atlas': ['Greek First Apocalypse of James fragments: 2017 report','james-witnesses-and-carriers.html#a-closer-look-at-leaf-g','Compare the Greek leaf with the Coptic witnesses','The 2017 announcement and later Oxford catalogue describe the same object. The leaf comparison marks which details are preserved or restored.'],
+    'evidence-workbench': ['A copied James revelation and proposed educational use','james-witnesses-and-carriers.html#a-closer-look-at-leaf-g','Check the specific passage preserved in leaf G','The Greek copy supports Egyptian circulation and preserves only part of the teaching sequence. Syllable divisions do not identify a particular classroom.'],
+  };
+  function clear() {
+    document.querySelector('#contested-inheritance-related')?.remove();
+    document.querySelector('#contested-inheritance-passage')?.remove();
+  }
+  function relatedBox(id, route, label, note) {
     const box=document.createElement('aside');
-    box.id='contested-inheritance-related';
+    box.id=id;
     box.className='research-section';
     box.setAttribute('aria-label','Related Theology Wiki study');
     const title=document.createElement('p'), a=document.createElement('a'), p=document.createElement('p');
     a.href=new URL('./contested-inheritance/'+route,location.href).href;
     a.textContent=label; title.append(a); p.textContent=note; box.append(title,p);
-    if(slug==='home' || slug==='gmirkin-hellenistic-bible-theory') article.before(box); else article.after(box);
+    return box;
+  }
+  function show(slug) {
+    clear();
+    const article=document.getElementById('article-body');
+    if(!article) return;
+    const row=rows[slug];
+    if(row) {
+      const box=relatedBox('contested-inheritance-related',...row);
+      if(slug==='home' || slug==='gmirkin-hellenistic-bible-theory') article.before(box); else article.after(box);
+    }
+    const passage=passageRows[slug];
+    if(!passage) return;
+    const [headingText,...route]=passage;
+    const heading=Array.from(article.querySelectorAll('h2,h3')).find(h=>h.textContent.trim()===headingText);
+    const box=relatedBox('contested-inheritance-passage',...route);
+    if(heading) {
+      const first=heading.nextElementSibling;
+      (first?.tagName==='P' ? first : heading).after(box);
+    } else {
+      article.after(box);
+    }
   }
   window.addEventListener('theology:loading',clear);
   window.addEventListener('theology:page',e=>show(e.detail?.slug));
