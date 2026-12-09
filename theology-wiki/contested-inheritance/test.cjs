@@ -108,7 +108,7 @@ test('Onias history separates founder, closure, map and identity with exact retu
 
 test('the Pauline audit covers the seven letters and is linked from its parent studies',()=>{
  const page=read('paul-and-the-missing-emperor.html');
- for(const heading of ['audit-the-seven-letters','which-evidence-favors-which-date','authorship-is-not-the-same-question-as-the-date','what-would-move-the-timeline']){
+ for(const heading of ['audit-the-seven-letters','which-evidence-favors-which-date','authorship-is-not-the-same-question-as-the-date','what-would-move-the-timeline','galatia-and-the-jerusalem-collection','kittim-a-name-that-changes-referent','marcion-and-the-endings-of-romans']){
   assert.ok(page.includes('id="'+heading+'"'),heading);
  }
  assert.equal((page.match(/<tbody>[\s\S]*?<\/tbody>/)[0].match(/<tr[\s>]/g)||[]).length,7);
