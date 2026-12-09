@@ -30,6 +30,8 @@ The next change comes when that person helps provide for children. The remembere
 
 Repeated lived relevance is the proposed mechanism of preservation. Each generation would have fresh reasons to recognize, explain, and pass on the story. A retelling could accompany teaching, shared remembrance, or recognition of a new responsibility. Details and explanations could change while the passage from provision into obligation remained meaningful. [[historical-memory-without-central-archive|Historical Memory Without a Central Archive]] explores the wider question of how a continuing practice can carry an inheritance across changing circumstances.
 
+The [oral-memory comparison](../contested-inheritance/three-timelines.html#put-the-oral-memory-evidence-alongside-the-eden-timeline) tests a different question: what surviving traces would distinguish a story carried forward from a later story that speaks to the same experience?
+
 This places the cultural power of the story in the relationship between shared symbols and personal experience. The [source discussion](eden-childhood-and-greater-works-source-discussion.html) records Micah's suggestion that people would cherish the story because it spoke to a transition they themselves had lived. The educational hypothesis gains a purpose: a community uses a familiar account to help its members understand what they have received, what is now asked of them, and what they can preserve for others.
 
 ## Animals, naming, and an intelligible world

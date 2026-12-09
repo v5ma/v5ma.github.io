@@ -498,6 +498,20 @@
       "after": "f5560767144414fcc8e48247b9ffb0664caa20541817bc50c10ac80478f405c2",
       "baseRevision": "98ba974efda9e92a74a622deefad98215362df87",
       "reason": "Publish the verified three-case corrective-word pilot and link the existing validation protocol"
+    },
+    {
+      "path": "theology-wiki/authority/two-failures-of-sacred-authority.html",
+      "before": "7b22be169a1155f599087c2cef142140f1f2f6908544701ace9ae54f4f859753",
+      "after": "b72af89b4f67eef93bb81cef39b2f6ab58158d13365d5323edb875f2ac8010e9",
+      "baseRevision": "41cbb47bbc4a1fd972a319f3267371dedf028824",
+      "reason": "Add exact reciprocal links between existing audience-facing study passages; preserve older text and anchors."
+    },
+    {
+      "path": "theology-wiki/religious-development/job-satan-and-moral-agency.html",
+      "before": "071601564ff0273396f913c67e29f9745bed1b101f01ebd0b23d71e9968ab97b",
+      "after": "b17652a0afa5ed6881d4eb164f6d76aaf37948bae0830166e66b314ffa04f386",
+      "baseRevision": "41cbb47bbc4a1fd972a319f3267371dedf028824",
+      "reason": "Add exact reciprocal links between existing audience-facing study passages; preserve older text and anchors."
     }
   ]
 }

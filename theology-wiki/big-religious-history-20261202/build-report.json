@@ -151,12 +151,12 @@
       "group": "Eden and responsibility",
       "source": "sources/animals-images-and-sacred-education.md",
       "output": "animals-images-and-sacred-education.html",
-      "sourceSha256": "4194a36133ce45e08f7df3c4815346693963e503d43cba27e31fe6372e6cff70",
-      "sourceBytes": 11231,
-      "words": 1594,
+      "sourceSha256": "da0463c43f07f53909af634be962165cf6f7eb14b6fef71be313cee08c13e90d",
+      "sourceBytes": 11512,
+      "words": 1620,
       "readMinutes": 8,
       "sections": 8,
-      "renderedSha256": "1a580ca8ed6d6bd086350013b68ce5f5b58cdac0224fb3c7bb269a95ca1be8ee"
+      "renderedSha256": "331030029e84ce1c8a799217c2661bc84185eec8115255251aeb12c9aa42154d"
     },
     {
       "slug": "adam-eve-and-mesopotamian-traditions",
@@ -263,12 +263,12 @@
       "group": "Christianity and ethical renewal",
       "source": "sources/canon-conscience-and-revising-christianity.md",
       "output": "canon-conscience-and-revising-christianity.html",
-      "sourceSha256": "6334e55d04fee4603a70d9ca3c9ee46aa564ccf7e68d88e5201d06e796b0c4d9",
-      "sourceBytes": 11321,
-      "words": 1471,
+      "sourceSha256": "b8a79bc7622fb066f88c9f83d1ba8acb4183c89e1c9f25398777de485c938bbc",
+      "sourceBytes": 11600,
+      "words": 1499,
       "readMinutes": 7,
       "sections": 10,
-      "renderedSha256": "e86956087e0dcd0abe59624e18c2e34559e3f43017274a01cd47925d16eabc84"
+      "renderedSha256": "7492c253d86100a24dd1cd0f6caf79ced775e5343755af5c2e9a216e7fe8e6bc"
     },
     {
       "slug": "kingdom-practice-and-resurrection-belief",
@@ -374,8 +374,8 @@
     },
     {
       "path": "animals-images-and-sacred-education.html",
-      "bytes": 15444,
-      "sha256": "1a580ca8ed6d6bd086350013b68ce5f5b58cdac0224fb3c7bb269a95ca1be8ee"
+      "bytes": 15742,
+      "sha256": "331030029e84ce1c8a799217c2661bc84185eec8115255251aeb12c9aa42154d"
     },
     {
       "path": "adam-eve-and-mesopotamian-traditions.html",
@@ -414,8 +414,8 @@
     },
     {
       "path": "canon-conscience-and-revising-christianity.html",
-      "bytes": 17193,
-      "sha256": "e86956087e0dcd0abe59624e18c2e34559e3f43017274a01cd47925d16eabc84"
+      "bytes": 17489,
+      "sha256": "7492c253d86100a24dd1cd0f6caf79ced775e5343755af5c2e9a216e7fe8e6bc"
     },
     {
       "path": "kingdom-practice-and-resurrection-belief.html",
@@ -444,13 +444,13 @@
     },
     {
       "path": "search-index.json",
-      "bytes": 229746,
-      "sha256": "74d07a99471bb8cdae5b45fa9b5354969d66346a2c6f158b5fa602b16f7c0a92"
+      "bytes": 230104,
+      "sha256": "05accddbd9d8bd41c4c8edc5bbaf3313d967613f1a93e67302e78821ee7ad622"
     },
     {
       "path": "search-data.js",
-      "bytes": 221940,
-      "sha256": "cef0d54ca7c7f635cc1fb4e6e631c0287a88ef1fc474424e780d50eb8674b0ce"
+      "bytes": 222298,
+      "sha256": "4792aac4a74588d0a77bd4752f92b23beed5dfb94a0300793a4b06289e6a79a9"
     }
   ]
 }

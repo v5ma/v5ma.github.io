@@ -10,6 +10,8 @@ The [[greater-works-and-moral-fruit|greater-works argument]] examines cases in w
 
 A reader can therefore affirm an obligation to care for an injured stranger while remaining uncertain about a miracle narrative. This is a coherent judgment about two different claims. The alternative to accepting a whole collection without qualification can be sustained, responsible engagement with its contents.
 
+The comparison in [Jesus Against the Powers](../contested-inheritance/jesus-against-the-powers.html#what-this-adds-to-the-existing-wiki) applies this distinction: a saying’s moral force, its attribution to Jesus, and the route by which it traveled require different evidence.
+
 ## (2) Canonical status and authorship can be evaluated separately
 
 Second Peter supplies a concrete example. The New American Bible introduction reports wide scholarly agreement that the letter is pseudonymous and notes that many scholars date it to the first half of the second century. The work presents itself through Peter's authority, while its historical authorship remains disputed. This critical judgment appears in a Catholic biblical resource, showing that acknowledgment of the problem is possible within a tradition that regards the book as scripture. [1]

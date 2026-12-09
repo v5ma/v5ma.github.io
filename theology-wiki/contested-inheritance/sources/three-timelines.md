@@ -144,6 +144,8 @@ This has a practical consequence for all three timelines. **Label what is entire
 
 Use published accounts chosen by their custodians when available. Respect these traditions on their own terms; cite them as comparisons without copying restricted stories, repackaging ceremonies or presenting geology as the sole authority on their meaning. Two well-supported comparisons with clear qualifications are more useful than a list of record-breaking claimed ages.
 
+The study on [why a community would keep retelling the story](/theology-wiki/big-religious-history-20261202/animals-images-and-sacred-education.html#why-a-community-would-keep-retelling-the-story) offers a reason for preservation. That reason helps explain why a story might survive; it cannot tell us which story actually did.
+
 ### What the Amarna tablet can tell us about Eden
 
 **A story really did cross a cultural boundary.** [Amarna tablet EA 356](https://cdli.earth/artifacts/270855), found at Akhetaten in Egypt, preserves the Akkadian story of Adapa. Its red reading marks are evidence for use in an Egyptian scribal setting; [Shlomo Izre’el’s edition](https://dlib.nyu.edu/files/books/brill_awdl000085/brill_awdl000085_hi.pdf#page=62) leaves open whether this tablet was imported or copied at Amarna. The find complements the Megiddo Gilgamesh fragment: here a story about access to life is actually present at a Bronze Age royal city outside Mesopotamia. That is evidence for the kind of circulation a collecting-court hypothesis requires, not a record of a royal commission, a Jerusalem copy or an oral route from Göbekli Tepe.

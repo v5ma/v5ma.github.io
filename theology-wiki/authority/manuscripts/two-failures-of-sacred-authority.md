@@ -42,6 +42,8 @@ The alternative is not a powerless or desireless person. It is a person who can 
 
 The resulting theological criterion is demanding: no creature becomes the creator merely by acquiring enough power to impose its own description. In that sense, recognition of dependence is not humiliation. It is a condition of learning and of making repair possible.
 
+The [Two rulers hear from above](/theology-wiki/contested-inheritance/archons-and-correctable-authority.html#two-rulers-hear-from-above) comparison follows an ancient story in which both rulers encounter a higher authority, but only one remains open to instruction.
+
 ## Sources and access
 
 [Apocryphon of John, Marvin Meyer translation](https://www.gnosis.org/naghamm/apocjn-meyer.html)
