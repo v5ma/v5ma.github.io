@@ -13,8 +13,9 @@ function stripIntegration(html) {
 }
 function integrate(html) {
   const clean=stripIntegration(html);
-  if (!clean.includes('</head>') || clean.includes(marker)) throw new Error('Reader placement drift');
-  return clean.replace('</head>',tag()+'</head>');
+  const anchor = '<!-- theology-purpose-assets -->';
+  if (clean.split(anchor).length!==2 || clean.includes(marker)) throw new Error('Reader placement drift');
+  return clean.replace(anchor,tag()+anchor);
 }
 if(require.main===module) for (const f of ['index.html','san-reader.html']) {
   const url=path.join(__dirname,'..',f);

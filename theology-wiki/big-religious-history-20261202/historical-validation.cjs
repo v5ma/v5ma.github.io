@@ -5,7 +5,9 @@
 const fs = require('node:fs');
 const path = require('node:path');
 const assert = require('node:assert/strict');
-const {stripIntegration} = require('./entrypoints.cjs');
+const {stripIntegration: stripBigHistory} = require('./entrypoints.cjs');
+const {stripIntegration: stripContested} = require('../contested-inheritance/entrypoints.cjs');
+const stripIntegration = (html,name) => stripBigHistory(stripContested(html),name);
 const {render} = require('../latest/build.cjs');
 // Keep these removals independent of the evolving edition manifest. Only the
 // original 17 routes and the explicitly added source record belong here.
@@ -29,6 +31,7 @@ const editionHrefs = new Set([
   'historical-jesus-criticism-and-teacher-hypothesis.html',
   'eden-childhood-and-greater-works-source-discussion.html'
 ].map(output => '../big-religious-history-20261202/' + output));
+const contestedImport = "const {stripIntegration: stripContested} = require('../contested-inheritance/entrypoints.cjs');\n";
 const latestImport = "const {stripIntegration: stripBigHistory} = require('../big-religious-history-20261202/entrypoints.cjs');\n";
 const receiptImport = "const {stripIntegration: stripBigHistory, publicationBytes} = require('../big-religious-history-20261202/historical-validation.cjs');\n";
 
@@ -36,7 +39,8 @@ function latestManifests(root) {
   const source = fs.readFileSync(path.join(root, 'theology-wiki/latest/manifest.json'), 'utf8');
   const current = JSON.parse(source);
   assert.equal(source, JSON.stringify(current, null, 2) + '\n', 'Latest manifest formatting changed');
-  const entries = current.entries.filter(entry => !editionHrefs.has(entry.href));
+  const entries = current.entries.filter(entry => !editionHrefs.has(entry.href)
+    && !entry.href.startsWith('../contested-inheritance/'));
   return {current, previous: {...current, entries}};
 }
 
@@ -54,7 +58,8 @@ function publicationBytes(root, file) {
     return render(previous);
   }
   if (file === 'theology-wiki/latest/test.cjs') {
-    return bytes.toString('utf8').replace(latestImport, '').replace('stripBigHistory(original, name)', 'original');
+    return bytes.toString('utf8').replace(contestedImport, '').replace(latestImport, '')
+      .replace('stripBigHistory(stripContested(original), name)', 'original');
   }
   if (file === 'theology-wiki/rppa-power-20261109/test.cjs') {
     // This receipt also pins its own test, so reverse these three exact edits.

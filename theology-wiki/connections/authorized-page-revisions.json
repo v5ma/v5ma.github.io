@@ -442,6 +442,20 @@
       "after": "ff65b99b00b6dd293ac475bcf8e322a664d935445a1eb622bf105cf117b4894f",
       "baseRevision": "d18ae807a801f4efaebc7765a936b169272f6abb",
       "reason": "Publish the authorized Contested Inheritance studies and reciprocal reading links without changing archived source records."
+    },
+    {
+      "path": "theology-wiki/index.html",
+      "before": "833617407d74d9081e3689ec834508c99feeec649a7ef2dad0b57a7d436b911a",
+      "after": "93f694d2619c0e7166d02386029cb2c06479c59bdac335d9fdb8d358eec63905",
+      "baseRevision": "6b1a0c952105f48c68d7d04cc173392ca6e608c4",
+      "reason": "Make the new study navigation coexist with the existing reversible reader builds and their frozen verification receipts."
+    },
+    {
+      "path": "theology-wiki/san-reader.html",
+      "before": "ff65b99b00b6dd293ac475bcf8e322a664d935445a1eb622bf105cf117b4894f",
+      "after": "29aebff4496574cf0eb3c3910ccd8285b7da5339a6c394243e6c066904376259",
+      "baseRevision": "6b1a0c952105f48c68d7d04cc173392ca6e608c4",
+      "reason": "Make the new study navigation coexist with the existing reversible reader builds and their frozen verification receipts."
     }
   ]
 }
