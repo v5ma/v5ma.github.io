@@ -71,6 +71,8 @@ Use the [existing city-by-city review](/theology-wiki/evidence-review-20261109/h
 
 [Read the seven-letter audit](paul-and-the-missing-emperor.html#audit-the-seven-letters) to see which date clues are in Paul’s own account and which come from later narrators.
 
+[Open the master chronology](nag-hammadi-80-bce-master-chronology.html#unified-master-chart) for the BCE hypothesis, the ancient Jewish antecedents and the separate dates of the Egyptian witnesses.
+
 ### Make James and Paul the central conflict
 
 Open the story with two scenes from the same participant. In [Galatians 2:1–10](https://bible.usccb.org/bible/galatians/2), Paul describes James, Cephas and John recognizing the mission of Paul and Barnabas; he also says Titus was not compelled to be circumcised. In 2:11–14, Paul says that when people came from James, Cephas stopped eating with Gentiles and Barnabas went along. Paul confronts **Cephas**. We do not hear James give an order, authorize the visitors' behavior or personally debate Paul. The most interesting rivalry is over **whose authority governs a community when different missions share one table**. Paul tells both stories, so they are two scenes, not two independent witnesses.

@@ -116,3 +116,11 @@ test('the Pauline audit covers the seven letters and is linked from its parent s
  assert.match(page,/tree\/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/);
  assert.match(read('../discover/data.js'),/contested-inheritance\/paul-and-the-missing-emperor\.html/);
 });
+
+test('the master Nag Hammadi chronology distinguishes sources and receiving forms',()=>{
+ const master=read('nag-hammadi-80-bce-master-chronology.html');
+ assert.equal((master.match(/<tbody>[\s\S]*?<\/tbody>/)[0].match(/<tr[\s>]/g)||[]).length,25);
+ for(const term of ['id="unified-master-chart"','4Q202','4Q448','P.Oxy. 5533','counterfeit spirit','348 CE','id="the-three-most-informative-next-tests"']) assert.ok(master.includes(term),term);
+ for(const route of ['index.html','three-timelines.html']) assert.match(read(route),/nag-hammadi-80-bce-master-chronology\.html#unified-master-chart/);
+ assert.match(read('../discover/data.js'),/nag-hammadi-80-bce-master-chronology\.html/);
+});
