@@ -8,8 +8,8 @@
   },
   "readerPages": 443,
   "standalonePages": 204,
-  "directedConnections": 9266,
-  "reciprocalPairs": 4633,
+  "directedConnections": 9306,
+  "reciprocalPairs": 4653,
   "minimum": 0,
   "median": 9,
   "maximum": 90,
@@ -18,7 +18,7 @@
   "zero": 117,
   "linkTypes": {
     "Existing reading link": 782,
-    "Shared subject": 6684,
+    "Shared subject": 6724,
     "Develops the argument": 218,
     "Linked from": 676,
     "conceptual connection": 10,
@@ -307,12 +307,6 @@
       "id": "reader:cheese-varieties-from-milk",
       "title": "Cheese Varieties from Milk",
       "connections": 1,
-      "reason": "Only these supported connections were found; no quota padding"
-    },
-    {
-      "id": "reader:christian-salvation-without-supernaturalism",
-      "title": "Christian Salvation without Supernaturalism",
-      "connections": 4,
       "reason": "Only these supported connections were found; no quota padding"
     },
     {
@@ -768,7 +762,7 @@
     {
       "id": "reader:jesus-sayings-fact-check",
       "title": "Jesus Sayings Fact Check",
-      "connections": 2,
+      "connections": 3,
       "reason": "Only these supported connections were found; no quota padding"
     },
     {
