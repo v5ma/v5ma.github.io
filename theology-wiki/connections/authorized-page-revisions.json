@@ -456,6 +456,20 @@
       "after": "29aebff4496574cf0eb3c3910ccd8285b7da5339a6c394243e6c066904376259",
       "baseRevision": "6b1a0c952105f48c68d7d04cc173392ca6e608c4",
       "reason": "Make the new study navigation coexist with the existing reversible reader builds and their frozen verification receipts."
+    },
+    {
+      "path": "theology-wiki/latest/index.html",
+      "before": "4a4e53399cdb0bee13d1e5ad8f2a2e8e4740a2319ec41a01b2861889489b5220",
+      "after": "bb42b59553b544a9b1a9fd38d07ff60ee823d8c9aff0dedde0fd076dbeeb3cd4",
+      "baseRevision": "58b06c84a3110e24c7e3885bdd203be36d3d4ae4",
+      "reason": "Publish the requested Tabor and Revelation source comparison with reciprocal reading links and the release log."
+    },
+    {
+      "path": "theology-wiki/prophecy-patterns-20261105/index.html",
+      "before": "0a694bfc96e7bd8f88a3dc59ea1b9b5513f3a7e75a4b0d0b5ebb95310c9a5b3e",
+      "after": "fd03823262e6a0e60361e74c0be80f18ed4686ba7fa42d7a8b56ec415f49c753",
+      "baseRevision": "58b06c84a3110e24c7e3885bdd203be36d3d4ae4",
+      "reason": "Publish the requested Tabor and Revelation source comparison with reciprocal reading links and the release log."
     }
   ]
 }
