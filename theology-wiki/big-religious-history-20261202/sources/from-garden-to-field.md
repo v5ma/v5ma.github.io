@@ -42,6 +42,10 @@ This is a contemporary ethical extension of Blumberg's argument. It makes the re
 
 Such a reading also leaves room for the later recognition that productive competence is incomplete without moral judgment. A person may discover that the work they perform serves purposes they can no longer accept. The passage into work can therefore be followed by another transformation in understanding. The wiki's [[personal-apocalypse-and-spiritual-transformation|personal apocalypse]] investigation develops that later passage, while [[collective-moral-compass|A Collective Moral Compass]] asks how shared institutions can sustain responsible forms of provision.
 
+## Continue the inquiry
+
+See [Could Eden remember the cost of farming?](../contested-inheritance/eden-agriculture.html) for the archaeological comparisons, alternative explanations, and southern and northern geographical proposals.
+
 ## Sources and access notes
 
 1. [Genesis 2-3, King James Version](https://www.biblegateway.com/passage/?search=Genesis%202-3&version=KJV), especially 2:15 and 3:17-23, provides the distinction between tending the garden and difficult subsistence outside it. Consulted December 2, 2026.

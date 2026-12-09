@@ -40,6 +40,10 @@ The wiki's [[flood-inheritance-and-deep-time|Flood inheritance and deep time]] a
 
 An ambitious history can therefore begin with Gobekli Tepe as an early regional flowering and follow the questions it raises into later worlds. Its importance lies in making ancient communal imagination tangible. The Eden interpretation asks what kinds of human experience such a world could have made memorable enough to become an enduring story.
 
+## Continue the inquiry
+
+Compare the [Eden timeline and long-lived oral traditions](../contested-inheritance/three-timelines.html#eden-and-oral-memory). Evidence that oral knowledge can persist does not identify this site as the garden.
+
 ## Sources and access notes
 
 1. [UNESCO World Heritage Centre, Gobekli Tepe](https://whc.unesco.org/en/list/1572/), Description and Outstanding Universal Value, provides the property's dates, location, monumental architecture, and interpretive context. Consulted December 2, 2026.

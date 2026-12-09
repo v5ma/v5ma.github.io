@@ -414,6 +414,34 @@
       "after": "3f4736c9210ff345320475343bc3544f472b2e2fc318530293c3a5c45e3bce71",
       "baseRevision": "9f5721338661ca4e4229fdf2ef6c73b530980a94",
       "reason": "User-authorized follow-up expanding four Big Religious History arguments and adding an attributed source discussion with discovery and reciprocal links."
+    },
+    {
+      "path": "theology-wiki/event-forecast-register/index.html",
+      "before": "fa89134cd866104481bb265f7ed0ba845ca60a319698ec28316902e732d5b196",
+      "after": "83daef7f3027b03dfdd0cf7b8fe1d15cdcb55034f1d3a9bd68f46bde8a3a707f",
+      "baseRevision": "d18ae807a801f4efaebc7765a936b169272f6abb",
+      "reason": "Publish the authorized Contested Inheritance studies and reciprocal reading links without changing archived source records."
+    },
+    {
+      "path": "theology-wiki/index.html",
+      "before": "00e1b4feadd42767f63cb63c7ec3648e79680e96233363bc4bba184a2ea82c1f",
+      "after": "833617407d74d9081e3689ec834508c99feeec649a7ef2dad0b57a7d436b911a",
+      "baseRevision": "d18ae807a801f4efaebc7765a936b169272f6abb",
+      "reason": "Publish the authorized Contested Inheritance studies and reciprocal reading links without changing archived source records."
+    },
+    {
+      "path": "theology-wiki/latest/index.html",
+      "before": "3f4736c9210ff345320475343bc3544f472b2e2fc318530293c3a5c45e3bce71",
+      "after": "4a4e53399cdb0bee13d1e5ad8f2a2e8e4740a2319ec41a01b2861889489b5220",
+      "baseRevision": "d18ae807a801f4efaebc7765a936b169272f6abb",
+      "reason": "Publish the authorized Contested Inheritance studies and reciprocal reading links without changing archived source records."
+    },
+    {
+      "path": "theology-wiki/san-reader.html",
+      "before": "9004ae31bacead6856a56487d901c05965515a0a16b928d21932dd59e5661a4e",
+      "after": "ff65b99b00b6dd293ac475bcf8e322a664d935445a1eb622bf105cf117b4894f",
+      "baseRevision": "d18ae807a801f4efaebc7765a936b169272f6abb",
+      "reason": "Publish the authorized Contested Inheritance studies and reciprocal reading links without changing archived source records."
     }
   ]
 }

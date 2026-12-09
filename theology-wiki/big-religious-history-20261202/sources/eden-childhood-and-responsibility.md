@@ -40,6 +40,10 @@ This is a constructive implication of the interpretation, not an additional even
 
 The later movement explored in [[personal-apocalypse-and-spiritual-transformation|Personal Apocalypse and Spiritual Transformation]] concerns the recognition that inherited responsibilities themselves need moral judgment. Becoming a worker is one transition; understanding what one's work and community should serve is another. The Eden proposal thus supplies an opening for the wiki's continuing concern with awakening, authority, and repair.
 
+## Continue the inquiry
+
+Read [Eden and the missing return](../contested-inheritance/eden-and-the-missing-return.html) for the death-warning comparison and the different consequences of personal maturation and losing the whole protected setting.
+
 ## Sources and access notes
 
 1. [Genesis 2-3, King James Version](https://www.biblegateway.com/passage/?search=Genesis%202-3&version=KJV), especially 2:15, 2:19-25, and 3:7-24, supplies the garden, tending, animal naming, nakedness, knowledge, expulsion, and toil passages discussed above. Consulted December 2, 2026.

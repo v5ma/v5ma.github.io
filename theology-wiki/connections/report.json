@@ -8,8 +8,8 @@
   },
   "readerPages": 443,
   "standalonePages": 203,
-  "directedConnections": 9206,
-  "reciprocalPairs": 4603,
+  "directedConnections": 9210,
+  "reciprocalPairs": 4605,
   "minimum": 0,
   "median": 9,
   "maximum": 89,
@@ -17,10 +17,10 @@
   "under12": 367,
   "zero": 117,
   "linkTypes": {
-    "Existing reading link": 779,
+    "Existing reading link": 781,
     "Shared subject": 6630,
     "Develops the argument": 218,
-    "Linked from": 673,
+    "Linked from": 675,
     "conceptual connection": 10,
     "related comparison": 260,
     "introduces": 7,
@@ -480,7 +480,7 @@
     {
       "id": "static:event-forecast-register/index.html",
       "title": "Events, interpretations and future observations",
-      "connections": 2,
+      "connections": 4,
       "reason": "Only these supported connections were found; no quota padding"
     },
     {

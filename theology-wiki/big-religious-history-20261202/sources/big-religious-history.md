@@ -78,6 +78,10 @@ This structure can also support a future narrated edition. A chapter can begin w
 
 Research aided by AI can help find passages, compare wording, and assemble questions across a large corpus. Archaeology, manuscripts, translations, and scholarly arguments remain the materials through which historical claims are evaluated. The wiki's [[research-method|editorial method]] preserves the distinction between an author's proposal, an AI suggestion, and a source's actual testimony. The question carried through the project is how a clearer understanding of sacred inheritance can improve the responsibilities people pass to the next generation.
 
+## Continue the inquiry
+
+Continue to [Contested Inheritance](../contested-inheritance/index.html) for three timelines that expose uncertainty at each step, the James evidence reader and the Pattern Theology studies.
+
 ## Sources and access notes
 
 1. [The Great Courses, Big History: The Big Bang, Life on Earth, and the Rise of Humanity](https://shop.thegreatcourses.com/big-history-the-big-bang-life-on-earth-and-the-rise-of-humanity). Official course description and lecture count; consulted December 2, 2026. Used for the educational comparison, not as evidence for the religious-history thesis.

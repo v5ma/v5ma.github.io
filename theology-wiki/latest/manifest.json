@@ -2,6 +2,46 @@
   "schema": 1,
   "entries": [
     {
+      "date": "2026-12-08",
+      "kind": "New",
+      "title": "Contested Inheritance",
+      "href": "../contested-inheritance/index.html",
+      "summary": "Three historical timelines, cross-cultural references and a connected set of Pattern Theology studies.",
+      "category": "Research series"
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "New",
+      "title": "Three historical timelines",
+      "href": "../contested-inheritance/three-timelines.html",
+      "summary": "Compare the Exodus and conquest, James and transmission to Egypt, and Neolithic oral memory and Eden.",
+      "category": "History and chronology"
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "New",
+      "title": "From Qumran to Nag Hammadi: what carried forward?",
+      "href": "../contested-inheritance/james-reader.html",
+      "summary": "Egyptian witnesses show a teaching attributed to James circulated. Compare the continuity conjecture about Qumran and Nag Hammadi separately.",
+      "category": "Evidence reader"
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "New",
+      "title": "Cross-cultural references and polemics",
+      "href": "../contested-inheritance/cross-cultural-references-and-polemics.html",
+      "summary": "What did a Jewish work at Qumran do with Gilgamesh, and how can we tell borrowing from rebuttal?",
+      "category": "Ancient texts"
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "New",
+      "title": "The sphere of core alignment",
+      "href": "../contested-inheritance/sphere-of-core-alignment.html",
+      "summary": "Four diagrams visualize connections among self, loved ones, community, the world and the sacred.",
+      "category": "Pattern Theology"
+    },
+    {
       "date": "2026-12-02",
       "kind": "New",
       "title": "Eden, Childhood, and Greater Works: Source Discussion",

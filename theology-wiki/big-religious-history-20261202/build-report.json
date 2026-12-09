@@ -6,7 +6,7 @@
   "overviews": 1,
   "sourceRecords": 1,
   "hub": "index.html",
-  "searchSections": 156,
+  "searchSections": 163,
   "manifestSha256": "db951c79b971626abdf80a7fcc77092ba6da71d68c9c85a45d46bb9c82b9a46e",
   "sourceRecordRegister": {
     "path": "source-discussion.json",
@@ -95,12 +95,12 @@
       "group": "Guide",
       "source": "sources/big-religious-history.md",
       "output": "index.html",
-      "sourceSha256": "7844e399c955ba98b826f54c702afd0854932a0cae58113decfca77cbd8dd347",
-      "sourceBytes": 16572,
-      "words": 2151,
+      "sourceSha256": "16cb6eae6189b262ff8509821fc1ac109fde4a7b660d61dabada5b19c0435c21",
+      "sourceBytes": 16789,
+      "words": 2177,
       "readMinutes": 10,
-      "sections": 10,
-      "renderedSha256": "ae42e9dcfa761e3d27e3ee3a42768b2b071525e9e176b944eebf936249458515"
+      "sections": 11,
+      "renderedSha256": "b1a40b1026b86d2437125f4e62453aa8c7fbcf28c76e90e326520dc56ba2f6ec"
     },
     {
       "slug": "eden-childhood-and-responsibility",
@@ -109,12 +109,12 @@
       "group": "Eden and responsibility",
       "source": "sources/eden-childhood-and-responsibility.md",
       "output": "eden-childhood-and-responsibility.html",
-      "sourceSha256": "b398c925457795412bd70e6669a91d67c87ec1761c61968c1169fa893a327600",
-      "sourceBytes": 7899,
-      "words": 1097,
-      "readMinutes": 5,
-      "sections": 7,
-      "renderedSha256": "85ba162a677e622339ef5088adc61de0519e32416168db7d3a0a896dd39df402"
+      "sourceSha256": "a1245a6488599d207796ec8ecdfa501734246d3d524fe64fe711e24d6d541aa1",
+      "sourceBytes": 8146,
+      "words": 1124,
+      "readMinutes": 6,
+      "sections": 8,
+      "renderedSha256": "c9ae31a166345dc689427749360f206071bb0bd7ab45855e48f57d5c722d8e76"
     },
     {
       "slug": "gobekli-tepe-and-edens-neolithic-world",
@@ -123,12 +123,12 @@
       "group": "Eden and responsibility",
       "source": "sources/gobekli-tepe-and-edens-neolithic-world.md",
       "output": "gobekli-tepe-and-edens-neolithic-world.html",
-      "sourceSha256": "7cc389e97a9604ed1cbb7c1d1c6dacfc09eb862c7212fbdeb6d2d81813f30d0c",
-      "sourceBytes": 7648,
-      "words": 1066,
+      "sourceSha256": "0576f7e5f18341526d412dd1cd16b6ec2c646f29e6b69d553fb08ed4692bba28",
+      "sourceBytes": 7886,
+      "words": 1092,
       "readMinutes": 5,
-      "sections": 7,
-      "renderedSha256": "3788a12a74f83914738426f808dc12f09262aa19a55266e62333b0d64c320dd4"
+      "sections": 8,
+      "renderedSha256": "3f76feac1d6b9954adf74c61b6514ea17fdf3908e2408bd9f1852a850d5e1398"
     },
     {
       "slug": "from-garden-to-field",
@@ -137,12 +137,12 @@
       "group": "Eden and responsibility",
       "source": "sources/from-garden-to-field.md",
       "output": "from-garden-to-field.html",
-      "sourceSha256": "b9781ef7e8b0dd43f4d75af8366fc54eef603b77b78f4a055f8c99b8ba4245a9",
-      "sourceBytes": 7872,
-      "words": 1104,
+      "sourceSha256": "5867304aecdf3b7a90a47c23743a02f9d5a74b30e99700e5b33c30daf95b26d4",
+      "sourceBytes": 8105,
+      "words": 1128,
       "readMinutes": 6,
-      "sections": 7,
-      "renderedSha256": "61d6e3367c4bfc28494c6a9f3478a428b73a309052e550bfdadb814aa3606677"
+      "sections": 8,
+      "renderedSha256": "0cb2c1f5ed50351e3d141efa4b8822f0ede2e815d108d45de93a8206fe57c545"
     },
     {
       "slug": "animals-images-and-sacred-education",
@@ -235,12 +235,12 @@
       "group": "Awakening and moral life",
       "source": "sources/collective-moral-compass.md",
       "output": "collective-moral-compass.html",
-      "sourceSha256": "d50dc5db17387a293579c2d32de6121b8b322687eede6e37d5f65cc18ffa0d8d",
-      "sourceBytes": 11530,
-      "words": 1534,
-      "readMinutes": 7,
-      "sections": 9,
-      "renderedSha256": "8f0049fc9b6df7cbe67720c52b12b95f7a9b6071722e22bcaba66c10b1e6788f"
+      "sourceSha256": "da84a3ada185f36ea7c92bae3d25d3e0a3b0368186b549eff509ced24c657dd5",
+      "sourceBytes": 11777,
+      "words": 1564,
+      "readMinutes": 8,
+      "sections": 10,
+      "renderedSha256": "d57cb4349df4b1c0c212e141f201578795eb324421810a004381b7c011c73058"
     },
     {
       "slug": "greater-works-and-moral-fruit",
@@ -277,12 +277,12 @@
       "group": "Christianity and ethical renewal",
       "source": "sources/kingdom-practice-and-resurrection-belief.md",
       "output": "kingdom-practice-and-resurrection-belief.html",
-      "sourceSha256": "dacdc6fc3efbcaf1d410d49360ea0ff226115d855b7ba2a5f6c3277577c2d127",
-      "sourceBytes": 11107,
-      "words": 1501,
+      "sourceSha256": "e444918ab3fca8d69311831da284b27e0634b0de12a658447efd678bb961b300",
+      "sourceBytes": 11366,
+      "words": 1529,
       "readMinutes": 7,
-      "sections": 9,
-      "renderedSha256": "431798fa3e44784c8f36db17ddfeab17e804b63ae729ce8164d5a451fc45f12b"
+      "sections": 10,
+      "renderedSha256": "bd85321efe436ddac8716a90c9e165b5384396429f6de93911cf99a15c86ac02"
     },
     {
       "slug": "jesus-scripture-and-coming-son-of-man",
@@ -291,12 +291,12 @@
       "group": "Historical origins and memory",
       "source": "sources/jesus-scripture-and-coming-son-of-man.md",
       "output": "jesus-scripture-and-coming-son-of-man.html",
-      "sourceSha256": "9774721487a0a346058ad0aee0b5497736f79a7dc54acf2c2d48c8819738a680",
-      "sourceBytes": 9740,
-      "words": 1342,
+      "sourceSha256": "78d37ef52f7655d31bf67e229706bc4c1d493e4072ffd631fa64cf38e4a03945",
+      "sourceBytes": 9969,
+      "words": 1371,
       "readMinutes": 7,
-      "sections": 7,
-      "renderedSha256": "087715fb8f7a4bc346a8e071bf067b6de5827a5af9f5698e7a38473bda87e519"
+      "sections": 8,
+      "renderedSha256": "981b9186539ec80d4e41e4f4ae547b2b42bc8a1568c57348a7879c4e4ebc4a44"
     },
     {
       "slug": "historical-memory-without-central-archive",
@@ -354,23 +354,23 @@
   "outputs": [
     {
       "path": "index.html",
-      "bytes": 31815,
-      "sha256": "ae42e9dcfa761e3d27e3ee3a42768b2b071525e9e176b944eebf936249458515"
+      "bytes": 32145,
+      "sha256": "b1a40b1026b86d2437125f4e62453aa8c7fbcf28c76e90e326520dc56ba2f6ec"
     },
     {
       "path": "eden-childhood-and-responsibility.html",
-      "bytes": 11710,
-      "sha256": "85ba162a677e622339ef5088adc61de0519e32416168db7d3a0a896dd39df402"
+      "bytes": 12070,
+      "sha256": "c9ae31a166345dc689427749360f206071bb0bd7ab45855e48f57d5c722d8e76"
     },
     {
       "path": "gobekli-tepe-and-edens-neolithic-world.html",
-      "bytes": 11531,
-      "sha256": "3788a12a74f83914738426f808dc12f09262aa19a55266e62333b0d64c320dd4"
+      "bytes": 11882,
+      "sha256": "3f76feac1d6b9954adf74c61b6514ea17fdf3908e2408bd9f1852a850d5e1398"
     },
     {
       "path": "from-garden-to-field.html",
-      "bytes": 11817,
-      "sha256": "61d6e3367c4bfc28494c6a9f3478a428b73a309052e550bfdadb814aa3606677"
+      "bytes": 12163,
+      "sha256": "0cb2c1f5ed50351e3d141efa4b8822f0ede2e815d108d45de93a8206fe57c545"
     },
     {
       "path": "animals-images-and-sacred-education.html",
@@ -404,8 +404,8 @@
     },
     {
       "path": "collective-moral-compass.html",
-      "bytes": 16246,
-      "sha256": "8f0049fc9b6df7cbe67720c52b12b95f7a9b6071722e22bcaba66c10b1e6788f"
+      "bytes": 16606,
+      "sha256": "d57cb4349df4b1c0c212e141f201578795eb324421810a004381b7c011c73058"
     },
     {
       "path": "greater-works-and-moral-fruit.html",
@@ -419,13 +419,13 @@
     },
     {
       "path": "kingdom-practice-and-resurrection-belief.html",
-      "bytes": 16523,
-      "sha256": "431798fa3e44784c8f36db17ddfeab17e804b63ae729ce8164d5a451fc45f12b"
+      "bytes": 16895,
+      "sha256": "bd85321efe436ddac8716a90c9e165b5384396429f6de93911cf99a15c86ac02"
     },
     {
       "path": "jesus-scripture-and-coming-son-of-man.html",
-      "bytes": 14188,
-      "sha256": "087715fb8f7a4bc346a8e071bf067b6de5827a5af9f5698e7a38473bda87e519"
+      "bytes": 14530,
+      "sha256": "981b9186539ec80d4e41e4f4ae547b2b42bc8a1568c57348a7879c4e4ebc4a44"
     },
     {
       "path": "historical-memory-without-central-archive.html",
@@ -444,13 +444,13 @@
     },
     {
       "path": "search-index.json",
-      "bytes": 226521,
-      "sha256": "37fd158af206a67d5956bcc14f633e01bd02218dba7a998645fb4c47cdf82793"
+      "bytes": 229746,
+      "sha256": "74d07a99471bb8cdae5b45fa9b5354969d66346a2c6f158b5fa602b16f7c0a92"
     },
     {
       "path": "search-data.js",
-      "bytes": 219051,
-      "sha256": "f502ffe9f189023e2768d34aadda0228859b1b3e5a3842f1bbc8e6a357ed86a5"
+      "bytes": 221940,
+      "sha256": "cef0d54ca7c7f635cc1fb4e6e631c0287a88ef1fc474424e780d50eb8674b0ce"
     }
   ]
 }

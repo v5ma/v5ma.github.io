@@ -64,6 +64,10 @@ The worldwide ambition gives these local tasks a shared direction. People can co
 
 The connection to [Eden and Apocalypse in a Life and a Civilization](big-religious-history.html#eden-and-apocalypse-in-a-life-and-a-civilization) gives this commitment its wider meaning. An individual can learn to sustain the conditions that once sustained them; a society can learn to preserve moral understanding beyond the lives of particular teachers and leaders. Blumberg treats that capacity as a reason for organized commitment to the future. The objective is moral leadership reproducible across generations and ordinary enough to become an expectation of public office worldwide.
 
+## Continue the inquiry
+
+Continue to [A witness for the next generation](../contested-inheritance/witness-for-the-next-generation.html) for Joshua 22, an adverse comparison in Judges, and a fictional exercise about keeping a correction in place.
+
 ## Sources and access notes
 
 1. [United Nations, Universal Declaration of Human Rights](https://www.un.org/en/about-us/universal-declaration-of-human-rights), proclaimed December 10, 1948; especially Articles 18, 19, 21, and 26. [OHCHR official PDF](https://www.ohchr.org/en/UDHR/Documents/60UDHR/DECLARATION.pdf). Used as a primary statement of public commitments, not as an assessment of compliance or a claim that particular institutions already fulfill them. Consulted December 2, 2026.

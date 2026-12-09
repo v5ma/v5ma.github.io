@@ -64,6 +64,10 @@ The mature question becomes what understanding enables a person to do. Does it d
 
 The invitation of this revised Christianity would therefore be specific: learn the teaching, examine its claims honestly, practice its demands of mercy, and let the results remain open to judgment. Someone can begin that life while questions about resurrection remain unresolved. The proposed reception of the Kingdom is a commitment to this transformation of relationship, grounded in a particular reading of the Gospel inheritance.
 
+## Continue the inquiry
+
+The evidence dossier [Jesus against the powers](../contested-inheritance/jesus-against-the-powers.html) compares alternative portraits of Jesus and asks what ancient practices, sacrifice and revelation were understood to accomplish.
+
 ## Sources and access notes
 
 1. [Matthew 7:21-27, World English Bible](https://ebible.org/engwebp/MAT07.htm). Primary text concerning doing God's will and putting teaching into practice.

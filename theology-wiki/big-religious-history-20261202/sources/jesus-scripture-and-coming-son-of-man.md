@@ -44,6 +44,10 @@ The Son of Man comparison contributes to the conversation's passage from Eden to
 
 The hoped-for outcome is a form of religious maturity: readers can value Jesus' moral reasoning, investigate the development of claims about him, and retain the capacity to disagree about historical reconstruction. [Historical criticism and the Teacher hypothesis](historical-jesus-criticism-and-teacher-hypothesis.html) develops that distinction further. A shared commitment to responsible conduct can remain meaningful while the history of a particular title continues to be debated.
 
+## Continue the inquiry
+
+Read [Jesus, the coming judge, and the image on the cross](../contested-inheritance/jesus-coming-judge-and-crucifix.html) to compare the Gospel passages and distinguish an image from its use in worship.
+
 ## Sources and access notes
 
 [1] Mark 8:31-38 and Luke 12:8-10, World English Bible. Primary translated chapters consulted on December 2, 2026. These passages support the wording comparison; they do not settle its historical reconstruction. [Mark 8](https://ebible.org/engwebp/MRK08.htm) and [Luke 12](https://ebible.org/engwebp/LUK12.htm).
