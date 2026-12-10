@@ -124,3 +124,16 @@ test('the master Nag Hammadi chronology distinguishes sources and receiving form
  for(const route of ['index.html','three-timelines.html']) assert.match(read(route),/nag-hammadi-80-bce-master-chronology\.html#unified-master-chart/);
  assert.match(read('../discover/data.js'),/nag-hammadi-80-bce-master-chronology\.html/);
 });
+
+test('attribution and succession checks are individually addressable and connect to the Pauline audit',()=>{
+ const james=read('james-witnesses-and-carriers.html'), paul=read('paul-and-the-missing-emperor.html');
+ for(const id of ['who-asked-which-question','ibn-ezra-and-spinoza','reimarus-lessing-strauss','baur-and-the-historical-paul','ehrman-and-schweitzer','teicher-eisenman-and-ellegard','appointment-and-succession-source-checks','peter-in-rome-presence-and-office','who-chose-james-in-each-account','linus-anacletus-and-clement','rome-offices-and-local-presbyters']){
+  assert.equal(james.split('id="'+id+'"').length,2,id);
+ }
+ assert.ok(james.includes('href="paul-and-the-missing-emperor.html#audit-the-seven-letters"'));
+ assert.ok(paul.includes('href="james-witnesses-and-carriers.html#baur-and-the-historical-paul"'));
+ for (const match of [james.match(/<!-- attribution-map-december-10 -->[\s\S]*?<!-- \/attribution-map-december-10 -->/),james.match(/<!-- early-succession-controls-december-10 -->[\s\S]*?<!-- \/early-succession-controls-december-10 -->/)]){
+  assert.ok(match);
+  assert.doesNotMatch(match[0],/Sentinel_|v5ma2026|chatgpt\.com/);
+ }
+});
