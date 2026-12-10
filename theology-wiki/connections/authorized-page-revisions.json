@@ -554,6 +554,20 @@
       "after": "e769f60b198ede5e34d43aa2a509ab75b7e40cf98ca8151403bb3902958d3e39",
       "baseRevision": "27a2cb3562b68159c89867d07623c919e8d4ad02",
       "reason": "Place the owner’s statement on truth and religious authority on both Theology Wiki home entrances"
+    },
+    {
+      "path": "theology-wiki/index.html",
+      "before": "5b210a90e0825f14f35106591f31b7384559b0864cd809fa0120d21b77d1892b",
+      "after": "a4aa323e178df164541d8824bd172b8adb5e34d15ed4a6efd377ca5e28d6e7f3",
+      "baseRevision": "3b11071af7d34ddc8ebd9975ef7430f078a002ca",
+      "reason": "Add the approved historical-scrutiny lead and reading path around the unchanged Truth and religious authority statement"
+    },
+    {
+      "path": "theology-wiki/san-reader.html",
+      "before": "e769f60b198ede5e34d43aa2a509ab75b7e40cf98ca8151403bb3902958d3e39",
+      "after": "dab4b4b9646f3da419cc2d6a88f29c9a665154cb1071f1d1a8d80a3fb04df2a4",
+      "baseRevision": "3b11071af7d34ddc8ebd9975ef7430f078a002ca",
+      "reason": "Add the approved historical-scrutiny lead and reading path around the unchanged Truth and religious authority statement"
     }
   ]
 }
