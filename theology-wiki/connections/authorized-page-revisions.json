@@ -540,6 +540,20 @@
       "after": "50015c83f92c76e133d8d50cbceddbff307d76446626d98c6a62f86eeecf821d",
       "baseRevision": "6293a98dcf22708d713fe090a37cc0c761686215",
       "reason": "Integrate checked Onias founding and closure evidence, Egyptian geography and reciprocal passage routes"
+    },
+    {
+      "path": "theology-wiki/index.html",
+      "before": "ca63c069fa08597cf20ae5000b8d8530658e61bf748a1f472c167fc33d406393",
+      "after": "5b210a90e0825f14f35106591f31b7384559b0864cd809fa0120d21b77d1892b",
+      "baseRevision": "27a2cb3562b68159c89867d07623c919e8d4ad02",
+      "reason": "Place the owner’s statement on truth and religious authority on both Theology Wiki home entrances"
+    },
+    {
+      "path": "theology-wiki/san-reader.html",
+      "before": "50015c83f92c76e133d8d50cbceddbff307d76446626d98c6a62f86eeecf821d",
+      "after": "e769f60b198ede5e34d43aa2a509ab75b7e40cf98ca8151403bb3902958d3e39",
+      "baseRevision": "27a2cb3562b68159c89867d07623c919e8d4ad02",
+      "reason": "Place the owner’s statement on truth and religious authority on both Theology Wiki home entrances"
     }
   ]
 }

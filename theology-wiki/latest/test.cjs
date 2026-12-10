@@ -37,7 +37,15 @@ test('all locally available direct chapter links resolve', () => {
 test('entry point additions are exact and original bytes including source prose are preserved', () => {
   const hashes=require('./nav-preservation.json');
   for (const [name,hash] of Object.entries(hashes)) {
-    const original=fs.readFileSync(path.join(__dirname,'..',name),'utf8');
+    const reader=fs.readFileSync(path.join(__dirname,'..',name),'utf8');
+    const statement=/^<!-- theology-truth-statement:start -->\r?\n[\s\S]*?^<!-- theology-truth-statement:end -->\r?\n\r?\n/gm;
+    const statementStyle=/^    \/\* theology-truth-statement-style:start \*\/\r?\n[\s\S]*?^    \/\* theology-truth-statement-style:end \*\/\r?\n/gm;
+    for (const [addition, expected] of [[statement,'ea27c7d6c26c93fa9281d1d33d016e75eebe9b484f34ffdca3a593694ba4f043'],[statementStyle,'e57c4bf5443ae7a827f5012859e565730cc39cfa107cd5abe13c07a6fe00a809']]) {
+      const matches=[...reader.matchAll(addition)];
+      assert.equal(matches.length,1,`One approved homepage statement block: ${name}`);
+      assert.equal(crypto.createHash('sha256').update(matches[0][0].replace(/\r\n/g,'\n')).digest('hex'),expected);
+    }
+    const original=reader.replace(statement,'').replace(statementStyle,'');
     const pattern=/^ +<a class="wiki-family-link" href="\.\/latest\/index\.html">Latest<\/a>\r?\n/gm;
     assert.equal([...original.matchAll(pattern)].length,1);
     assert.equal(crypto.createHash('sha256').update(stripIntegration(stripInheritances(stripBigHistory(stripContested(original), name).replace(cloudsTag,'').replace(rppaTag,''))).replace('<!-- evidence-review-assets --><script src="./evidence-review-20261109/reader-guide.js?v=20261109-1"></script>','').replace(pattern,'').replace(/&amp;release=20261106/g,'').replace(/research-tools\.js\?v=[a-f0-9]+/g,'research-tools.js?v=0bb91b3092c1cf07')).digest('hex'),hash);
