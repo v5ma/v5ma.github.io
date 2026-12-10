@@ -8,8 +8,8 @@
   },
   "readerPages": 443,
   "standalonePages": 206,
-  "directedConnections": 9434,
-  "reciprocalPairs": 4717,
+  "directedConnections": 9456,
+  "reciprocalPairs": 4728,
   "minimum": 0,
   "median": 9,
   "maximum": 92,
@@ -18,7 +18,7 @@
   "zero": 117,
   "linkTypes": {
     "Existing reading link": 787,
-    "Shared subject": 6844,
+    "Shared subject": 6866,
     "Develops the argument": 218,
     "Linked from": 679,
     "conceptual connection": 10,
@@ -554,12 +554,6 @@
       "title": "Gnostic Divinity and Dualism",
       "connections": 0,
       "reason": "No qualifying narrow-topic or authored relationship in available text"
-    },
-    {
-      "id": "reader:gnostic-end-times-figures",
-      "title": "Gnostic end-times figures",
-      "connections": 4,
-      "reason": "Only these supported connections were found; no quota padding"
     },
     {
       "id": "reader:gnostic-jesus-and-judas",
@@ -1441,12 +1435,6 @@
       "id": "static:comparative-religion/abrahamic-inheritance/groups/yazidi.html",
       "title": "Yazidi tradition",
       "connections": 3,
-      "reason": "Only these supported connections were found; no quota padding"
-    },
-    {
-      "id": "reader:ye-are-gods-quote",
-      "title": "Ye Are Gods Quote",
-      "connections": 4,
       "reason": "Only these supported connections were found; no quota padding"
     }
   ]
