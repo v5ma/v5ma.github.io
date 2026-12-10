@@ -6,6 +6,8 @@ The [three 80 BCE tests](#three-tests-at-the-80-bce-checkpoint) put the philosop
 
 The chart distinguishes a date for an **event**, **composition or source layer**, **surviving copy**, and **outside witness**. Approximate dates identify which question is being dated. The BCE column shows what the proposed early-Paul model tests and what a later-text model can also explain. This master chart synthesizes the [three rival timelines](https://v5ma.github.io/theology-wiki/contested-inheritance/three-timelines.html), [Pauline audit](https://v5ma.github.io/theology-wiki/contested-inheritance/paul-and-the-missing-emperor.html), and [James witnesses](https://v5ma.github.io/theology-wiki/contested-inheritance/james-witnesses-and-carriers.html).
 
+[John, Jesus, James and the two deposits](john-jesus-james-and-the-two-deposits.html) tests the 80 BCE succession and whether the Jewish War could have caused both deposits.
+
 ## Unified master chart
 
 | Date or layer | Figure, text, or object | What the witness actually establishes | Implication for the 80 BCE model and what would move it |
