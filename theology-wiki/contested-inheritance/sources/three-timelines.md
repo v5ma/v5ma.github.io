@@ -162,6 +162,8 @@ Use published accounts chosen by their custodians when available. Respect these 
 
 The study on [why a community would keep retelling the story](/theology-wiki/big-religious-history-20261202/animals-images-and-sacred-education.html#why-a-community-would-keep-retelling-the-story) offers a reason for preservation. That reason helps explain why a story might survive; it cannot tell us which story actually did.
 
+[The song and the archive](eden-agriculture.html#a-song-beside-an-archive) puts the proposed northern headwaters alongside dated traces of cultivation, a song taught alongside a written law, and a Qumran garden read as wisdom. The [Sumerian King List comparison](eden-agriculture.html#the-king-list-and-compressed-reigns) tests a different claim: how a narrator might compress early generations under one name.
+
 ### What the Amarna tablet can tell us about Eden
 
 **A story really did cross a cultural boundary.** [Amarna tablet EA 356](https://cdli.earth/artifacts/270855), found at Akhetaten in Egypt, preserves the Akkadian story of Adapa. Its red reading marks are evidence for use in an Egyptian scribal setting; [Shlomo Izre’el’s edition](https://dlib.nyu.edu/files/books/brill_awdl000085/brill_awdl000085_hi.pdf#page=62) leaves open whether this tablet was imported or copied at Amarna. The find complements the Megiddo Gilgamesh fragment: here a story about access to life is actually present at a Bronze Age royal city outside Mesopotamia. That is evidence for the kind of circulation a collecting-court hypothesis requires, not a record of a royal commission, a Jerusalem copy or an oral route from Göbekli Tepe.
