@@ -8,8 +8,8 @@
   },
   "readerPages": 443,
   "standalonePages": 206,
-  "directedConnections": 9456,
-  "reciprocalPairs": 4728,
+  "directedConnections": 9486,
+  "reciprocalPairs": 4743,
   "minimum": 0,
   "median": 9,
   "maximum": 92,
@@ -17,10 +17,10 @@
   "under12": 366,
   "zero": 117,
   "linkTypes": {
-    "Existing reading link": 787,
-    "Shared subject": 6866,
+    "Existing reading link": 790,
+    "Shared subject": 6890,
     "Develops the argument": 218,
-    "Linked from": 679,
+    "Linked from": 682,
     "conceptual connection": 10,
     "related comparison": 260,
     "introduces": 7,
@@ -480,7 +480,7 @@
     {
       "id": "reader:evidence-workbench",
       "title": "Evidence workbench: passages and interpretations",
-      "connections": 2,
+      "connections": 3,
       "reason": "Only these supported connections were found; no quota padding"
     },
     {
