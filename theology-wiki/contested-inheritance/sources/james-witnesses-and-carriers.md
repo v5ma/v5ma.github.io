@@ -34,6 +34,22 @@ The wiki already uses the *First Apocalypse of James* to distinguish material an
 
 **James and Paul read Abraham differently.** In [James 2:14–26](https://bible.usccb.org/bible/james/2), Abraham’s offering of Isaac is the act that completes his faith and fulfills Genesis 15:6. James uses that example after asking what good professed faith does if it leaves a neighbor without food or clothing. In [Galatians 3:6–14](https://bible.usccb.org/bible/galatians/3), Paul cites the same line to argue that Gentiles can share Abraham’s blessing through faith rather than through works of the law. The shared proof text makes the contrast unusually clear: one argument asks what makes faith alive; the other asks who can enter the blessing. [James 5:12](https://bible.usccb.org/bible/james/5) and [Matthew 5:33–37](https://bible.usccb.org/bible/matthew/5) also share the concrete sequence of refusing oaths by heaven and earth and insisting on a plain yes or no. These parallels let us compare teachings directly. They do not establish that the epistle’s author is the Jerusalem leader, that he had read Galatians or Matthew, or that he was attacking Paul by name.
 
+<a id="when-tradition-overrides-care"></a>
+
+### When does a tradition defeat its own purpose?
+
+In [Mark 7:6–13](https://www.biblegateway.com/passage/?search=Mark%207%3A6-13&version=NRSVUE), the example is *Corban*: declaring resources dedicated to God becomes a reason not to help one’s parents. Mark’s Jesus appeals to Isaiah and Moses to ask what the practice actually does to the people the commandment protects. That gives the [Wiki’s argument about religious authority](/theology-wiki/san-reader.html?page=home#truth-and-religious-authority) a concrete test: invoking God does not put the consequences of a rule beyond scrutiny.
+
+Mark does not cast every priest as an opponent or limit Jesus’s scriptural appeals to the Ten Commandments. In [Mark 12:28–34](https://bible.usccb.org/bible/mark/12), Jesus combines Deuteronomy 6:4–5 with Leviticus 19:18. A scribe says loving God and neighbor matters more than all burnt offerings and sacrifices, and Jesus commends his answer. In [Mark 1:40–44](https://bible.usccb.org/bible/mark/1), Jesus directs a healed man to the priest and to the offering Moses prescribed. Read together, the passages show a dispute over what comes first, even within the same Gospel. Neither one by itself settles the historical Jesus’s policy on the Temple.
+
+<a id="two-early-meal-traditions"></a>
+
+### Two ways to give thanks at the table
+
+[Didache 9–10](https://www.newadvent.org/fathers/0714.htm) gives thanks first for the cup, invoking the vine of David, then for the broken bread, asking that the scattered community be gathered as the bread was gathered. The prayer after the meal thanks God for knowledge and life made known through Jesus. These prayers do not identify the bread and cup with Jesus’s body and blood. [1 Corinthians 11:17–34](https://bible.usccb.org/bible/1corinthians/11) recounts bread as Jesus’s body and the cup after supper as a covenant in his blood; Paul uses that received tradition to rebuke a gathering where some eat while others go hungry. The two accounts give considerably different meanings to bread and cup, and both make the community’s treatment of its members part of what the meal means.
+
+Keep animal offerings, the interpretation of Jesus’s death, and the language of the meal separate. *Didache* 14 calls the reconciled assembly’s offering a sacrifice without describing the killing of an animal. [Acts 21:18–27](https://bible.usccb.org/bible/acts/21) depicts James and the elders advising Paul to join a purification and pay expenses for men under a vow; the narrative describes preparations for the offerings, then an interruption. [James 1:27](https://bible.usccb.org/bible/james/1) instead describes care for orphans and widows as pure religion. That is a positive parallel to the ethical emphasis in Mark, not a ritual manual or direct evidence that James’s group used the *Didache*’s prayers. The strongest finding for the [kingdom and sacrifice comparison](/theology-wiki/san-reader.html?page=kingdom-and-sacrifice) is that an early Christian meal could center on gathering and knowledge without reciting the body-and-blood formula. The formula is already attested in Paul’s received letter, and the two texts alone do not identify who first used either form.
+
 ## Three successions, not one composite list
 
 | Witness and locus | Its own claim | Unit transmitted | What not to infer |
