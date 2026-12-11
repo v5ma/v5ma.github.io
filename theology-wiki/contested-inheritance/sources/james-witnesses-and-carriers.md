@@ -28,7 +28,7 @@ The wiki already uses the *First Apocalypse of James* to distinguish material an
 
 **We can see a later writer making a case for unity.** In the late second century, [Irenaeus, *Against Heresies* 3.13.1](https://www.newadvent.org/fathers/0103313.htm), cites Galatians 2:8 against the claim that Paul alone knew the truth. [Tertullian, *Against Marcion* 5.3](https://www.tertullian.org/articles/evans_marc/evans_marc_12book5_eng.htm), explicitly uses Acts’ Timothy episode to explain how Paul could reject a general obligation and still make a concession. Their arguments show what readers did with these texts. They do not show that either reader put a passage into the letter.
 
-**Keep the textual question open.** In [Nina E. Livesey’s interview on the Pauline collection](https://www.youtube.com/watch?v=WSf3ZjPJJDU), the explicit Peter–Paul parallel is missing from the reconstruction of Marcion’s Galatians she discusses. No manuscript of his collection survives; the reconstruction depends on what later writers quote and report. An addition to one textual line, a shorter edition, and incomplete reporting are different possibilities. The firm result is that writers could emphasize a shared commission while the received letter still preserved dissent, with James remaining visible in both accounts. That does not independently date James, Paul or the dispute.
+**Keep the textual question open.** In [Nina E. Livesey’s interview on the Pauline collection](https://www.youtube.com/watch?v=WSf3ZjPJJDU), the explicit Peter–Paul parallel is missing from the reconstruction of Marcion’s Galatians she discusses. No manuscript of his collection survives; the reconstruction depends on what later writers quote and report. An addition to one textual line, a shorter edition, and incomplete reporting are different possibilities. The firm result is that writers could emphasize a shared commission while the received letter still preserved dissent, with James remaining visible in both accounts. That does not independently date James, Paul or the dispute. Compare [Rufinus’s account of how rival succession reports were made to fit](#what-editors-handed-on).
 
 <a id="james-and-paul-read-abraham"></a>
 
@@ -235,6 +235,28 @@ Use the four models already set out in [Sacred Inheritance and Rival Continuatio
 ### Sources and limits
 
 Primary comparisons: [Clement through Eusebius, Book II](https://www.newadvent.org/fathers/250102.htm); [Hegesippus through Eusebius, Book IV](https://www.newadvent.org/fathers/250104.htm); [synoptic translation of First Apocalypse, Samuel Zinner](https://www.academia.edu/129613135/The_First_Apocalypse_of_James_Translation_and_Notes_by_Samuel_Zinner_); [Coptic Thomas](https://fontes.page/texts/thomas/) and [Greek fragment coverage](https://fontes.page/texts/greek-gospel-of-thomas-papyri/); [Second Apocalypse of James translation](https://www.luminescence-llc.net/the-second-apocalypse-of-james). Read the ancient narratives and their translators without attributing modern historical conclusions to them. The comparison uses editions, translated texts, published synopsis and catalog evidence. A new critical edition is outside scope. Discovery of named historical carriers between the regions remains an open question.
+
+<a id="where-bishops-disagreed"></a>
+
+#### Who could decide for the churches?
+
+In [*Prescription Against Heretics* 32](https://www.newadvent.org/fathers/0311.htm), Tertullian asks rival teachers to show where their teaching came from. He cites Rome’s account of Peter ordaining Clement as one example. In [*On Modesty* 21](https://www.newadvent.org/fathers/0407.htm), arguing about the authority to forgive grave sins, he reads the promise about binding and loosing as addressed to Peter personally and disputes his opponents’ claim to inherit it. The report of an ordination and the claim to inherit a particular power are different arguments.
+
+The distinction mattered in practice. In [Firmilian’s letter to Cyprian §17](https://www.newadvent.org/fathers/050674.htm), preserved in Cyprian’s correspondence, Stephen of Rome claims succession to Peter, according to a bishop who opposes him over whether to accept baptism performed outside the church. At [Carthage in 256](https://www.newadvent.org/fathers/0508.htm), Cyprian opens the council by rejecting coercion of fellow bishops as they give their judgments. Stephen’s claim and the objections are both evidence; neither is the verdict of all churches.
+
+[Nicaea’s canons 6–7](https://www.newadvent.org/fathers/3801.htm) show a council addressing authority in other terms. Canon 6 preserves Alexandria’s regional jurisdiction by analogy to Roman custom and protects privileges in Antioch and other provinces. Canon 7 gives the bishop of Aelia (Jerusalem) customary honor while preserving the metropolitan see’s standing. Honor, jurisdiction, and succession are distinct; these rules do not settle every later argument about the papacy.
+
+<a id="what-editors-handed-on"></a>
+
+#### What editors handed on
+
+In the [Clementine introductions](https://www.newadvent.org/fathers/080800.htm), the letter attributed to Peter sends preaching books to James for guarded transmission. The accompanying *Contestation* depicts James and the elders passing them on only after testing the recipients. The letter attributed to Clement addresses James in terms of high authority while telling how Peter entrusted Clement with a teaching chair. The two frames preserve James but put different things in the foreground: custody of teaching and appointment to teach. Neither letter is *First Clement*.
+
+In his [preface to the Latin *Recognitions*](https://www.newadvent.org/fathers/080400.htm), Rufinus describes two Greek forms with much of the same story and some different contents. He says he did not place the *Letter of Clement to James* at the front of his translation because he regarded it as later and had already issued a separate translation. He passes on an explanation for the rival succession accounts: Linus and Cletus could have served as bishops during Peter’s lifetime while Peter acted as an apostle; Clement could then have received the teaching chair on Peter’s death. We can see the translator’s choice and the explanation he uses. They are evidence of how a conflict was reconciled in late antiquity, not proof that this was the first-century sequence or that the letter was suppressed.
+
+One surviving copy makes the [Braided River distinction](three-timelines.html#braided-river) concrete. The [British Library catalogue of Add MS 12150](https://searcharchives.bl.uk/catalog/040-002041864) records an early fifth-century Edessa colophon and later custody in an Egyptian monastery collection. Its Syriac Clementine portion combines material known from the *Recognitions* and *Homilies*. As [Warren Campbell notes](https://doi.org/10.1017/S001781602400018X), it has neither of the introductory letters. This is a documented example of texts taking different forms and moving between places. It does not tell us the route or date of that transfer, establish an Oniad origin, or date the people in the story.
+
+Return to [James, Peter and Paul: agreement and dissent](#galatians-peter-paul-and-james) for a separate example of how later readers handled inherited disagreements.
 
 ## Continue in the Wiki
 
