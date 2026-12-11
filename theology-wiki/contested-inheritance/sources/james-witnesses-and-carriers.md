@@ -20,6 +20,16 @@ The wiki already uses the *First Apocalypse of James* to distinguish material an
 
 [Back to the reading path](john-jesus-james-and-the-two-deposits.html#john-jesus-james-start) · [Continue: The Braided River](three-timelines.html#braided-river)
 
+### James, Peter and Paul: agreement and dissent {#galatians-peter-paul-and-james}
+
+**Galatians preserves the argument as well as the agreement.** In [Galatians 2:1–14](https://bible.usccb.org/bible/galatians/2), Paul presents his mission privately in Jerusalem, and Titus is not compelled to be circumcised. Verses 7–8 give Peter and Paul parallel missions to the circumcised and the Gentiles. Verse 9 names James first among the three pillars who extend fellowship. Later, in Antioch, people arrive from James, Cephas withdraws from meals with Gentiles, and Paul rebukes him. The letter does not say James ordered the withdrawal.
+
+**Acts gives the dispute a public resolution.** In [Acts 15:1–29](https://bible.usccb.org/bible/acts/15), Peter speaks against imposing the disputed burden, James proposes terms for Gentile believers, and the assembly issues a letter. In [Acts 16:1–5](https://bible.usccb.org/bible/acts/16), Paul has Timothy, whose mother is Jewish and father Greek, circumcised to accommodate local Jews. Titus and Timothy are different people in different settings. The useful question is who sets the terms of inclusion in each account, and what each writer counts as a resolution. The comparison does not require identifying the two Jerusalem meetings as one event.
+
+**We can see a later writer making a case for unity.** In the late second century, [Irenaeus, *Against Heresies* 3.13.1](https://www.newadvent.org/fathers/0103313.htm), cites Galatians 2:8 against the claim that Paul alone knew the truth. [Tertullian, *Against Marcion* 5.3](https://www.tertullian.org/articles/evans_marc/evans_marc_12book5_eng.htm), explicitly uses Acts’ Timothy episode to explain how Paul could reject a general obligation and still make a concession. Their arguments show what readers did with these texts. They do not show that either reader put a passage into the letter.
+
+**Keep the textual question open.** In [Nina E. Livesey’s interview on the Pauline collection](https://www.youtube.com/watch?v=WSf3ZjPJJDU), the explicit Peter–Paul parallel is missing from the reconstruction of Marcion’s Galatians she discusses. No manuscript of his collection survives; the reconstruction depends on what later writers quote and report. An addition to one textual line, a shorter edition, and incomplete reporting are different possibilities. The firm result is that writers could emphasize a shared commission while the received letter still preserved dissent, with James remaining visible in both accounts. That does not independently date James, Paul or the dispute.
+
 ## Three successions, not one composite list
 
 | Witness and locus | Its own claim | Unit transmitted | What not to infer |
