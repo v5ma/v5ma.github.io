@@ -119,7 +119,7 @@ test('the Pauline audit covers the seven letters and is linked from its parent s
 
 test('the master Nag Hammadi chronology distinguishes sources and receiving forms',()=>{
  const master=read('nag-hammadi-80-bce-master-chronology.html');
- assert.equal((master.match(/<tbody>[\s\S]*?<\/tbody>/)[0].match(/<tr[\s>]/g)||[]).length,25);
+ assert.equal((master.match(/<tbody>[\s\S]*?<\/tbody>/)[0].match(/<tr[\s>]/g)||[]).length,26);
  for(const term of ['id="unified-master-chart"','4Q202','4Q448','P.Oxy. 5533','counterfeit spirit','348 CE','id="the-three-most-informative-next-tests"']) assert.ok(master.includes(term),term);
  for(const route of ['index.html','three-timelines.html']) assert.match(read(route),/nag-hammadi-80-bce-master-chronology\.html#unified-master-chart/);
  assert.match(read('../discover/data.js'),/nag-hammadi-80-bce-master-chronology\.html/);
@@ -135,5 +135,32 @@ test('attribution and succession checks are individually addressable and connect
  for (const match of [james.match(/<!-- attribution-map-december-10 -->[\s\S]*?<!-- \/attribution-map-december-10 -->/),james.match(/<!-- early-succession-controls-december-10 -->[\s\S]*?<!-- \/early-succession-controls-december-10 -->/)]){
   assert.ok(match);
   assert.doesNotMatch(match[0],/Sentinel_|v5ma2026|chatgpt\.com/);
+ }
+});
+
+test('the primary John–Jesus–James path leads to all three witnesses and returns',()=>{
+ const root=read('index.html'), hub=read('john-jesus-james-and-the-two-deposits.html'), james=read('james-witnesses-and-carriers.html'), three=read('three-timelines.html'), chart=read('nag-hammadi-80-bce-master-chronology.html');
+ const h='john-jesus-james-and-the-two-deposits.html#john-jesus-james-start';
+ assert.ok(root.includes('href="'+h+'"'));
+ for (const anchor of ['john-jesus-james-start','john-the-forerunner','sabbath-pit-rescue']) {
+  assert.equal(hub.split('id="'+anchor+'"').length,2,anchor);
+ }
+ for (const link of ['#john-the-forerunner','#sabbath-pit-rescue','james-witnesses-and-carriers.html#what-james-inherits','../san-reader.html?page=source-atlas','../san-reader.html?page=evidence-workbench','three-timelines.html#braided-river']) {
+  assert.ok(hub.includes('href="'+link+'"'),link);
+ }
+ assert.equal(james.split('id="what-james-inherits"').length,2);
+ assert.ok(james.includes('href="'+h+'"'));
+ assert.ok(three.includes('href="'+h+'"'));
+ assert.ok(three.includes('id="braided-river"'));
+ assert.ok(three.includes('href="nag-hammadi-80-bce-master-chronology.html#eugnostos-parrotts-strongest-clue-and-its-limit"'));
+ assert.ok(chart.includes('href="'+h+'"'));
+ for (const source of ['bible.usccb.org/bible/matthew/11','bible.usccb.org/bible/matthew/12','bible.usccb.org/bible/sirach/48','DamascusDocument.htm']) {
+  assert.ok(hub.includes(source),source);
+ }
+ assert.match(chart,/Primary hypothesis:[\s\S]*?John the Baptist is the forerunner, Jesus is the Teacher of Righteousness/);
+ assert.match(chart,/Alternate:[\s\S]*?John is the Teacher/);
+ assert.doesNotMatch(chart,/Teacher of Righteousness, John the Baptist, or earlier prototype/);
+ for (const [file,anchor] of [['john-jesus-james-and-the-two-deposits','sabbath-pit-rescue'],['james-witnesses-and-carriers','what-james-inherits'],['three-timelines','braided-river']]) {
+  assert.ok(read('sources/'+file+'.md').includes('{#'+anchor+'}'),anchor);
  }
 });

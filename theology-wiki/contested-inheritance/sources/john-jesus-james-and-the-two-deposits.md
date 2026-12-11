@@ -4,6 +4,38 @@
 
 **Result of the first test:** The surviving Egyptian books cannot have been buried together during the Jewish War: the cover of Nag Hammadi Codex VII incorporates a document dated 348 CE, and the catalogued copies of key John and James works are themselves late antique. At Qumran, the traditional emergency-deposit hypothesis centers on the Roman advance around 68 CE, before the Temple fell in 70. These findings remove synchronized burial of the known artifacts as evidence for the proposed lineage. They leave a narrower and testable possibility: the same war disrupted communities or older archives, and some teachings reached Egypt and were recopied there much later. That possibility needs a separate witness.
 
+## The John–Jesus–James reading path {#john-jesus-james-start}
+
+**Primary hypothesis:** John the Baptist prepares the circle; Jesus becomes the Teacher of Righteousness; James succeeds him. **Alternate:** John holds the Teacher’s role and Jesus carries the movement forward. The BCE dates are working dates, not dates stated by these texts.
+
+1. [John prepares, Jesus answers](#john-the-forerunner). Follow the disciples, then compare the Elijah and restoration roles in the Gospels and 4Q521.
+2. [The Teacher and the sheep in the pit](#sabbath-pit-rescue). See how two texts answer the same Sabbath rescue question, and where a new interpretation could enter.
+3. [What does James inherit?](james-witnesses-and-carriers.html#what-james-inherits). Put Paul’s encounter with James beside the instruction in Thomas to turn to James after Jesus is gone.
+
+[Compare the master chronology](nag-hammadi-80-bce-master-chronology.html#unified-master-chart) · [Trace the Braided River](three-timelines.html#braided-river) · [Source Atlas](../san-reader.html?page=source-atlas) · [Evidence Workbench](../san-reader.html?page=evidence-workbench)
+
+### 1. John prepares, Jesus answers {#john-the-forerunner}
+
+The [Damascus Document, CD I.5–12](https://palimpsest.stmarytx.edu/thanneken/th6314/content/DamascusDocument.htm), remembers a community searching before its Teacher arose. It leaves the preparatory group unnamed. [John 1:35–42](https://bible.usccb.org/bible/john/1) gives the proposed handoff a more concrete form: two of the Baptist’s disciples go after Jesus, and one is named Andrew. That is a transfer the Gospel depicts; neither passage puts those disciples at Qumran.
+
+**Who prepares, and who restores?** [Matthew 11:2–14](https://bible.usccb.org/bible/matthew/11) has Jesus report restorative signs to John’s messengers, then name John as the expected Elijah. [Luke 1:17](https://bible.usccb.org/bible/luke/1) puts preparing a people in Elijah’s spirit on John’s side; [Luke 7:18–23](https://bible.usccb.org/bible/luke/7) puts the raising of the dead and good news to the poor in Jesus’s reply. In [4Q521, fragment 2 ii.11–12 and iii.2](https://wjdw.nl/wp-content/uploads/2012/12/wjdw-2000-expectations-and-the-expected-one-4q521-and-the-light-it-sheds-on-the-new-testament.pdf#page=44), the signs appear in one column, and fathers coming toward their sons appear in a damaged passage assigned to another. The latter recalls [Malachi 3:23–24](https://bible.usccb.org/bible/malachi/3), without naming Elijah in the surviving line.
+
+That makes John’s proposed role as forerunner more specific than a wilderness parallel. [Sirach 48:5, 8, 10–12](https://bible.usccb.org/bible/sirach/48) also gives Elijah both life-restoring and family-restoring work, and remembers a successor. So writers could distribute those roles from shared Jewish scripture without using this scroll. The comparison supports the distinction in roles in the Gospel narratives. It does not identify Qumran’s Teacher, establish how the damaged columns fit together, or date the handoff.
+
+[Back to the reading path](#john-jesus-james-start) · [Next: The Sabbath rescue](#sabbath-pit-rescue)
+
+### 2. The Teacher and the sheep in the pit {#sabbath-pit-rescue}
+
+In [*Pesher Habakkuk* VII.1–5](https://fontes.page/texts/dss-pesher-habakkuk/), God discloses the meaning of prophetic words to the Teacher of Righteousness. The commentary applies an older prophecy to the community’s own time. Matthew portrays Jesus interpreting a different kind of question: what a Sabbath rule allows in a particular case.
+
+**An animal in a pit.** The [Damascus Document, XI.13–14](https://palimpsest.stmarytx.edu/thanneken/th6314/content/DamascusDocument.htm), prohibits lifting out a fallen animal on the Sabbath. In [Matthew 12:9–13](https://bible.usccb.org/bible/matthew/12), Jesus starts from the assumption that someone would rescue their sheep and reasons from that to the lawfulness of healing a person. The scene depicts a healing, not a sheep rescue. [Mark 3:1–6](https://www.biblegateway.com/passage/?search=Mark+3%3A1-6&version=NRSVUE) recounts the healing without the sheep or pit.
+
+**A person in water is a different case.** The Damascus Document (XI.16–17) forbids using a ladder, rope, or instrument to lift the person out. The related [*Miscellaneous Rules*, 4Q265, p. 549](https://ancientmodern.org/wp-content/uploads/2016/02/the_dead_sea_scrolls_study_edition_brill_1999.pdf#page=574), forbids lifting out the animal but allows offering a garment to pull a person from the water. Matthew and 4Q265 both give greater weight to the human case, while starting from different rulings about the animal.
+
+That gives the Wiki something specific to follow: a distinction that could persist even as the practical ruling changes. A teacher might inherit a debate and reinterpret it, or two related circles might disagree. The *Pesher* gives no Sabbath ruling by the Teacher, and Matthew doesn’t name Qumran.
+
+[Back to the reading path](#john-jesus-james-start) · [Next: What James inherits](james-witnesses-and-carriers.html#what-james-inherits) · [Full Jesus-as-Teacher study](../san-reader.html?page=jesus-teacher-of-righteousness-hypothesis)
+
 ## The proposed succession and its independent tests
 
 | Proposed link | What the source actually says | What would distinguish this model from the alternatives |

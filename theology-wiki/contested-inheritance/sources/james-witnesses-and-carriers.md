@@ -12,6 +12,14 @@ The [Jamesian Succession Model](/theology-wiki/san-reader.html?page=james-and-co
 
 The wiki already uses the *First Apocalypse of James* to distinguish material and other forms of brotherhood, and already knows the Greek manuscript. Neither point is new. The addition is to read the succession passage in the Coptic versions beside the existing Clement, Hegesippus, and Oniad examples, and to distinguish both from the Greek papyrus as an object with a later findspot and date.
 
+## 3. What does James inherit? {#what-james-inherits}
+
+[Galatians 1:18–19](https://www.biblegateway.com/passage/?search=Galatians+1%3A18-19&version=NRSVUE) and [2:1–10](https://bible.usccb.org/bible/galatians/2) show James from Paul’s side of the table. Paul calls him the Lord’s brother and remembers James, Cephas, and John as recognized pillars who extend partnership to Paul and Barnabas. The kinship expression and the standing to negotiate are two observations in one letter. Neither describes Jesus appointing James or says the relationship conferred leadership.
+
+[Thomas, saying 12](https://greatlibraryproject.com/book/gospel-of-thomas/12/) asks where the disciples should turn when Jesus is gone. Its Jesus directs them to James the Just, wherever they are. That gives the succession proposal its positive case: Paul meets James in a leadership role, and Thomas depicts Jesus directing followers to James after his departure. [The surviving Greek fragments of Thomas](https://fontes.page/texts/greek-gospel-of-thomas-papyri/) do not preserve this saying. The surviving Coptic witness does not by itself date the instruction, tell us how the Jerusalem office worked, or put either James encounter in the BCE window.
+
+[Back to the reading path](john-jesus-james-and-the-two-deposits.html#john-jesus-james-start) · [Continue: The Braided River](three-timelines.html#braided-river)
+
 ## Three successions, not one composite list
 
 | Witness and locus | Its own claim | Unit transmitted | What not to infer |
