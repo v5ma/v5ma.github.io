@@ -235,6 +235,38 @@ Read the [five separate dates in the Earlier-Teacher overview](/theology-wiki/sa
 
 **Two checks on the chronology.** [*War* 7.423](https://lexundria.com/j_bj/7.423/wst) and [*Antiquities* 12.387–388](https://lexundria.com/j_aj/12.387/wst) offer a concrete ancient example of an author assigning different relationships to an identically named temple founder in different works. The resemblance makes confusions of names imaginable, not evidence that such a confusion happened in Galatians. And *Annals* 15.44 uses *Christus*, not the personal name Jesus, and names no source for the report under Pilate. [*Antiquities* 20.200](https://lexundria.com/j_aj/20.200/wst) relates the death of James to the transition between two governors; its wording and transmission are a different question from the longer notice in Book 18. The contrast shows why authorship, identification, independence and dating should be scored separately.
 
+<a id="how-critical-methods-traveled"></a>
+
+#### How a method travels without carrying every conclusion
+
+<a id="hobbes-on-moses"></a>
+
+##### Hobbes: a book’s title need not name its author
+
+In [chapter 33 of *Leviathan* (1651)](https://en.wikisource.org/wiki/Leviathan_%281651%29/Chapter_33), Thomas Hobbes points out that “the five books of Moses” can name the subject rather than the writer, just as the title of the Book of Ruth does not establish that Ruth wrote it. He distinguishes the received compilation from particular material the text attributes to Moses, including the law written down in Deuteronomy 31:9. Read beside [Spinoza’s test of the narrator](#ibn-ezra-and-spinoza), this is a parallel way of checking a claim from the text. The comparison does not establish how Spinoza arrived at his argument.
+
+<a id="semler-canon-and-disagreement"></a>
+
+##### Semler: how a book becomes Scripture is a historical question
+
+Johann Salomo Semler’s [*Free Investigation of the Canon* (1771)](https://books.google.com/books?id=Zp5AAAAAcAAJ) asks how books came to be accepted. [Markschies’s transcription of §§3 and 15, pp. 584–585](https://edoc.hu-berlin.de/server/api/core/bitstreams/d3f62950-5552-41d7-8f3e-fc2e37ded376/content#page=7) shows two distinct moves: Semler distinguishes the books called Scripture from the word of God, and asks what public reading and competing ancient book lists can establish. Being read in church tells us something about a community’s practice. It cannot by itself tell us the origin of the book or whether it was inspired.
+
+Semler used historical criticism and still [published a rebuttal to the anonymous Reimarus fragments in 1779](https://books.google.com/books?id=Vx0tAAAAYAAJ). [Schweitzer’s chapter II on Reimarus](https://www.gutenberg.org/files/45422/45422-h/45422-h.html) returns to that disagreement: he separates the historian’s question about what Jesus preached from what he sees as Reimarus’s limits, and recounts why Lessing could publish an argument without accepting its conclusion. In [*Paul and His Interpreters*](https://www.gutenberg.org/files/76284/76284-h/76284-h.htm#page17), Schweitzer follows a separate debate about Baur’s reconstruction of early Christianity. These are different lines of argument in Schweitzer’s work.
+
+<a id="griesbach-compares-the-gospels"></a>
+
+##### Griesbach: putting accounts side by side
+
+The [*Neue Deutsche Biographie*](https://www.deutsche-biographie.de/118718835.html?language=en) records that Johann Jakob Griesbach studied under Semler at Halle and qualified there in 1771. Griesbach’s [1776 *Synopsis* of Matthew, Mark and Luke](https://books.google.com/books?id=o88WAAAAQAAJ) gives readers a way to compare parallel accounts. Where Semler asks what different communities accepted as Scripture, the synopsis makes it easier to see where particular versions of a story agree, omit material, or arrange it differently. Teacher and student are connected here; the relationship alone does not settle which Gospel borrowed from which.
+
+<a id="baur-and-tabor-letter-sets"></a>
+
+##### Baur and Tabor: the method travels, the sample changes
+
+In *Paulus*, p. 92, [as transcribed by Markschies, p. 585 n. 41](https://edoc.hu-berlin.de/server/api/core/bitstreams/d3f62950-5552-41d7-8f3e-fc2e37ded376/content#page=8), Ferdinand Christian Baur names Semler and puts what may be new in the results, rather than in the critical principles he applies. That is a direct attribution of method. It does not tell us where Baur got [his reading of the factions in Corinth](#corinths-four-slogans).
+
+Markschies also records the four letters Baur set apart as acknowledged: Galatians, Romans, and 1 and 2 Corinthians. In [Tabor’s four-part source classification](https://jamestabor.com/the-quest-for-the-historical-paul-sources-presuppositions-and-method-are-everything/), the starting group has seven letters: those four plus Philippians, 1 Thessalonians and Philemon. The remaining letters and Acts are evaluated in other groups. Comparing [the seven-letter audit](paul-and-the-missing-emperor.html#audit-the-seven-letters) with Baur’s smaller set makes a difference: an argument that depends on Philippians is not an argument from the four letters Baur treated as secure.
+
 <a id="corinths-four-slogans"></a>
 
 #### Four slogans, more than one reading
