@@ -101,6 +101,14 @@ The [*Second Apocalypse* V,4, p. 44](https://www.studylight.org/historical-writi
 
 **A vow is not a priestly appointment, and longevity is not a pedigree.** [Numbers 6:1–8, 13–21](https://bible.usccb.org/bible/numbers/6) normally gives the vow a period with an ending: a man or woman abstains from grape products and leaves the hair uncut, then brings offerings and shaves at the close. Hegesippus presents James’s austerity as lifelong and adds sanctuary access; Numbers 6 does not grant such access to someone who takes the vow. [Josephus, *War* 2.151](https://www.greekdoc.com/DOCUMENTS/josephus/war-2.html) says many Essenes lived beyond a hundred, not that a hundred was the average. [Pliny, *Natural History* 5.73](https://www.attalus.org/pliny/hn5a.html#73), describes a community replenished by newcomers, not individuals living for generations. Neither account gives James’s age or names him as an Essene.
 
+<a id="nazorean-the-name-and-the-vow"></a>
+
+#### A Nazarene name is not a Nazirite vow
+
+The same name can do different work. In [John 19:19–22](https://bible.usccb.org/bible/john/19), Pilate’s inscription names Jesus the Nazorean and calls him King of the Jews. The dispute in the scene is over what the royal title asserts. In [Acts 24:5, 14](https://bible.usccb.org/bible/acts/24), Tertullus uses the plural Nazoreans as an accusation against Paul; Paul answers by describing his worship according to the Way. One passage depicts a label for Jesus, the other a label for a group in an opponent’s speech. Neither records a vow or tells us what the group originally called itself.
+
+[Matthew 2:23](https://bible.usccb.org/bible/matthew/2) connects the name with settlement in Nazareth and a fulfillment claim; [Mark 1:24](https://bible.usccb.org/bible/mark/1) uses a different Greek form for Jesus’s epithet (*Nazarēnos*, in the vocative), where John uses *Nazōraios*. [Numbers 6:1–8](https://bible.usccb.org/bible/numbers/6) instead describes an act of dedication with specific restrictions. Read the [vow comparison](#nazirite-vow-and-essene-longevity) for what does and does not match Hegesippus’s portrait of James. John and Acts preserve related designations for Jesus and for a group associated with him. That is evidence from the texts, not a surviving placard or an institutional pedigree.
+
 <a id="james-ananus-and-the-fall-of-jerusalem"></a>
 
 **James’s death, Ananus’s removal and the fall of Jerusalem are separate claims.** [Josephus, *Antiquities* 20.200–203](https://lexundria.com/j_aj/20.200-20.203/wst), describes the council and stoning, complaints to Agrippa and Albinus, and Agrippa removing Ananus from office. [*War* 4.314–318](https://www.lexundria.com/j_bj/4.314-4.318/wst) instead describes Ananus’s subsequent death amid Idumaean violence and calls his death a turning point for the city. It does not identify the killers as Nazarenes or explain their actions as revenge for James. [Origen, *Against Celsus* 1.47](https://www.newadvent.org/fathers/04161.htm), and [Eusebius, *Church History* 2.23.19–22](https://www.newadvent.org/fathers/250102.htm), attribute a James-centered explanation of the calamity to Josephus. That explanation is absent from the surviving *Antiquities* account. The later attribution is evidence for how James’s death was understood, not proof of what caused the revolt.
@@ -235,6 +243,14 @@ Use the four models already set out in [Sacred Inheritance and Rival Continuatio
 ### Sources and limits
 
 Primary comparisons: [Clement through Eusebius, Book II](https://www.newadvent.org/fathers/250102.htm); [Hegesippus through Eusebius, Book IV](https://www.newadvent.org/fathers/250104.htm); [synoptic translation of First Apocalypse, Samuel Zinner](https://www.academia.edu/129613135/The_First_Apocalypse_of_James_Translation_and_Notes_by_Samuel_Zinner_); [Coptic Thomas](https://fontes.page/texts/thomas/) and [Greek fragment coverage](https://fontes.page/texts/greek-gospel-of-thomas-papyri/); [Second Apocalypse of James translation](https://www.luminescence-llc.net/the-second-apocalypse-of-james). Read the ancient narratives and their translators without attributing modern historical conclusions to them. The comparison uses editions, translated texts, published synopsis and catalog evidence. A new critical edition is outside scope. Discovery of named historical carriers between the regions remains an open question.
+
+<a id="what-irenaeus-remembers-of-polycarp"></a>
+
+#### What Irenaeus remembers of Polycarp
+
+In [*Against Heresies* 3.3.4](https://www.newadvent.org/fathers/0103303.htm), Irenaeus says he saw Polycarp in his youth and presents the bishop of Smyrna as someone the apostles instructed and appointed. In his [letter to Florinus, excerpted by Eusebius in *Church History* 5.20.4–8](https://www.newadvent.org/fathers/250105.htm), Irenaeus remembers where Polycarp used to sit, how he spoke, and how he told of meeting John and others who had seen Jesus. The first passage makes an argument from succession; the second gives us Irenaeus’s account of hearing a particular teacher. Both come from Irenaeus. They directly attest what he remembered and argued, not two independent witnesses to whom Polycarp met.
+
+[Eusebius, *Church History* 3.39.1–7](https://www.newadvent.org/fathers/250103.htm), preserves Papias’s references to John in a list with the disciples and then to a presbyter John alongside Aristion. Eusebius takes these as two people. He is interpreting Papias, not identifying the John in Polycarp’s recollections. Compare [the different accounts of who chose James](/theology-wiki/contested-inheritance/james-witnesses-and-carriers.html#who-chose-james-in-each-account): remembering the person who taught you, identifying that person’s teacher, and specifying what authority passed between them are separate acts of historical reconstruction.
 
 <a id="where-bishops-disagreed"></a>
 
