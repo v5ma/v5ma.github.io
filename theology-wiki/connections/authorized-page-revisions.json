@@ -582,6 +582,13 @@
       "after": "1c1d62f7b81a017800ac3fe2693b625c25862128fd37e13aad4b6178dbf473d1",
       "baseRevision": "b4c0d382d9dccd409bb2d99da36142f304fed595",
       "reason": "Publish the authorized Traveling Life study with its front-door entry and related reader links"
+    },
+    {
+      "path": "theology-wiki/jesus-resurrection-empire-20261109/constantine-consolidation-and-christian-diversity.html",
+      "before": "19bd082d486434bd6e3613e5eeca80d8046111a923a93fd19bf78e51efd21810",
+      "after": "0f83a6433b10f356362f8a87e6ed4d3f991361d7d258734f83e47bdcdc5d1431",
+      "baseRevision": "8d1e7bd966c2f6e833c4623c2e8d840d2758e1cc",
+      "reason": "Record the approved Constantine and Donation source comparison; no historical archive files changed."
     }
   ]
 }
