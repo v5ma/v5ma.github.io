@@ -1,26 +1,26 @@
 {
-  "pages": 646,
-  "servedPageAddresses": 649,
+  "pages": 647,
+  "servedPageAddresses": 650,
   "aliases": {
     "static:alternative-inheritances-20261109/index.html": "static:alternative-inheritances-20261109/alternative-inheritances.html",
     "static:clouds-and-millennium-20261109/index.html": "static:clouds-and-millennium-20261109/clouds-and-millennium.html",
     "static:rppa-power-20261109/index.html": "static:rppa-power-20261109/rppa-battles-economic-power-and-gaza.html"
   },
   "readerPages": 443,
-  "standalonePages": 206,
-  "directedConnections": 9486,
-  "reciprocalPairs": 4743,
+  "standalonePages": 207,
+  "directedConnections": 9492,
+  "reciprocalPairs": 4746,
   "minimum": 0,
   "median": 9,
   "maximum": 92,
   "at100": 0,
-  "under12": 366,
+  "under12": 367,
   "zero": 117,
   "linkTypes": {
-    "Existing reading link": 790,
+    "Existing reading link": 794,
     "Shared subject": 6890,
     "Develops the argument": 218,
-    "Linked from": 682,
+    "Linked from": 684,
     "conceptual connection": 10,
     "related comparison": 260,
     "introduces": 7,
@@ -480,7 +480,7 @@
     {
       "id": "reader:evidence-workbench",
       "title": "Evidence workbench: passages and interpretations",
-      "connections": 3,
+      "connections": 4,
       "reason": "Only these supported connections were found; no quota padding"
     },
     {
@@ -1345,6 +1345,12 @@
       "id": "reader:topic-traditions",
       "title": "Traditions in conversation",
       "connections": 2,
+      "reason": "Only these supported connections were found; no quota padding"
+    },
+    {
+      "id": "static:contested-inheritance/traveling-life.html",
+      "title": "Traveling Life",
+      "connections": 3,
       "reason": "Only these supported connections were found; no quota padding"
     },
     {
