@@ -207,6 +207,12 @@ The [Onias-to-Hermetic prospectus](onias-to-hermetic-witnesses.html#three-kinds-
 
 [Follow the Qumran-to-Egypt comparison](../three-timelines.html#what-survives-from-qumran-to-egypt) to see which similarities remain after shared scripture and distinct forms of community life are taken into account. The ordered James–Irenaeus sequence is a standard for comparison, not a claim that the Qumran and Egyptian communities were the same institution.
 
+### What the opponent preserves
+
+[*Thomas* 12](https://greatlibraryproject.com/book/gospel-of-thomas/12/) answers a question about where the disciples should go afterward by naming James the Just. The *First Apocalypse of James*, NHC V,3 33–35 and CT 2 19–22, stages a different act: Jesus teaches James what to answer when challenged about who he is, where he comes from and why he has come. In [*Against Heresies* 1.21.5](https://www.newadvent.org/fathers/0103121.htm), the questions are not staged as a dialogue, but the sequence of answers has recognizable counterparts. Compare [Haxby’s text and comparison](https://dash.harvard.edu/bitstreams/06ed8994-eab0-4b2d-b8bb-47db8d2b7d50/download#page=54). One work portrays succession; another gives James a lesson to speak; an opponent reports related words used in a rite.
+
+The comparison does not require agreement with the teachings. Irenaeus preserves an ordered formula while arguing against its use. His account gives evidence that the formula circulated by his time; the dialogue shows what it does when given to James as instruction. Read beside [the two early meal traditions](/theology-wiki/contested-inheritance/james-witnesses-and-carriers.html#two-early-meal-traditions), this is another case where related practices can survive in unlike forms. Later inclusion or exclusion tells us who kept a text, not whether the practice it records was invented late.
+
 ## What survives which test?
 
 **Strongest narrow claim:** a James-centered tradition could carry knowledge through named recipients and household instruction independent of a bishop list; a developed version of that claim survived in more than one language in Egypt. A distinctive instructional formula appears independently in a hostile second-century report and later copies of the dialogue, but the relationships among the underlying textual sources are unresolved. This supports treating noncanonical James texts as historical evidence of ancient Christian practice and memory, not treating them as either automatically late inventions or unedited first-century records.
@@ -245,6 +251,8 @@ Use the four models already set out in [Sacred Inheritance and Rival Continuatio
 Primary comparisons: [Clement through Eusebius, Book II](https://www.newadvent.org/fathers/250102.htm); [Hegesippus through Eusebius, Book IV](https://www.newadvent.org/fathers/250104.htm); [synoptic translation of First Apocalypse, Samuel Zinner](https://www.academia.edu/129613135/The_First_Apocalypse_of_James_Translation_and_Notes_by_Samuel_Zinner_); [Coptic Thomas](https://fontes.page/texts/thomas/) and [Greek fragment coverage](https://fontes.page/texts/greek-gospel-of-thomas-papyri/); [Second Apocalypse of James translation](https://www.luminescence-llc.net/the-second-apocalypse-of-james). Read the ancient narratives and their translators without attributing modern historical conclusions to them. The comparison uses editions, translated texts, published synopsis and catalog evidence. A new critical edition is outside scope. Discovery of named historical carriers between the regions remains an open question.
 
 <a id="what-irenaeus-remembers-of-polycarp"></a>
+
+For the later claim that a Roman emperor granted that see precedence and territory, compare the [fourth-century testimony about Constantine with the medieval Donation](/theology-wiki/jesus-resurrection-empire-20261109/constantine-consolidation-and-christian-diversity.html#constantine-and-the-later-donation). A claim about Peter’s succession and a claim about an imperial grant require different witnesses.
 
 #### What Irenaeus remembers of Polycarp
 
