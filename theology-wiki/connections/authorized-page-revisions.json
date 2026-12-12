@@ -568,6 +568,20 @@
       "after": "dab4b4b9646f3da419cc2d6a88f29c9a665154cb1071f1d1a8d80a3fb04df2a4",
       "baseRevision": "3b11071af7d34ddc8ebd9975ef7430f078a002ca",
       "reason": "Add the approved historical-scrutiny lead and reading path around the unchanged Truth and religious authority statement"
+    },
+    {
+      "path": "theology-wiki/index.html",
+      "before": "a4aa323e178df164541d8824bd172b8adb5e34d15ed4a6efd377ca5e28d6e7f3",
+      "after": "ae0bf7b46d1b1a9c9a46dbf607a3b2d4a813e5a2fa477262315f3b48707f90cb",
+      "baseRevision": "b4c0d382d9dccd409bb2d99da36142f304fed595",
+      "reason": "Publish the authorized Traveling Life study with its front-door entry and related reader links"
+    },
+    {
+      "path": "theology-wiki/san-reader.html",
+      "before": "dab4b4b9646f3da419cc2d6a88f29c9a665154cb1071f1d1a8d80a3fb04df2a4",
+      "after": "1c1d62f7b81a017800ac3fe2693b625c25862128fd37e13aad4b6178dbf473d1",
+      "baseRevision": "b4c0d382d9dccd409bb2d99da36142f304fed595",
+      "reason": "Publish the authorized Traveling Life study with its front-door entry and related reader links"
     }
   ]
 }

@@ -6,7 +6,7 @@
   "overviews": 1,
   "sourceRecords": 1,
   "hub": "index.html",
-  "searchSections": 163,
+  "searchSections": 164,
   "manifestSha256": "db951c79b971626abdf80a7fcc77092ba6da71d68c9c85a45d46bb9c82b9a46e",
   "sourceRecordRegister": {
     "path": "source-discussion.json",
@@ -100,7 +100,7 @@
       "words": 2177,
       "readMinutes": 10,
       "sections": 11,
-      "renderedSha256": "b1a40b1026b86d2437125f4e62453aa8c7fbcf28c76e90e326520dc56ba2f6ec"
+      "renderedSha256": "87109180f6edfbfbe88ae629c4759d1ed872bb7fdb12caa51c3ade5fdd531dc4"
     },
     {
       "slug": "eden-childhood-and-responsibility",
@@ -319,12 +319,12 @@
       "group": "Historical origins and memory",
       "source": "sources/historical-jesus-criticism-and-teacher-hypothesis.md",
       "output": "historical-jesus-criticism-and-teacher-hypothesis.html",
-      "sourceSha256": "3bb34881b82a9e114082420ec162633a3b7e39998cb6328178b02f35279b065f",
-      "sourceBytes": 10942,
-      "words": 1423,
-      "readMinutes": 7,
-      "sections": 8,
-      "renderedSha256": "3687cc055d5a35afc7a2011bf920cccbb004edff0b07a2c1781189780c6f1a0b"
+      "sourceSha256": "1f03e1d36fe2cb4fb4147b13286af419a9884e8cd58cca1b4efd27680eed9c35",
+      "sourceBytes": 13560,
+      "words": 1790,
+      "readMinutes": 9,
+      "sections": 9,
+      "renderedSha256": "e4c8cb8dd62a003dccb79f5eaba9c2f5f08affdba3033949f0bbf97da7352852"
     },
     {
       "slug": "eden-childhood-and-greater-works-source-discussion",
@@ -355,7 +355,7 @@
     {
       "path": "index.html",
       "bytes": 32145,
-      "sha256": "b1a40b1026b86d2437125f4e62453aa8c7fbcf28c76e90e326520dc56ba2f6ec"
+      "sha256": "87109180f6edfbfbe88ae629c4759d1ed872bb7fdb12caa51c3ade5fdd531dc4"
     },
     {
       "path": "eden-childhood-and-responsibility.html",
@@ -434,8 +434,8 @@
     },
     {
       "path": "historical-jesus-criticism-and-teacher-hypothesis.html",
-      "bytes": 15582,
-      "sha256": "3687cc055d5a35afc7a2011bf920cccbb004edff0b07a2c1781189780c6f1a0b"
+      "bytes": 18815,
+      "sha256": "e4c8cb8dd62a003dccb79f5eaba9c2f5f08affdba3033949f0bbf97da7352852"
     },
     {
       "path": "eden-childhood-and-greater-works-source-discussion.html",
@@ -444,13 +444,13 @@
     },
     {
       "path": "search-index.json",
-      "bytes": 230104,
-      "sha256": "05accddbd9d8bd41c4c8edc5bbaf3313d967613f1a93e67302e78821ee7ad622"
+      "bytes": 232823,
+      "sha256": "019683bf425a24ceb057a2e7355ff66a4e9ee96a6f65621e2daa6c69a69dd076"
     },
     {
       "path": "search-data.js",
-      "bytes": 222298,
-      "sha256": "4792aac4a74588d0a77bd4752f92b23beed5dfb94a0300793a4b06289e6a79a9"
+      "bytes": 224969,
+      "sha256": "014793af388f34b20c8aff20bb05e4fdcdf49f2ccdd8290bd2d43acf0b2b62ed"
     }
   ]
 }

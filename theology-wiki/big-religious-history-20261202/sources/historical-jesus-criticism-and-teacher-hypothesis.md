@@ -12,6 +12,16 @@ The constructive case asks whether that setting can explain more than isolated s
 
 The approximate displacement of 100-150 years discussed in December 2026 records the proposal's intended scale. It is not a newly measured interval. Earlier wiki material preserves a proposed appearance in 147 BCE and death in 88 BCE, as well as a different reconstruction involving the Damascus Document's counted periods. Those variants should remain visible while their anchors are examined.
 
+## The Teacher and the Stories Told About Him
+
+Three witnesses let us ask different questions about a founder and the stories told about him. **Authority to interpret.** In Pesher Habakkuk VII.1–5 the Teacher is credited with receiving the meaning of prophetic words. What is authorized here is an interpretation of scripture. The passage neither names Jesus nor attributes a miracle to the Teacher. Compare the Jesus of Mark 7:8–13, who asks what the Corban rule actually does to a person's duty to care for their parents. The comparisons can sharpen the earlier-founder inquiry without deciding it. [1] [7]
+
+**A received proclamation.** In 1 Corinthians 15:3–8 Paul says he handed on what he received about death, burial, raising and appearances. It is an ancient witness to a community's proclamation, not independent confirmation of what each person experienced. Compare that claim with the Teacher's attributed work rather than treating the two as interchangeable evidence. [4]
+
+**A defense for a Roman audience.** Justin's *First Apology* 21–23 compares Christian claims with stories his audience already knows, including a comparison with Perseus. Here we can actually watch a writer put Christian and classical accounts beside one another. He adduces the resemblance to argue for a hearing and then insists on the distinct truth of Christianity. That shows us a way inherited stories could shape how Jesus was presented, not by itself how or where the earlier Christian claims arose. [8]
+
+Pattern Theology asks what happens when the same portrait first makes a teacher untouchable and later makes the teacher disposable. One reader makes miraculous claims a condition for listening. Another finds a parallel or rejects the miracle and stops listening for that reason. Either response can leave the teaching unheard. The [John–Jesus–James reading path](../contested-inheritance/john-jesus-james-and-the-two-deposits.html#john-jesus-james-start) poses the historical question separately: what kind of authority does each source actually describe, and what did later witnesses do with it?
+
 ## A textual chronology is part of the evidence
 
 The Damascus Document places the community's emergence 390 years after the Babylonian conquest and describes a further period of 20 years before the Teacher's guidance. Such numbers make its account a chronological witness, but their relationship to scriptural schemes and external dates requires interpretation. They do not independently supply a complete biography. [2]
@@ -67,5 +77,9 @@ The moral project remains meaningful throughout the investigation. Readers can a
 [5] Josephus, Antiquities 20.197-203, William Whiston translation hosted by Loyola University Chicago. Full displayed passage consulted, including the transition of governors and James's identification. [Antiquities 20](https://www.avande1.sites.luc.edu/jerusalem/sources/antiquities20.htm).
 
 [6] Tacitus, Annals 15.44, Latin text edited by Mathew Owen and Ingo Gildenhard, Dickinson College Commentaries. The execution statement and surrounding narrative were consulted; its source chain is not supplied by the text. [Annals 15.44](https://dcc.dickinson.edu/tacitus-annals/15-44).
+
+[7] Pesher Habakkuk VII.1–5, Abegg's Hebrew transcription at [Fontes](https://fontes.page/texts/dss-pesher-habakkuk/), and [Mark 7:8–13](https://bible.usccb.org/bible/mark/7). The passages are compared for interpretive authority, not as evidence of personal identity.
+
+[8] Justin Martyr, [*First Apology*, 21–23](https://www.newadvent.org/fathers/0126.htm), translated by Marcus Dods and George Reith. Compare the explicit analogy about Perseus in chapter 22 with the argument about truth in chapter 23.
 
 The categories of online criticism above are analytical examples, not quotations attributed to an unnamed critic. No claim that all ancient writers demonstrably misplaced the founder is adopted as an established result.

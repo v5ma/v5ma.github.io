@@ -40,6 +40,8 @@
     document.querySelector('#contested-inheritance-related')?.remove();
     document.querySelector('#contested-inheritance-passage')?.remove();
     document.querySelector('#contested-inheritance-passage-1')?.remove();
+    document.querySelector('#traveling-life-workbench')?.remove();
+    document.querySelector('#traveling-life-atlas')?.remove();
   }
   function relatedBox(id, route, label, note) {
     const box=document.createElement('aside');
@@ -51,10 +53,63 @@
     a.textContent=label; title.append(a); p.textContent=note; box.append(title,p);
     return box;
   }
+  function showTravelingLife(slug, article) {
+    const workbench=slug==='evidence-workbench';
+    if(!workbench && slug!=='source-atlas') return;
+    const section=document.createElement('section');
+    section.id=workbench ? 'traveling-life-workbench' : 'traveling-life-atlas';
+    section.className='research-section';
+    section.setAttribute('aria-label',workbench ? 'Traveling Life worked comparison' : 'Traveling Life source set');
+    const add=(tag,value,container=section)=>{
+      const node=document.createElement(tag);
+      node.textContent=value;
+      container.append(node);
+      return node;
+    };
+    const link=(label,href,container=section)=>{
+      const a=add('a',label,container);
+      a.href=new URL(href,location.href).href;
+    };
+    add('h2',workbench ? 'Worked comparison: Traveling Life' : 'Traveling Life: objects and passages');
+    if(workbench) {
+      add('p','First name what is shared. Then put back the place, the person receiving it, and what the practice actually did.');
+      const steps=document.createElement('dl');
+      const row=(label,value)=>{add('dt',label,steps);add('dd',value,steps);};
+      row('Shared relation','A finite vessel or sign mediates life, protection or blessing. Follow the substance, the action, and the relation to its recipient.');
+      row('Assyrian bucket and cone','A winged figure performs a gesture toward a stylized tree or king in other reliefs. The gesture is visible; the fluid and its precise use are inferred.');
+      row('Egyptian libation dish','An officiant pours through the ankh-spout; the museum reads the liquid as purifying. This is movement during a rite, not evidence of transport after it.');
+      row('Palestinian pilgrim flask','A pilgrim receives oil understood as blessing through contact with a relic and can carry it away. This is portable shrine contact, not how the ankh dish worked.');
+      row('Check the strength of the link','These three objects offer a functional comparison. Moses’s basket and Noah’s ark share a specific Hebrew word. First Peter explicitly interprets Noah through baptism. These are three different kinds of evidence.');
+      section.append(steps);
+      link('Read the full comparison and restore the local contexts','./contested-inheritance/traveling-life.html#decompression-check',add('p',''));
+      link('Open the source set','./san-reader.html?page=source-atlas#traveling-life-atlas',add('p',''));
+    } else {
+      const sources=[
+        ['Met 31.72.1: bucket and cone on a Nimrud relief','https://www.metmuseum.org/art/collection/search/322593','The object fixes the depicted gesture; the exact liquid remains uncertain.'],
+        ['Met 19.2.16: the ankh-spouted libation dish','https://www.metmuseum.org/art/collection/search/543866','A life-sign is part of the physical route for a purifying liquid.'],
+        ['Cleveland 1999.46: inscribed pilgrim flask','https://www.clevelandart.org/art/1999.46','A dated object and image of the vessel type, not a documented individual pilgrimage.'],
+        ['Piacenza Pilgrim §20: oil and relic contact','https://andrewjacobs.org/translations/piacenzapilgrim.html','An ancient traveler reports the contact practice.'],
+        ['Exodus 2:3: Moses in the basket','https://bible.usccb.org/bible/exodus/2','The verse and note align the Hebrew vessel word with Noah’s ark.'],
+        ['1 Peter 3:20–21: Noah and baptism','https://bible.usccb.org/bible/1peter/3','Explicit reuse of Noah’s deliverance; no reference to Moses’s basket.'],
+        ['Mystagogical Catechesis II.4: grave and mother','https://www.newadvent.org/fathers/310120.htm','The same baptism is read as burial and new birth.'],
+      ];
+      let list=document.createElement('ul');
+      for(const [label,href,note] of sources) {
+        const li=add('li','',list);
+        link(label,href,li);
+        add('span',' — '+note,li);
+      }
+      section.append(list);
+      link('Return to Traveling Life','./contested-inheritance/traveling-life.html#source-notes',add('p',''));
+    }
+    article.before(section);
+    if(location.hash==='#'+section.id) requestAnimationFrame(()=>section.scrollIntoView());
+  }
   function show(slug) {
     clear();
     const article=document.getElementById('article-body');
     if(!article) return;
+    showTravelingLife(slug,article);
     const row=rows[slug];
     if(row) {
       const box=relatedBox('contested-inheritance-related',...row);
