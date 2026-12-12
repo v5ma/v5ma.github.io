@@ -235,6 +235,30 @@ Read the [five separate dates in the Earlier-Teacher overview](/theology-wiki/sa
 
 **Two checks on the chronology.** [*War* 7.423](https://lexundria.com/j_bj/7.423/wst) and [*Antiquities* 12.387–388](https://lexundria.com/j_aj/12.387/wst) offer a concrete ancient example of an author assigning different relationships to an identically named temple founder in different works. The resemblance makes confusions of names imaginable, not evidence that such a confusion happened in Galatians. And *Annals* 15.44 uses *Christus*, not the personal name Jesus, and names no source for the report under Pilate. [*Antiquities* 20.200](https://lexundria.com/j_aj/20.200/wst) relates the death of James to the transition between two governors; its wording and transmission are a different question from the longer notice in Book 18. The contrast shows why authorship, identification, independence and dating should be scored separately.
 
+<a id="corinths-four-slogans"></a>
+
+#### Four slogans, more than one reading
+
+In [1 Corinthians 1:10–13](https://bible.usccb.org/bible/1corinthians/1), Paul reports four claims of allegiance: Paul, Apollos, Cephas and Christ. He asks whether Christ is divided. The four slogans are in the letter; the number and composition of organized factions have to be inferred. In [*The Christ Party in the Corinthian Community* (1831), original pp. 74–76](https://www.sbl-site.org/wp-content/uploads/2024/12/9780884145257_txt.pdf#page=42), Baur quotes and disputes August Neander's proposal that a Christ group claimed an understanding superior to the teachings associated with the other three names. Baur then credits Johann Ernst Christian Schmidt's reading of two alignments: Paul with Apollos, and Cephas with Christ. Baur turns that reading into part of a wider account of the early church. The primary evidence here is Baur's explicit discussion of his predecessors, not an independent collation of [Schmidt's 1797 volume, p. 91](https://books.google.com/books?id=ep-R8OcjhQ4C).
+
+<a id="neander-on-shared-sources"></a>
+
+#### Neander on shared sources
+
+Corinth is a different question from the one Neander takes up in [*Life of Jesus*, §26](https://www.ccel.org/ccel/neander_a/life.v.i.i.iii.html). There he compares Jesus's teaching with Essene practices, including the rejection of oaths. He argues that both may draw on common Jewish sources and differ in how they apply a rule. His answer does not settle the Wiki's [Qumran and James reconstruction](#what-survives-which-test). It gives that study a useful comparison: an unusual shared sequence, or evidence that a practice passed between communities, can distinguish a particular handoff from the shared use of a Jewish inheritance.
+
+<a id="ritschl-and-schweitzer"></a>
+
+#### Ritschl and Schweitzer on what the parties shared
+
+In his second edition of [*The Origin of the Old Catholic Church* (1857)](https://books.google.com/books?id=DmN11_huGRIC), Albrecht Ritschl answered Baur. As [Schweitzer recounts in *Paul and His Interpreters*, chapter II, pp. 16–18](https://www.gutenberg.org/files/76284/76284-h/76284-h.htm#page17), Ritschl asked what Paul and Jewish Christians already shared that could make eventual reconciliation possible. Schweitzer preserves that question while doubting that Ritschl has established the extent of the agreement. [Galatians 2](#galatians-peter-paul-and-james) gives the Wiki a concrete place to ask it: some of the same people extend fellowship in one scene and fail to share a table in another. Agreement and rupture may describe different things in the same account.
+
+<a id="kabisch-wrede-and-schweitzer"></a>
+
+#### Kabisch, Wrede and Schweitzer on Paul’s expectations
+
+Richard Kabisch made expectations about judgment and the end of the present age central to his 1893 account of Paul. [Schweitzer's chapter III, pp. 58–63](https://www.gutenberg.org/files/76284/76284-h/76284-h.htm#page58), describes that approach. The [1894 *Theologische Literaturzeitung*, cols. 131–138](https://opendigi.ub.uni-tuebingen.de/opendigi/thlz_019_1894), lists William Wrede's review of Kabisch. In [chapter VI, pp. 168–170](https://www.gutenberg.org/files/76284/76284-h/76284-h.htm#page168), Schweitzer compares Wrede's later *Paul* with Kabisch's work. [His note 134](https://www.gutenberg.org/files/76284/76284-h/76284-h.htm#c6n17) distinguishes knowing the book from knowing what Wrede took from it. A review documents engagement; it does not settle the source of each later argument. This is separate from [the later discussion of Schweitzer's reading of Jesus](#ehrman-and-schweitzer).
+
 ## What changes in the competing models?
 
 Use the four models already set out in [Sacred Inheritance and Rival Continuations](/theology-wiki/san-reader.html?page=sacred-inheritance-and-rival-continuations), not a new binary between orthodox history and an Egyptian succession.
