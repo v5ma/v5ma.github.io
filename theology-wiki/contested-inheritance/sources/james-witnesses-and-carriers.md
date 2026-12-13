@@ -245,6 +245,36 @@ Read the [five separate dates in the Earlier-Teacher overview](/theology-wiki/sa
 
 In [chapter 33 of *Leviathan* (1651)](https://en.wikisource.org/wiki/Leviathan_%281651%29/Chapter_33), Thomas Hobbes points out that “the five books of Moses” can name the subject rather than the writer, just as the title of the Book of Ruth does not establish that Ruth wrote it. He distinguishes the received compilation from particular material the text attributes to Moses, including the law written down in Deuteronomy 31:9. Read beside [Spinoza’s test of the narrator](#ibn-ezra-and-spinoza), this is a parallel way of checking a claim from the text. The comparison does not establish how Spinoza arrived at his argument.
 
+<a id="richard-simon-and-cains-missing-words"></a>
+
+##### Richard Simon: what did Cain say?
+
+In [*A Critical History of the Old Testament*, book I, chapter XI, pp. 82–83 (1682 English edition)](https://upload.wikimedia.org/wikipedia/commons/c/c1/A_critical_history_of_the_Old_Testament_in_three_books_-_the_first_treating_at_large_concerning_the_several_authours_of_the_Bible_%28IA_hisyo00simo%29.pdf#page=115), Richard Simon asks which readings belong to a text and which arose in copying. In Genesis 4:8 the traditional Jewish Hebrew says that Cain spoke to Abel, then moves straight to the field. Simon favors restoring the invitation to go there, which he finds in the Samaritan Hebrew, the Septuagint and the Latin Vulgate. He disputes Jerome’s rejection of the extra words. For Simon, Samaritan Hebrew is another Hebrew witness, not simply a translation, and neither Hebrew tradition wins every comparison.
+
+[Spinoza, *Theological-Political Treatise*, chapter IX](https://davidmhart.com/liberty/OtherLiberals/Spinoza/1891-ChiefWorks/ChiefWorks1.html#:~:text=One%20of%20such%20hiatus%20occurs), had already used the same missing speech as an example of a gap in transmission. Simon asks a further question: which surviving witnesses could supply it? The shared example and order of publication do not by themselves show that one author took it from the other.
+
+<a id="le-clerc-and-simons-samaritan-text"></a>
+
+##### Le Clerc answers Simon: the same witnesses, a different route
+
+In [Simon’s French *Critical History*, pp. 64–66, as transcribed in the D’Andrea edition](https://www.tabedizioni.it/web/content/455287#page=158), Simon argues that the Samaritan copy includes many of the same signs of later editing as the Jewish one. He concludes that the Samaritans copied the Jewish text. [Jean Le Clerc’s *Sentimens* (1685), sixth letter, pp. 128–130, as transcribed in the same edition](https://www.tabedizioni.it/web/content/455287#page=97), cites Simon for the older script of the Samaritan copies and then rejects that route. He doubts they copied from Ezra’s edition and conjectures that the priest sent to teach the resettled population of Samaria, or people helping him, could account for a compilation both communities received.
+
+[2 Kings 17:24–29](https://bible.usccb.org/bible/2kings/17) describes a priest returning to teach worship. It does not say he compiled the Pentateuch. Simon and Le Clerc give readers two proposed routes for the text; neither route follows just from recognizing similarities. That is separate from deciding which wording to print in Genesis 4:8.
+
+<a id="spanheim-toland-and-the-two-missions"></a>
+
+##### Spanheim and Toland: a student can keep the method and dispute the result
+
+In the [preface to *Nazarenus* (1718), pp. iii–iv](https://upload.wikimedia.org/wikipedia/commons/2/25/Nazarenus%2C_or%2C_Jewish%2C_gentile%2C_and_Mahometan_Christianity_-_containing_the_history_of_the_antient_Gospel_of_Barnabas_%28IA_nazarenusorjewis00tola%29.pdf#page=13), John Toland says Friedrich Spanheim the Younger directed him to the materials on early Jewish Christians when he studied church history at Leiden. Toland explicitly disagrees with him while crediting his advice to consult Scripture, the Fathers and the original languages. [F. Stanley Jones, p. 19](https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/20/42/62/91/2020426291/2020426291.pdf#page=27), locates the contrast: Spanheim treated the Ebionites as a later heresy; Toland put the Nazarenes at the beginning and used the two labels interchangeably.
+
+In [*Nazarenus*, preface iv–v](https://upload.wikimedia.org/wikipedia/commons/2/25/Nazarenus%2C_or%2C_Jewish%2C_gentile%2C_and_Mahometan_Christianity_-_containing_the_history_of_the_antient_Gospel_of_Barnabas_%28IA_nazarenusorjewis00tola%29.pdf#page=14), Toland argues for one fellowship in which Jewish believers keep their law without requiring Gentiles to do the same. In [pp. 31–32](https://upload.wikimedia.org/wikipedia/commons/2/25/Nazarenus%2C_or%2C_Jewish%2C_gentile%2C_and_Mahometan_Christianity_-_containing_the_history_of_the_antient_Gospel_of_Barnabas_%28IA_nazarenusorjewis00tola%29.pdf#page=67) he reports objections as well as Paul’s account: James, Cephas and John recognize different missions, but Cephas later withdraws from the Gentile table at Antioch. This offers a named alternative to a permanent split inferred from [Galatians 2](#galatians-peter-paul-and-james). The agreement need not erase the dispute, and Toland’s use of later group names does not make them interchangeable in the ancient record.
+
+<a id="toland-answers-simon-on-a-manuscript"></a>
+
+##### Toland answers Simon on a different manuscript
+
+In [*Nazarenus*, second letter, pp. 8–9](https://upload.wikimedia.org/wikipedia/commons/2/25/Nazarenus%2C_or%2C_Jewish%2C_gentile%2C_and_Mahometan_Christianity_-_containing_the_history_of_the_antient_Gospel_of_Barnabas_%28IA_nazarenusorjewis00tola%29.pdf#page=132), Toland quotes Richard Simon’s *Bibliothèque critique*, I.18, about a Latin copy of the four Gospels. Toland disputes Simon’s identification of the script and notes as Saxon, reading them instead as Irish. That is an explicit challenge about a particular manuscript, independent of Toland’s testimony about studying with Spanheim. The relationship is visible in Toland’s quotation; deciding the manuscript’s date or the scribe’s identity would require checking the witness itself.
+
 <a id="semler-canon-and-disagreement"></a>
 
 ##### Semler: how a book becomes Scripture is a historical question
