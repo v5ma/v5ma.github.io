@@ -24,6 +24,8 @@ The wiki already uses the *First Apocalypse of James* to distinguish material an
 
 **Galatians preserves the argument as well as the agreement.** In [Galatians 2:1–14](https://bible.usccb.org/bible/galatians/2), Paul presents his mission privately in Jerusalem, and Titus is not compelled to be circumcised. Verses 7–8 give Peter and Paul parallel missions to the circumcised and the Gentiles. Verse 9 names James first among the three pillars who extend fellowship. Later, in Antioch, people arrive from James, Cephas withdraws from meals with Gentiles, and Paul rebukes him. The letter does not say James ordered the withdrawal.
 
+For a comparison of [what Machen, Stendahl, Dunn and Fredriksen make of the dispute](#machen-and-the-jerusalem-agreement), see the scholarship map below.
+
 **Acts gives the dispute a public resolution.** In [Acts 15:1–29](https://bible.usccb.org/bible/acts/15), Peter speaks against imposing the disputed burden, James proposes terms for Gentile believers, and the assembly issues a letter. In [Acts 16:1–5](https://bible.usccb.org/bible/acts/16), Paul has Timothy, whose mother is Jewish and father Greek, circumcised to accommodate local Jews. Titus and Timothy are different people in different settings. The useful question is who sets the terms of inclusion in each account, and what each writer counts as a resolution. The comparison does not require identifying the two Jerusalem meetings as one event.
 
 **We can see a later writer making a case for unity.** In the late second century, [Irenaeus, *Against Heresies* 3.13.1](https://www.newadvent.org/fathers/0103313.htm), cites Galatians 2:8 against the claim that Paul alone knew the truth. [Tertullian, *Against Marcion* 5.3](https://www.tertullian.org/articles/evans_marc/evans_marc_12book5_eng.htm), explicitly uses Acts’ Timothy episode to explain how Paul could reject a general obligation and still make a concession. Their arguments show what readers did with these texts. They do not show that either reader put a passage into the letter.
@@ -234,6 +236,50 @@ Read the [five separate dates in the Earlier-Teacher overview](/theology-wiki/sa
 [Eisenman’s *James the Just in the Habakkuk Pesher*](https://archive.org/details/jamesjustinhabak0000eise) places the Teacher in James’s generation; his [later clarification, pp. 47–48](https://kutub.nur.nu/English/Eisenmann_The-New-Testament-Code-The-Cup-of-the-Lord-the-Damascus-Covenant-and-the-Blood-of-Christ-complete.pdf#page=73), distinguishes a Paul-like opponent from the Wicked Priest. He explicitly rejects J. L. Teicher’s earlier mapping of Jesus as Teacher and Paul as Wicked Priest. [Ellegård’s reply to Doherty](https://www.who-was-jesus.com/jesuspuzzle/bkrv/ellegard.html) moves in the other direction: Paul came to identify an already-dead Teacher as Messiah; the familiar biography he argues was later. This is closer to the earlier-Teacher proposal than Eisenman’s chronology. Neither precedent establishes who inherited the teaching or where its contents traveled.
 
 **Two checks on the chronology.** [*War* 7.423](https://lexundria.com/j_bj/7.423/wst) and [*Antiquities* 12.387–388](https://lexundria.com/j_aj/12.387/wst) offer a concrete ancient example of an author assigning different relationships to an identically named temple founder in different works. The resemblance makes confusions of names imaginable, not evidence that such a confusion happened in Galatians. And *Annals* 15.44 uses *Christus*, not the personal name Jesus, and names no source for the report under Pilate. [*Antiquities* 20.200](https://lexundria.com/j_aj/20.200/wst) relates the death of James to the transition between two governors; its wording and transmission are a different question from the longer notice in Book 18. The contrast shows why authorship, identification, independence and dating should be scored separately.
+
+<a id="jewish-settings-for-jesus-and-paul"></a>
+
+#### Which Jewish setting best explains the evidence?
+
+Recovering Jesus within Judaism does not decide which Jewish setting best explains his teaching. A comparison with Galilean holy people, a claim about Israel's restoration, and an identification with the Teacher of Righteousness ask for different evidence. The same care applies to Paul: the terms on which Gentiles entered the movement and the terms on which Jews practiced Torah are separate questions.
+
+<a id="vermes-and-the-galilean-holy-man"></a>
+
+##### Vermes: what does a Galilean holy man explain?
+
+In [his account of writing *Jesus the Jew* (1973)](https://www.europainstitut.hu/index.php/17-begegnungen/492-begegnungen22vermes), Géza Vermes describes reading Jesus through what his Jewish contemporaries could have recognized. In [*Jesus in the Jewish World* (2010), chapter 1](https://www.everand.com/book/367617232/Jesus-in-the-Jewish-World/469511255), he recalls placing Jesus alongside Galilean holy people and explains why that comparison alone could not account for his teaching. He did not identify Jesus as an Essene. His account gives the [earlier-Teacher reconstruction](#who-had-proposed-a-similar-chronology) a useful comparison: ask what specific language, role or reported act is better explained by a Qumran setting than by a wider Jewish tradition. The family resemblance alone cannot date or name the Teacher.
+
+<a id="sanders-restoration-and-covenant"></a>
+
+##### Sanders: the Temple, the Twelve, and a separate question about Torah
+
+In [*Jesus and Judaism* (1985), pp. 118–119](https://azahari.blog/wp-content/uploads/2024/08/jesus-and-judaism-.pdf#page=133), E. P. Sanders reads the Temple and the Twelve together as signs of an expected restoration of Israel. He distinguishes that hope from a program of military restoration. [Mark 11:15–19](https://bible.usccb.org/bible/mark/11) narrates a public act at the Temple; [Matthew 19:28](https://bible.usccb.org/bible/matthew/19) explicitly connects the disciples' future roles to the twelve tribes. Reading the two together explains why the Temple episode might mean more than a protest against commerce. It neither establishes that the reports were independent nor turns hope for a renewed Temple into evidence of priestly office.
+
+A different book, [*Paul and Palestinian Judaism* (1977), Part One, I §§4–7](https://biblia.com/api/plugins/embeddedpreview?resourceName=LLS%3APAULPALJUDSM), distinguishes election and covenant from the obligation to obey and the provision for atonement. In [his 1973 essay, pp. 455–478](https://www.cambridge.org/core/journals/harvard-theological-review/article/abs/patterns-of-religion-in-paul-and-rabbinic-judaism-a-holistic-method-of-comparison/AEB4227957161062FF2C82D7FBC5EED8), Sanders explicitly challenges the comparison that reduces Judaism to earning righteousness and takes Paul as its opposite. Those claims about Torah should not be read back into his 1985 argument about Jesus's intentions.
+
+<a id="machen-and-the-jerusalem-agreement"></a>
+
+##### Machen: how far can a shared commission go?
+
+In [*The Origin of Paul's Religion* (1921), pp. 26–29](https://www.gutenberg.org/cache/epub/43503/pg43503-images.html#:~:text=Wrede%20in%201904), J. Gresham Machen states [Wrede's case for Paul as a second founder](#wrede-and-marks-messianic-secret) before answering it. In [pp. 98–100](https://www.gutenberg.org/cache/epub/43503/pg43503-images.html#:~:text=James%20and%20Peter%20and%20John%20recognized), Machen treats the handshake in [Galatians 2](#galatians-peter-paul-and-james) as recognition of one gospel with different missions. Later in the same chapter he acknowledges the Antioch conflict and argues for fundamental agreement nonetheless. His reading supplies an early answer to Wrede and Baur. Paul reports fellowship before reporting a breakdown in table fellowship; his letter does not independently establish the wider unity Machen infers.
+
+<a id="stendahl-introspection-and-gentiles"></a>
+
+##### Stendahl: whose question is Paul answering?
+
+In [“The Apostle Paul and the Introspective Conscience of the West” (1963), pp. 203–206](https://jbburnett.com/resources/stendahl-paul-and-the-west.pdf), Krister Stendahl distinguishes the question of a troubled conscience in later Western Christianity from Paul's problem of where Gentiles belong after the coming of the Messiah. He reads [Romans 9–11](https://bible.usccb.org/bible/romans/9) as central to the letter, not a digression. That shift changes the question we ask about Paul's [appeal to Abraham](#james-and-paul-read-abraham): whose entry into the blessing is under dispute? It does not make questions about guilt or forgiveness disappear from Paul.
+
+<a id="dunn-and-the-antioch-table"></a>
+
+##### Dunn: what counted as a condition of table fellowship?
+
+In [“The New Perspective on Paul” (1983), §§III–IV and the later additional note](https://markgoodacre.org/PaulPage/New.html), James D. G. Dunn starts from [the shared meal and the withdrawal at Antioch](#galatians-peter-paul-and-james). He argues that in this dispute food practices and circumcision can mark covenant membership rather than serve as a way of earning divine favor. In the later note he makes clear that Paul's critique of the law cannot be reduced to food, circumcision and Sabbath alone. Dunn builds on [Sanders's account of covenant](#sanders-restoration-and-covenant), then asks his own question about what Paul resisted making a condition of recognition. The text tells us what Peter did; it does not quote an order from James.
+
+<a id="fredriksen-paul-within-judaism"></a>
+
+##### Fredriksen: entry for Gentiles is not an exit order for Jews
+
+In [“Paul Within Judaism Within Paganism” (2024)](https://www.mdpi.com/2077-1444/15/11/1396), Paula Fredriksen argues that Paul's mission brought former pagans out of their worship of other gods without requiring them to become Jews. She cites [1 Corinthians 7:17–20](https://bible.usccb.org/bible/1corinthians/7) and [Romans 9:4](https://bible.usccb.org/bible/romans/9) in explaining why a Gentile mission does not establish that Paul rejected Torah for Jews. That goes beyond [Dunn's question about the conditions of covenant recognition](#dunn-and-the-antioch-table). Read alongside [the Wiki's seven-letter audit](paul-and-the-missing-emperor.html#audit-the-seven-letters), it distinguishes obligations Paul assigns Gentiles, what he says about Israel, and what later readers built from his letters.
 
 <a id="how-critical-methods-traveled"></a>
 
