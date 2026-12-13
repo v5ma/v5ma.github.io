@@ -215,6 +215,8 @@ The [Onias-to-Hermetic prospectus](onias-to-hermetic-witnesses.html#three-kinds-
 
 The comparison does not require agreement with the teachings. Irenaeus preserves an ordered formula while arguing against its use. His account gives evidence that the formula circulated by his time; the dialogue shows what it does when given to James as instruction. Read beside [the two early meal traditions](/theology-wiki/contested-inheritance/james-witnesses-and-carriers.html#two-early-meal-traditions), this is another case where related practices can survive in unlike forms. Later inclusion or exclusion tells us who kept a text, not whether the practice it records was invented late.
 
+[Compare the different kinds of standing granted to Mary and James](#pagels-resurrection-and-the-right-to-teach) in the scholarship map.
+
 ## What survives which test?
 
 **Strongest narrow claim:** a James-centered tradition could carry knowledge through named recipients and household instruction independent of a bishop list; a developed version of that claim survived in more than one language in Egypt. A distinctive instructional formula appears independently in a hostile second-century report and later copies of the dialogue, but the relationships among the underlying textual sources are unresolved. This supports treating noncanonical James texts as historical evidence of ancient Christian practice and memory, not treating them as either automatically late inventions or unedited first-century records.
@@ -280,6 +282,36 @@ In [“The New Perspective on Paul” (1983), §§III–IV and the later additio
 ##### Fredriksen: entry for Gentiles is not an exit order for Jews
 
 In [“Paul Within Judaism Within Paganism” (2024)](https://www.mdpi.com/2077-1444/15/11/1396), Paula Fredriksen argues that Paul's mission brought former pagans out of their worship of other gods without requiring them to become Jews. She cites [1 Corinthians 7:17–20](https://bible.usccb.org/bible/1corinthians/7) and [Romans 9:4](https://bible.usccb.org/bible/romans/9) in explaining why a Gentile mission does not establish that Paul rejected Torah for Jews. That goes beyond [Dunn's question about the conditions of covenant recognition](#dunn-and-the-antioch-table). Read alongside [the Wiki's seven-letter audit](paul-and-the-missing-emperor.html#audit-the-seven-letters), it distinguishes obligations Paul assigns Gentiles, what he says about Israel, and what later readers built from his letters.
+
+<a id="egyptian-manuscripts-and-modern-readers"></a>
+
+#### What reaches us: a manuscript, an authority claim, and a label
+
+An Egyptian codex can put distinct strands of teaching into the same hands. That is a point of contact in the [braided river](three-timelines.html#braided-river), even when its contents do not tell us which strand supplied another. Three modern scholars help separate the evidence for collecting, the arguments over who may teach, and the labels later readers inherit.
+
+<a id="robinson-making-the-codices-readable"></a>
+
+##### Robinson: which texts actually reached the same readers?
+
+The [Claremont photograph of James M. Robinson at work](https://ccdl.claremont.edu/digital/collection/nha/id/560/) shows him positioning fragments of a Nag Hammadi codex on a plexiglass slide. The [archive’s excavation and editorial record](https://ccdl.claremont.edu/digital/collection/nha/) and Robinson’s introduction to the collaborative [*Nag Hammadi Library in English*](https://books.google.com/books/about/The_Nag_Hammadi_Library_in_English.html?id=Tj8RAQAAIAAJ) document modern conservation and editorial work. Robinson helped make the find readable; those records describe a twentieth-century recovery, separate from the ancient routes that brought the works together.
+
+The [codex contents](https://doi.org/10.1017/9781009441483.001) show what a reader of each book could encounter. Codex V gathers the *Apocalypse of Paul*, both apocalypses of James and the *Apocalypse of Adam* after *Eugnostos*. Codex VI puts a passage from Plato’s *Republic* before three Hermetic works. Codex order gives the [James and Hermetic comparison](onias-to-hermetic-witnesses.html#three-kinds-of-evidence-same-book-same-prayer-changed-speaker) a precise anchor: distinct teachings were available together in Egypt. Composition, translation and collection are three separate dates.
+
+<a id="pagels-resurrection-and-the-right-to-teach"></a>
+
+##### Pagels: whose testimony gives them standing to teach?
+
+In [“The Threat of the Gnostics” (1979)](https://www.nybooks.com/articles/1979/11/08/the-threat-of-the-gnostics/), Elaine Pagels reads contrasting accounts of encounters with the risen Jesus as arguments about authority. [Acts 1:15–26](https://bible.usccb.org/bible/acts/1) makes accompanying Jesus from John’s baptism and becoming a resurrection witness qualifications for replacing Judas among the Twelve. In the *Gospel of Mary* (BG 8502, pp. 10, 17–18), Mary recounts a vision, Andrew and Peter question the teaching or its source, and Levi defends her standing. Pagels asks how different accounts could legitimate different teachers.
+
+The [James evidence](#what-the-opponent-preserves) adds a third comparison: *Thomas* 12 names where the disciples should turn, while the *First Apocalypse of James* gives its recipient instruction to carry. [1 Corinthians 15:5–8](https://bible.usccb.org/bible/1corinthians/15) names both Cephas and James in its appearance list, without declaring that either inherited an office. Readers can compare what each account actually grants: a place among the Twelve, a hearing for a witness, a named guide, or a teaching to transmit.
+
+<a id="king-what-the-gnostic-label-hides"></a>
+
+##### King: what does the label make us stop seeing?
+
+In the introduction to [*What Is Gnosticism?* (2003)](https://books.google.com/books?id=I-vYAAAAMAAJ), Karen L. King asks how ancient arguments about orthodoxy and heresy shaped the modern category. Her [introduction to *The Secret Revelation of John*](https://www.gnosis.org/naghamm/SBJ/King-Iintroduction-SRJ.htm) makes the problem concrete: an inherited collection label can obscure the distinct histories and uses of works that come down to us together. Identify the text, its witness, and the practice it describes before inferring a community.
+
+The *Gospel of Mary* in this comparison is preserved most extensively in [Berlin Papyrus 8502](https://doi.org/10.1093/acprof:oso/9780199212132.003.0001), a separate [museum-cataloged codex](https://search.smb.museum/en/object/obj-1388769), not one of the Nag Hammadi manuscripts. That book also contains a version of the *Apocryphon of John*, a work found in several Nag Hammadi codices. Two collections can share a work and still preserve different neighbors. That is the kind of overlap the braided-river reading can use without flattening the manuscript histories.
 
 <a id="how-critical-methods-traveled"></a>
 
