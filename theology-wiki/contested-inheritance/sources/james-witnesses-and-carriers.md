@@ -313,6 +313,30 @@ Bart Ehrman [describes Bruce Metzger as his mentor through both graduate degrees
 
 In their joint preface (p. xiii) they explain what prompted the revision: additional manuscripts and research, new ways of comparing evidence, and greater attention to the social and ideological settings in which scribes worked. A teacher can pass on a method that the student helps revise. This record of teaching and collaboration belongs on a different line from [Ehrman’s use of Schweitzer in the historical-Jesus debate](#ehrman-and-schweitzer). It does not commit either scholar to the other’s theology or to the Wiki’s proposed chronology.
 
+<a id="wrede-and-marks-messianic-secret"></a>
+
+##### Wrede: why does Mark put a time limit on silence?
+
+Peter calls Jesus the Messiah and Jesus orders the disciples not to tell anyone in [Mark 8:29–30](https://bible.usccb.org/bible/mark/8). After the transfiguration, the prohibition in [Mark 9:9–10](https://www.biblegateway.com/passage/?search=Mark%209%3A9-10&version=NRSVUE) lasts until the Son of Man has risen. In [*The Messianic Secret* (1901), pp. 65–67](https://archive.org/details/dasmessiasgeheim00wred/page/66/mode/2up), William Wrede weighs an interpretation in which the vision anticipates later glory and only makes sense afterward. He asks why Mark gives a command in that case and reads it instead alongside the Gospel’s other orders to keep silent.
+
+Wrede treats that recurring pattern as evidence for how the Gospel explains recognition of Jesus after his death. It does not establish what Jesus privately thought or exactly who introduced each command. In [*Paul*, p. 179 of the 1907 translation](https://archive.org/details/Paulpaulus/page/n193/mode/2up), Wrede separately argues that Paul was a second founder of Christianity. That claim concerns what Paul changed, and [Schweitzer compares it with Kabisch](#kabisch-wrede-and-schweitzer). It does not follow from the pattern in Mark.
+
+<a id="bultmann-how-traditions-take-form"></a>
+
+##### Bultmann: what a community does with a saying
+
+In [*The History of the Synoptic Tradition*, pp. 4–5 of the expanded 1931 German edition](https://archive.org/details/MN41445ucmf_1/page/4/mode/2up), Rudolf Bultmann explains the method of a work first published in 1921. Instead of simply sorting sayings and stories into genres, he asks how small units could have arisen and changed before they were written into the Gospels. Their *Sitz im Leben* is a recurring situation in community life, not the date or location of an individual event. His approach uses the form of a passage and the likely uses of it in a community to check each other.
+
+In [the introduction to *Jesus and the Word*](https://www.religion-online.org/book-chapter/introduction-view-point-and-method/), Bultmann says the sources tell us far more about what the early community proclaimed than about Jesus’s life and personality. He nevertheless thinks it is possible to sketch a consistent account of Jesus’s teaching. That distinction matters here: explaining why a community kept or reshaped a story does not settle whether the event in the story happened.
+
+<a id="kasemann-and-the-sabbath-sayings"></a>
+
+##### Käsemann: what connects the proclaimed Christ to the teacher?
+
+In his 1953 lecture, published in 1954 as *The Problem of the Historical Jesus*, Ernst Käsemann [takes issue with Bultmann](#bultmann-how-traditions-take-form). In [Javier Escobar’s translated abridgment, PDF pp. 5 and 9–10](https://seleccionesdeteologia.net/assets/pdf/042_01.pdf#page=5), he accepts that the Gospels tell Jesus’s story in light of Easter, but argues that the early Christians did not mean to replace a human life with a myth. He asks what historical inquiry can still recover, without treating faith as proof of what happened.
+
+His [worked example, PDF p. 11](https://seleccionesdeteologia.net/assets/pdf/042_01.pdf#page=11), is the grainfield dispute. In [Mark 2:23–28](https://www.biblegateway.com/passage/?search=Mark%202%3A23-28&version=NRSVUE), the Sabbath is made for human beings, then the Son of Man is called its lord. [Matthew 12:1–8](https://bible.usccb.org/bible/matthew/12) and [Luke 6:1–5](https://bible.usccb.org/bible/luke/6) retain the second saying here but not the first. Käsemann thinks the first saying fits the dispute more directly and reads the second as a later change of emphasis. Escobar’s note 6 identifies another possibility: the underlying expression could refer to a human being, making the two lines consistent. The comparison makes the difference in wording visible; the order in which the sayings arose remains a historical argument. It gives the Wiki another concrete case for asking [when a practice serves the people it was meant to protect](#when-tradition-overrides-care).
+
 <a id="corinths-four-slogans"></a>
 
 #### Four slogans, more than one reading
