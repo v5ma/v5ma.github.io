@@ -297,6 +297,22 @@ In *Paulus*, p. 92, [as transcribed by Markschies, p. 585 n. 41](https://edoc.hu
 
 Markschies also records the four letters Baur set apart as acknowledged: Galatians, Romans, and 1 and 2 Corinthians. In [Tabor’s four-part source classification](https://jamestabor.com/the-quest-for-the-historical-paul-sources-presuppositions-and-method-are-everything/), the starting group has seven letters: those four plus Philippians, 1 Thessalonians and Philemon. The remaining letters and Acts are evaluated in other groups. Comparing [the seven-letter audit](paul-and-the-missing-emperor.html#audit-the-seven-letters) with Baur’s smaller set makes a difference: an argument that depends on Philippians is not an argument from the four letters Baur treated as secure.
 
+<a id="westcott-hort-readings-and-witnesses"></a>
+
+##### Westcott and Hort: the age of a copy is not the age of a reading
+
+Brooke Foss Westcott and Fenton John Anthony Hort stated the aim of their 1881 edition in the [opening of the Introduction, §§1–2](https://www.cambridge.org/core/books/abs/new-testament-in-the-original-greek/introduction/076112776806FBAD3B10886BF7D806DE): recover the original wording of the New Testament as far as the surviving documents allowed. They meant to explain how they chose readings, not to give the received wording a historical exemption.
+
+In [§39, printed p. 31 of the 1882 issue](https://upload.wikimedia.org/wikipedia/commons/1/1c/The_New_Testament_in_the_original_Greek_-_Introduction_and_Appendix_%281882%29.pdf#page=69), they treat the date of a copy as evidence, not a deciding vote. A later copy can preserve an older reading. That is the same distinction a reader needs in [Simon’s Genesis 4:8 comparison](#richard-simon-and-cains-missing-words): ask what each witness preserves before asking which reading to print. Recovering a reading and establishing whether the event it describes took place are separate inquiries.
+
+<a id="metzger-and-ehrman-teaching-and-revision"></a>
+
+##### Metzger and Ehrman: a student, a coauthor and a revised method
+
+Bart Ehrman [describes Bruce Metzger as his mentor through both graduate degrees](https://ehrmanblog.org/bruce-metzger-and-my-loss-of-faith/). He remembers their conversations as academic, especially about the New Testament and its textual history. A separate record is [the 2005 fourth edition of The Text of the New Testament](https://www.bartehrman.com/the-text-of-the-new-testament-its-transmission-corruption-and-restoration/), which names both as authors of the revised book Metzger first published in 1964.
+
+In their joint preface (p. xiii) they explain what prompted the revision: additional manuscripts and research, new ways of comparing evidence, and greater attention to the social and ideological settings in which scribes worked. A teacher can pass on a method that the student helps revise. This record of teaching and collaboration belongs on a different line from [Ehrman’s use of Schweitzer in the historical-Jesus debate](#ehrman-and-schweitzer). It does not commit either scholar to the other’s theology or to the Wiki’s proposed chronology.
+
 <a id="corinths-four-slogans"></a>
 
 #### Four slogans, more than one reading
