@@ -33,6 +33,22 @@ That timing gives the reunion hypothesis two distinct branches. A meeting at the
 
 [Could disrupted custody explain a later chronology?](paul-and-the-missing-emperor.html#what-would-move-the-timeline) The Pauline audit sets out what a manuscript trail would need to show.
 
+#### Which copies actually survive? {#official-copies-and-public-display}
+
+[1 Maccabees 11:28–37](https://bible.usccb.org/bible/1maccabees/11) distinguishes Demetrius II’s fiscal letter to Lasthenes from the copy sent to Jonathan for public display. [1 Maccabees 14:27, 48–49](https://bible.usccb.org/bible/1maccabees/14) distinguishes a decree honoring Simon inscribed on bronze for public display from copies deposited in the treasury. These are literary records of different ways to preserve official instruments, not physical receipts for those copies or for private correspondence.
+
+#### Elephantine: evidence from the sending community {#elephantine-petition-versions}
+
+Two versions of an Aramaic petition to Judah’s governor for rebuilding the temple at Elephantine survive from the Egyptian side: [TAD A4.7, Berlin P 13495](https://search.smb.museum/object/obj-823546), dated 407 BCE, and [TAD A4.8](https://elephantine.smb.museum/objects/object.php?o=308133). An [associated memorandum, TAD A4.9](https://search.smb.museum/object/obj-1388693), records advice about rebuilding and offerings. It is not a third version of the petition. This proves documents could survive on the sending side without establishing what was filed on the receiving side. Elephantine is neither the later Oniad sanctuary nor evidence of a chain between them. Compare [what changes in a retold letter](/theology-wiki/contested-inheritance/nag-hammadi-80-bce-master-chronology.html#demetrius-letter-salutations).
+
+#### Heliodoros: a material comparison for public copying {#heliodoros-public-copies}
+
+[Published copies of the so-called Heliodoros stele](https://doi.org/10.1111/2041-5370.12044) give independent physical evidence that the same Hellenistic administrative dossier could circulate in multiple inscriptions. They document repetition in stone, not the raid narrated in [2 Maccabees 3](https://bible.usccb.org/bible/2maccabees/3), and not a collection of private letters at the Jerusalem Temple.
+
+#### Jerusalem: a distinct loss of public records {#public-debt-records-loss}
+
+In [*Jewish War* 2.427](https://lexundria.com/j_bj/2.427/wst), Josephus reports that insurgents burned Jerusalem’s records of debt during the uprising in 66 CE. This is a report about one class of documents and a distinct event, not a report of Roman seizure or of the fate of a named Temple library. To argue that a surviving Pauline text was moved to a different era, the archive analogy would have to be joined to a demonstrable textual change that actually affects a date.
+
 ### How far apart are the Egyptian witnesses?
 
 Using the published points for [Tell el-Yahudiya, Petrie’s proposed site](https://www.ucl.ac.uk/museums-static/digitalegypt/tellelyahudiyeh/index.html) (30°17′ N, 31°20′ E) and [Jabal al-Tarif, the reported Nag Hammadi discovery area](https://4care-skos.mf.no/4care-sites/34/) (26.106154° N, 32.310994° E), the great-circle distance is **about 474 km, or 295 miles**. That is a straight-line calculation between those points, not a measured Nile journey. [Piotrkowski questions the traditional temple-site identification](https://doi.org/10.1177/1868103420913773); [Goodacre assesses the competing modern discovery accounts](https://doi.org/10.1177/0142064X13482243). Do not substitute a second site also called Leontopolis, or convert the discovery area into the place a text was composed. The map cannot establish boat mileage, travel time, a stop in Alexandria or transmission by a particular community.
