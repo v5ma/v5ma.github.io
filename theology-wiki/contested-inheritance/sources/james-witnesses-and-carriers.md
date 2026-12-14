@@ -239,6 +239,8 @@ Read the [five separate dates in the Earlier-Teacher overview](/theology-wiki/sa
 
 **Two checks on the chronology.** [*War* 7.423](https://lexundria.com/j_bj/7.423/wst) and [*Antiquities* 12.387–388](https://lexundria.com/j_aj/12.387/wst) offer a concrete ancient example of an author assigning different relationships to an identically named temple founder in different works. The resemblance makes confusions of names imaginable, not evidence that such a confusion happened in Galatians. And *Annals* 15.44 uses *Christus*, not the personal name Jesus, and names no source for the report under Pilate. [*Antiquities* 20.200](https://lexundria.com/j_aj/20.200/wst) relates the death of James to the transition between two governors; its wording and transmission are a different question from the longer notice in Book 18. The contrast shows why authorship, identification, independence and dating should be scored separately.
 
+Before deciding who a later commentary remembers, compare [Lim on Habakkuk and Paul](#lim-habakkuk-and-paul) and [Tov on two forms of Jeremiah](#tov-two-jeremiah-editions). They show what a repeated reading can establish and what takes a second ancient text.
+
 <a id="jewish-settings-for-jesus-and-paul"></a>
 
 #### Which Jewish setting best explains the evidence?
@@ -312,6 +314,30 @@ The [James evidence](#what-the-opponent-preserves) adds a third comparison: *Tho
 In the introduction to [*What Is Gnosticism?* (2003)](https://books.google.com/books?id=I-vYAAAAMAAJ), Karen L. King asks how ancient arguments about orthodoxy and heresy shaped the modern category. Her [introduction to *The Secret Revelation of John*](https://www.gnosis.org/naghamm/SBJ/King-Iintroduction-SRJ.htm) makes the problem concrete: an inherited collection label can obscure the distinct histories and uses of works that come down to us together. Identify the text, its witness, and the practice it describes before inferring a community.
 
 The *Gospel of Mary* in this comparison is preserved most extensively in [Berlin Papyrus 8502](https://doi.org/10.1093/acprof:oso/9780199212132.003.0001), a separate [museum-cataloged codex](https://search.smb.museum/en/object/obj-1388769), not one of the Nag Hammadi manuscripts. That book also contains a version of the *Apocryphon of John*, a work found in several Nag Hammadi codices. Two collections can share a work and still preserve different neighbors. That is the kind of overlap the braided-river reading can use without flattening the manuscript histories.
+
+<a id="what-a-manuscript-can-prove"></a>
+
+#### What a manuscript can prove: the reading and the wording
+
+Two ancient comparisons give the braided-river model different kinds of evidence. In Habakkuk a received passage is read into a new dispute. In Jeremiah the text itself circulated in substantially different forms. Both changes can preserve recognizable older material. Neither change, by itself, names the people who carried it.
+
+<a id="lim-habakkuk-and-paul"></a>
+
+##### Lim: one line of Habakkuk, two ways to read it
+
+The [Israel Museum's 1QpHab](https://artsandculture.google.com/asset/the-commentary-on-habakkuk-scroll-1qphab-written-in-hebrew-0003/VAGcwQw4jLVP-A) shows how a pesher works: in column VII the commentary on Habakkuk 2:2 gives the Teacher of Righteousness a role not named by the prophet. At VII.14–VIII.3, [Timothy H. Lim distinguishes another scriptural quotation from the interpretation that follows](https://www.pure.ed.ac.uk/ws/portalfiles/portal/256762672/LimET2022WhyDidPaul.pdf#page=6). The quotation of Habakkuk 2:4b at the damaged bottom of column VII is reconstructed, not legible from the scroll. At the top of column VIII, the surviving comment connects deliverance from judgment to the suffering and faithfulness of those attached to the Teacher. That difference matters: the interpretation survives when the exact wording that prompted it does not.
+
+Compare [Romans 1:16–17](https://bible.usccb.org/bible/romans/1) and [Galatians 3:6–14](https://bible.usccb.org/bible/galatians/3). Romans places the same half-verse in an argument about salvation and faith; Galatians uses it in an argument about justification and the law. [Lim's 2022 study](https://doi.org/10.1177/00145246221075893) argues that the pesher gives us a Jewish precedent for reading this line as deliverance and judgment. What carries across is a way of hearing the prophet, even as the communities draw different conclusions from him. That is a stronger comparison than a loose resemblance, but it does not establish that Paul saw this scroll or held one of its offices. Lim's [2020 commentary](https://academic.oup.com/book/40505) proposes several figures in a late Hasmonean setting and reads the Kittim in light of the Roman conquest. Those are historical identifications to compare, not names written beside the Teacher in the surviving text.
+
+<a id="tov-two-jeremiah-editions"></a>
+
+##### Tov: when a Hebrew fragment puts a limit on the Greek explanation
+
+Read [Jeremiah 10:1–12 in its received Hebrew order](https://bible.usccb.org/bible/jeremiah/10) beside [Emanuel Tov's collation, pp. 363–365](https://www.emanueltov.info/docs/papers/24.jer.1999.pdf?v=1.0). In the [Cave 4 Hebrew fragment 4Q71](https://www.deadseascrolls.org.il/explore-the-archive/manuscript/4Q71-1), parts of verses 4 and 9 sit on successive lines. [The line-length comparison](https://martijnnaaijer.github.io/mt_dss_jeremiah/) shows why the longer sequence cannot fit between them. The fragment is badly damaged; Tov's placement of verse 9 within the material of verse 5 is an editorial reconstruction, not a continuous legible run of verses. But the available space, the Greek's shorter sequence and the omitted material together give the argument more than a guess about missing words.
+
+Tov reads 4QJerᵇ (4Q71) and 4QJerᵈ (4Q72a) as Hebrew witnesses related to the shorter form behind Greek Jeremiah. They are not identical to a recoverable translator's copy. The physical Hebrew evidence makes it much harder to blame the shorter form entirely on a Greek translator cutting the familiar Hebrew edition. Tov argues for a shorter earlier edition expanded into the longer form; a surviving fragment dates a witness, not the moment when its edition was composed. The useful parallel with the [Egyptian witnesses above](#egyptian-manuscripts-and-modern-readers) is the need to compare what each artifact actually preserves. Putting two works in one codex is a different kind of evidence from having distinct copies of a work whose wording and order can be checked against one another.
+
+For the [two-deposit proposal](john-jesus-james-and-the-two-deposits.html#the-proposed-succession-and-its-independent-tests), ask what survived: an old text, a way of interpreting it, or both. A strong case for a shared wording looks for distinctive agreements in sequence and phrasing in more than one witness. A case for a shared reading can start with different applications of an identifiable passage. A shared reading is worth preserving even when the carrier's name is beyond recovery.
 
 <a id="how-critical-methods-traveled"></a>
 
