@@ -237,6 +237,25 @@ Read the [five separate dates in the Earlier-Teacher overview](/theology-wiki/sa
 
 [Eisenman’s *James the Just in the Habakkuk Pesher*](https://archive.org/details/jamesjustinhabak0000eise) places the Teacher in James’s generation; his [later clarification, pp. 47–48](https://kutub.nur.nu/English/Eisenmann_The-New-Testament-Code-The-Cup-of-the-Lord-the-Damascus-Covenant-and-the-Blood-of-Christ-complete.pdf#page=73), distinguishes a Paul-like opponent from the Wicked Priest. He explicitly rejects J. L. Teicher’s earlier mapping of Jesus as Teacher and Paul as Wicked Priest. [Ellegård’s reply to Doherty](https://www.who-was-jesus.com/jesuspuzzle/bkrv/ellegard.html) moves in the other direction: Paul came to identify an already-dead Teacher as Messiah; the familiar biography he argues was later. This is closer to the earlier-Teacher proposal than Eisenman’s chronology. Neither precedent establishes who inherited the teaching or where its contents traveled.
 
+<a id="mead-and-the-rabbinic-chronologies"></a>
+
+#### Mead: an earlier date was already a question in 1903
+
+G. R. S. Mead's [*Did Jesus Live 100 B.C.?*, chapter VI](https://theosophy.world/sites/default/files/ebooks/Mead/1903__mead___did_jesus_live_100_bc.pdf#page=129) asks how early the Hebrew and Aramaic stories about Jesus can be independently traced, rather than treating the literary setting as the date of the event. In [chapter XVI](https://theosophy.world/sites/default/files/ebooks/Mead/1903__mead___did_jesus_live_100_bc.pdf#page=316) he separates a *Toledot Yeshu* recension placing Jesus in the time of Joshua ben Perachiah from another placing him under Tiberius and Pilate. This documents an earlier inquiry, before the Dead Sea Scrolls were discovered. Neither recension independently dates the Teacher of Righteousness or supplies the succession in the [two-deposit proposal](john-jesus-james-and-the-two-deposits.html#the-proposed-succession-and-its-independent-tests).
+
+<a id="wells-two-strands-of-jesus-tradition"></a>
+
+#### Wells: a Galilean sayings strand and Paul’s portrait
+
+In [his 1999 account of *The Jesus Myth*](https://infidels.org/library/modern/g-a-wells-earliest/), G. A. Wells allows that some Gospel material may preserve memories of a Galilean preacher. He treats that possibility separately from the figure in the earliest Christian documents, whom he interprets in light of Jewish Wisdom traditions. In the same essay he challenges Ellegård's very early dating of some Christian documents. Wells is a precedent for distinguishing the sources of a composite portrait, not another witness to the same Teacher or Egyptian route.
+
+<a id="davies-date-and-movement"></a>
+
+#### Davies: the date of a title and the reach of a movement
+
+In [“James in the Qumran Scrolls” (1999), pp. 17–21](https://brill.com/previewpdf/book/9789004267480/B9789004267480-s003.xml), Philip R. Davies separates Eisenman's identification of James from the wider question of related Jewish movements. In the [dated discussion of the Cave 4 fragments](https://www.academia.edu/89250463/James_the_Just_and_Christian_Origins#:~:text=virtually%20impossible), he argues that even if some texts using the Teacher's title could be late enough for a first-century CE James, this cannot plausibly account for all the Damascus Document fragments. He questions whether the whole Qumran archive came from a single community; that opens a broader comparison without making distinct groups into one institution. In this Wiki the question is therefore twofold: which witness could fit a proposed person's dates, and which independent evidence links the practices or groups? [Lim on Habakkuk](#lim-habakkuk-and-paul) supplies the textual starting point.
+
+
 **Two checks on the chronology.** [*War* 7.423](https://lexundria.com/j_bj/7.423/wst) and [*Antiquities* 12.387–388](https://lexundria.com/j_aj/12.387/wst) offer a concrete ancient example of an author assigning different relationships to an identically named temple founder in different works. The resemblance makes confusions of names imaginable, not evidence that such a confusion happened in Galatians. And *Annals* 15.44 uses *Christus*, not the personal name Jesus, and names no source for the report under Pilate. [*Antiquities* 20.200](https://lexundria.com/j_aj/20.200/wst) relates the death of James to the transition between two governors; its wording and transmission are a different question from the longer notice in Book 18. The contrast shows why authorship, identification, independence and dating should be scored separately.
 
 Before deciding who a later commentary remembers, compare [Lim on Habakkuk and Paul](#lim-habakkuk-and-paul) and [Tov on two forms of Jeremiah](#tov-two-jeremiah-editions). They show what a repeated reading can establish and what takes a second ancient text.
@@ -338,6 +357,14 @@ Read [Jeremiah 10:1–12 in its received Hebrew order](https://bible.usccb.org/b
 Tov reads 4QJerᵇ (4Q71) and 4QJerᵈ (4Q72a) as Hebrew witnesses related to the shorter form behind Greek Jeremiah. They are not identical to a recoverable translator's copy. The physical Hebrew evidence makes it much harder to blame the shorter form entirely on a Greek translator cutting the familiar Hebrew edition. Tov argues for a shorter earlier edition expanded into the longer form; a surviving fragment dates a witness, not the moment when its edition was composed. The useful parallel with the [Egyptian witnesses above](#egyptian-manuscripts-and-modern-readers) is the need to compare what each artifact actually preserves. Putting two works in one codex is a different kind of evidence from having distinct copies of a work whose wording and order can be checked against one another.
 
 For the [two-deposit proposal](john-jesus-james-and-the-two-deposits.html#the-proposed-succession-and-its-independent-tests), ask what survived: an old text, a way of interpreting it, or both. A strong case for a shared wording looks for distinctive agreements in sequence and phrasing in more than one witness. A case for a shared reading can start with different applications of an identifiable passage. A shared reading is worth preserving even when the carrier's name is beyond recovery.
+
+<a id="sowinska-tchacos-hermetic-rebirth"></a>
+
+##### Sowińska: a rebirth formula can survive a changed scene
+
+[Agata Sowińska, *Vox Patrum* 98 (2026), pp. 211–214 and 217](https://czasopisma.kul.pl/index.php/vp/article/download/18958/17463#page=10), compares two damaged Coptic fragments from Codex Tchacos with Greek *Corpus Hermeticum* XIII. Ohio 4578 has a close match to §2’s language about the divine powers. Ohio 4579 shares rebirth vocabulary with §1, but the Coptic addresses suggest a change of speaker where the Greek opening gives Tat a sustained speech. Gregor Wurst reads the fragments under CH XIII; Jean-Pierre Mahé explains the uneven match as a flexible narrative opening and a more stable ritual formula that could circulate in another dialogue. Sowińska retains the possibility of a separate work on the same rite.
+
+The comparison gives the [Onias-to-Hermetic inquiry](onias-to-hermetic-witnesses.html#a-first-test-with-a-real-control) a concrete example to work from: stable ritual language and altered framing can coexist. Codex Tchacos preserves a James apocalypse and the rebirth fragments as distinct works. The wording connects Hermetic witnesses; their being bound beside James records a reader's or compiler's selection, not Jamesian authorship. Keep the separately attested *Prayer of Thanksgiving* as its own transmission control.
 
 <a id="how-critical-methods-traveled"></a>
 
