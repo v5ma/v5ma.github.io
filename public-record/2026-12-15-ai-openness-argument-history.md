@@ -1,6 +1,6 @@
 # Micah Blumberg’s AI Openness Arguments: A Dated Record
 
-**Public record edition 1 · December 15, 2026 · Micah Blumberg / SVGN Interactive**
+**Public record edition 1.1 · December 15, 2026 · Micah Blumberg / SVGN Interactive**
 
 This index tracks the development of my argument for public ownership and operation of frontier AI. It separates when a piece was drafted, when the preserved version was committed, and when its argument can be verified in public. The November and December newsroom dates below are **not claims of public release on those dates**. The newsroom witnesses were reviewed privately; this GitHub record makes the summarized positions public. The record establishes a dated statement of position, not first-in-history priority.
 
@@ -8,6 +8,7 @@ This index tracks the development of my argument for public ownership and operat
 
 | Article or position | Date and witness | What this installment adds |
 | --- | --- | --- |
+| Statutory openness for public defense | Oct. 11 author formulation; dated private record, not a public release | Already calls for laws requiring both source and weights to be open, so society can defend itself against concentrated power. |
 | *Who Gets to Switch Off Frontier AI?* | Nov. 22 editorial date; review snapshot Nov. 23, 06:21 UTC | Treats the hosted operator’s ability to revoke access as both a safety control and a concentration of power. Credits Yann LeCun for explicitly raising the other side of the shutoff argument. |
 | *Why Frontier AI Must Be Open-Weight* | Nov. 25 editorial date; review snapshot Nov. 26, 04:13 UTC | Moves from defending permission to publish to advocating a **legal obligation** to disclose frontier weights under durable public rights. Challenges nuclear-style closed-lab licensing as a potentially entry-protecting rule rather than neutral oversight. |
 | *Asahi Linux’s GPL Shift, “Good Enough” Open Weights, and State Governors* | Nov. 26 editorial date; review snapshot Nov. 26, 18:02 UTC | Makes the mandate more concrete: runnable weights, architecture, inference and training code, and privacy-conscious data documentation. Competition depends on durable rights, not permission revocable at the provider’s discretion. |
@@ -18,6 +19,7 @@ This index tracks the development of my argument for public ownership and operat
 
 - **Open tools for cyber defenders were already an argument.** [CISA’s 2024 discussion](https://www.cisa.gov/news-events/news/open-source-artificial-intelligence-dont-forget-lessons-open-source-software) explicitly drew on cybersecurity’s tradition of open tools and the benefits for defenders. [NTIA’s 2024 open-model report](https://www.ntia.gov/sites/default/files/publications/ntia-ai-open-model-report.pdf) found the evidence insufficient then to justify restricting widely available weights and recommended monitoring. This record claims neither idea as new.
 - **Local ownership, competitive access and safety had earlier advocates.** [Mark Zuckerberg’s July 2024 release argument](https://about.fb.com/news/2024/07/open-source-ai-is-the-path-forward/) already linked open models with independent use, competition, and safety. [Yann LeCun’s November 2026 reply](https://x.com/ylecun/status/2124550037912920090) is an especially close antecedent to the shutoff framing. [The Open Source AI Definition](https://opensource.org/ai/open-source-ai-definition) supplies an existing standard for meaningful openness, distinct from merely downloadable weights.
+- **Closest earlier public argument located so far:** In [his August 10, 2026 essay](https://about.fb.com/news/2026/08/the-future-is-for-everyone/), Zuckerberg connects distributed AI to checks and balances and independent cyber defense, cites the Hugging Face incident, and proposes sharing intermediate checkpoints with the government for critical-system hardening. The contrast is the policy instrument and beneficiary: the argument here is for a statutory release duty and enforceable public operating rights, not just checkpoint access for government.
 - **The distinct position documented here** is the combination: a statutory duty for covered frontier developers to publish usable weights and supporting materials under lasting rights, broad access to the compute needed to use them, and a public cybersecurity test that counts defensive capacity outside vendors alongside risks of misuse. The identified comparisons establish overlap and differences, not that no earlier advocate made the same combination.
 
 ## What the December case establishes
