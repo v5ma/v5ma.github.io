@@ -111,6 +111,34 @@ Evidence that would favor Micah’s **decentering hypothesis** is not merely a H
 
 **Where it leaves the James test.** The *First Apocalypse of James* and fragments of a Hermetic rebirth text share Codex Tchacos; the three-way *Prayer of Thanksgiving* comparison concerns a different work, copied in Nag Hammadi Codex VI and separately attested in the Greek and Latin witnesses. The common book shows what was read together. The prayer shows a recognizable piece of language crossing settings. The parallel light passages show a speaker being reframed. This bounded James–Tat comparison did not yield the equivalent of that last kind of evidence in the proposed direction. For a comparable positive trace, look for a distinctive Jamesian sequence with a new teacher or ritual frame, then test whether it could come instead from a shared scripture or a third tradition. See the [Qumran-to-Nag Hammadi timeline](three-timelines.html#what-survives-from-qumran-to-egypt).
 
+<a id="hermetic-handoffs"></a>
+
+### Four ways a teaching changes hands
+
+In the [Discourse on the Eighth and Ninth, NHC VI,6](https://www.studylight.org/historical-writings/nag-hammadi/discourse-on-the-eighth-and-ninth.html), Hermes tells a student to write the revelation for the sanctuary at Diospolis, with an oath governing its use (pp. 61–63). Custody still matters, but the setting is Egyptian. The dialogue calls the pupil a son and makes prayer and vision part of the instruction. Ascent to the eighth and ninth realms is something the learner undergoes, not merely a pedigree he inherits. [The Prayer of Thanksgiving, VI,7](https://www.studylight.org/historical-writings/nag-hammadi/prayer-of-thanksgiving.html) thanks the divine for mind, speech and knowledge and values knowing while embodied. [Asclepius, VI,8](https://www.studylight.org/historical-writings/nag-hammadi/asclepius.html) imagines the loss of Egyptian worship without making that loss the end of the cosmos. Read together, the three works offer distinct answers about custody, succession, disaster and crossing a boundary.
+
+<a id="flood-and-fire-reversed"></a>
+
+### The same disasters, a different verdict
+
+In the [Apocalypse of Adam, NHC V,5, pp. 69–76](https://www.studylight.org/historical-writings/nag-hammadi/revelation-of-adam.html), the lower ruler sends a flood, and the powers later bring fire against a community beyond their control. The higher realm sends rescuers. In [Asclepius, NHC VI,8, pp. 73–74](https://www.studylight.org/historical-writings/nag-hammadi/asclepius.html), flood and fire are among the means by which the creator ends disorder and renews the world. The images remain; who uses them and what they accomplish change. In the first text, deliverance means surviving the ruler’s violence. In the second, the creator is capable of setting the world right. This is a passage-level comparison, not a claim that one author read the other.
+
+<a id="two-egyptian-comparison-controls"></a>
+
+### A translation and an instructional parallel
+
+[British Library Papyrus 274](https://searcharchives.bl.uk/catalog/040-002104647) preserves part of the Greek version of the Egyptian Story of Tefnut. [Monica Signoretti, pp. 730–731](https://www.academia.edu/64946436/A_Tale_of_Two_Tongues_The_Myth_of_the_Suns_Eye_and_Its_Greek_Translation), compares London fragment D, col. I, with Leiden I 384, col. XV. In both, divine sight reaches inside an intact egg. The Demotic describes Ra’s sensory knowledge; the Greek uses Helios and then Zeus and introduces spirit in place of some of that detail. A recognizable passage crossed languages even though its account of divine perception changed. The exact Demotic exemplar is unknown.
+
+Berlin’s [Book of Thoth witness P 15499/B](https://search.smb.museum/object/obj-4192020) instead gives us a Demotic learner and mentor. In [Corpus Hermeticum IV §§3–4](https://doi.org/10.1017/CBO9781107050075.007), Hermes teaches a pupil and recounts an invitation to immerse in a bowl of mind. Both offer concrete ways to compare who receives knowledge, but no matching Greek translation of this Demotic witness has been established. The cases show the difference between evidence of transmission and evidence that traditions can be compared.
+
+<a id="co-collection-and-reader-choice"></a>
+
+### What Egyptian readers could put together
+
+[Codex Tchacos](#three-kinds-of-evidence-same-book-same-prayer-changed-speaker) contains the First Apocalypse of James and fragments of Hermetic rebirth material related to Corpus Hermeticum XIII. The Prayer of Thanksgiving is a different work, in Nag Hammadi Codex VI. Its [scribal note, VI 65.8–14](https://www.rexresearch1.com/DeadSeaScrolls/NagHammadiLibraryEnglishDefinitiveTranslationRobinson.pdf#page=345), shows a copyist choosing what to send from a larger body of writings and considering what the readers may already have.
+
+Pattern Theology proposes that some heirs of Gnostic reading circles could have taken up or recombined with an already available Hermetic practice. The codex and copyist establish that Egyptian readers could collect across these texts and choose what to pass on; they do not identify the previous generation of a given reader. [Who authorizes the scribes?](who-authorizes-the-scribes.html#qumran-rule-variants) follows the same question about permission to teach back to an earlier, materially different set of witnesses.
+
 ## Continue in the Wiki
 
 - [Onias, Egypt and priestly continuity](/theology-wiki/san-reader.html?page=onias-egypt-and-priestly-continuity) · The documented carriers are a control for the proposed route.
