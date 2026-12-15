@@ -115,6 +115,8 @@ Evidence that would favor Micah’s **decentering hypothesis** is not merely a H
 
 ### Four ways a teaching changes hands
 
+For the earlier setting, compare [Egypt before the Temple fell](../who-authorizes-the-scribes.html#egypt-before-the-temple-fell) and [authority handed to a teacher](../who-authorizes-the-scribes.html#authority-handed-to-a-teacher).
+
 In the [Discourse on the Eighth and Ninth, NHC VI,6](https://www.studylight.org/historical-writings/nag-hammadi/discourse-on-the-eighth-and-ninth.html), Hermes tells a student to write the revelation for the sanctuary at Diospolis, with an oath governing its use (pp. 61–63). Custody still matters, but the setting is Egyptian. The dialogue calls the pupil a son and makes prayer and vision part of the instruction. Ascent to the eighth and ninth realms is something the learner undergoes, not merely a pedigree he inherits. [The Prayer of Thanksgiving, VI,7](https://www.studylight.org/historical-writings/nag-hammadi/prayer-of-thanksgiving.html) thanks the divine for mind, speech and knowledge and values knowing while embodied. [Asclepius, VI,8](https://www.studylight.org/historical-writings/nag-hammadi/asclepius.html) imagines the loss of Egyptian worship without making that loss the end of the cosmos. Read together, the three works offer distinct answers about custody, succession, disaster and crossing a boundary.
 
 <a id="flood-and-fire-reversed"></a>
