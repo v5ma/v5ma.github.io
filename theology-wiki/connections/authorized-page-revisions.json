@@ -610,6 +610,20 @@
       "after": "2b12a2f361c9e689b3098edd32f59fec74e10cf4933f9ebc831252054319bed1",
       "baseRevision": "ce5bd8caa65e1f7475055e1afa02d29412696d36",
       "reason": "Add Christology and guarded instruction discovery paths to the Theology Wiki"
+    },
+    {
+      "path": "theology-wiki/index.html",
+      "before": "3e5f4439bcbf668b2e6fe65330437b549b2be70fae1ac45a7a7d64173d1a80c4",
+      "after": "39b7269e2ec485764e72dd15d884aeb0d532a64000b20519432f5c5a0998a1d9",
+      "baseRevision": "fb8dc744e93b37f5f8b63ebfad6fca1825e89d06",
+      "reason": "Preserve the existing truth-statement boundary when inserting the study links"
+    },
+    {
+      "path": "theology-wiki/san-reader.html",
+      "before": "2b12a2f361c9e689b3098edd32f59fec74e10cf4933f9ebc831252054319bed1",
+      "after": "5cfb65f791406393b8eff3d7a77d6218729df6334e598d023b11eee70549387a",
+      "baseRevision": "fb8dc744e93b37f5f8b63ebfad6fca1825e89d06",
+      "reason": "Preserve the existing truth-statement boundary when inserting the study links"
     }
   ]
 }
