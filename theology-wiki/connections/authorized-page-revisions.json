@@ -624,6 +624,27 @@
       "after": "5cfb65f791406393b8eff3d7a77d6218729df6334e598d023b11eee70549387a",
       "baseRevision": "fb8dc744e93b37f5f8b63ebfad6fca1825e89d06",
       "reason": "Preserve the existing truth-statement boundary when inserting the study links"
+    },
+    {
+      "path": "theology-wiki/index.html",
+      "before": "39b7269e2ec485764e72dd15d884aeb0d532a64000b20519432f5c5a0998a1d9",
+      "after": "33a07541c02211446fdb7479ab944e2a0cd1adc83f7118dd627dc7cf83bf642c",
+      "baseRevision": "acb88f801be4cd407275adf33feae5d10378325f",
+      "reason": "Feature the approved Plain Speak edition; preserve the earlier verse comparison as an archive."
+    },
+    {
+      "path": "theology-wiki/purpose/index.html",
+      "before": "7e8e00bcd803ac8191e35b7744720451cc08c5281376ccc94edb3376727645b5",
+      "after": "04365decd5bbadae6429cf01521d89132c74da9599300bb546ac8bbc93dd8b00",
+      "baseRevision": "acb88f801be4cd407275adf33feae5d10378325f",
+      "reason": "Feature the approved Plain Speak edition; preserve the earlier verse comparison as an archive."
+    },
+    {
+      "path": "theology-wiki/san-reader.html",
+      "before": "5cfb65f791406393b8eff3d7a77d6218729df6334e598d023b11eee70549387a",
+      "after": "7cae41779cdff34b854b896bff42c3af4960bbbd3c261329af56d9a18ae26af9",
+      "baseRevision": "acb88f801be4cd407275adf33feae5d10378325f",
+      "reason": "Feature the approved Plain Speak edition; preserve the earlier verse comparison as an archive."
     }
   ]
 }
