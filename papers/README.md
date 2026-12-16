@@ -1,5 +1,7 @@
 # Micah Blumberg Research Papers 1–118
 
+**New preprint:** [Super Information Theory (Version 83), R4.1: main paper and companion collection](companions/super-information-theory-v83-20261216/) · 16 December 2026
+
 This folder contains exact, checksum-verified copies of the current public PDF for Papers 1–118 as of September 23, 2026.
 
 - Searchable catalog: [pub.svgn.io](https://pub.svgn.io/)
