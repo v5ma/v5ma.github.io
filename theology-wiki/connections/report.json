@@ -1,26 +1,26 @@
 {
-  "pages": 647,
-  "servedPageAddresses": 650,
+  "pages": 649,
+  "servedPageAddresses": 652,
   "aliases": {
     "static:alternative-inheritances-20261109/index.html": "static:alternative-inheritances-20261109/alternative-inheritances.html",
     "static:clouds-and-millennium-20261109/index.html": "static:clouds-and-millennium-20261109/clouds-and-millennium.html",
     "static:rppa-power-20261109/index.html": "static:rppa-power-20261109/rppa-battles-economic-power-and-gaza.html"
   },
   "readerPages": 443,
-  "standalonePages": 207,
-  "directedConnections": 9492,
-  "reciprocalPairs": 4746,
+  "standalonePages": 209,
+  "directedConnections": 9718,
+  "reciprocalPairs": 4859,
   "minimum": 0,
   "median": 9,
-  "maximum": 92,
+  "maximum": 94,
   "at100": 0,
-  "under12": 367,
+  "under12": 366,
   "zero": 117,
   "linkTypes": {
-    "Existing reading link": 794,
-    "Shared subject": 6890,
+    "Existing reading link": 806,
+    "Shared subject": 7096,
     "Develops the argument": 218,
-    "Linked from": 684,
+    "Linked from": 692,
     "conceptual connection": 10,
     "related comparison": 260,
     "introduces": 7,
@@ -244,12 +244,6 @@
       "reason": "Only these supported connections were found; no quota padding"
     },
     {
-      "id": "reader:biblical-resurrection-interpretations",
-      "title": "Biblical Resurrection Interpretations",
-      "connections": 4,
-      "reason": "Only these supported connections were found; no quota padding"
-    },
-    {
       "id": "reader:blue-fascism-explained",
       "title": "Blue fascism explained",
       "connections": 0,
@@ -307,12 +301,6 @@
       "id": "reader:cheese-varieties-from-milk",
       "title": "Cheese Varieties from Milk",
       "connections": 1,
-      "reason": "Only these supported connections were found; no quota padding"
-    },
-    {
-      "id": "reader:christian-view-of-death",
-      "title": "Christian view of death",
-      "connections": 4,
       "reason": "Only these supported connections were found; no quota padding"
     },
     {
@@ -428,12 +416,6 @@
       "title": "Document review",
       "connections": 0,
       "reason": "No qualifying narrow-topic or authored relationship in available text"
-    },
-    {
-      "id": "reader:earlier-teacher-displaced-biography",
-      "title": "Earlier-Teacher and Displaced-Biography Hypothesis",
-      "connections": 4,
-      "reason": "Only these supported connections were found; no quota padding"
     },
     {
       "id": "static:comparative-religion/abrahamic-inheritance/groups/early-jesus-movement.html",
@@ -1416,7 +1398,7 @@
     {
       "id": "reader:voice-in-the-wilderness",
       "title": "Voice in the Wilderness",
-      "connections": 2,
+      "connections": 3,
       "reason": "Only these supported connections were found; no quota padding"
     },
     {

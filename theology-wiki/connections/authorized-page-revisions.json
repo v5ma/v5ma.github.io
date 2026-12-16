@@ -589,6 +589,27 @@
       "after": "0f83a6433b10f356362f8a87e6ed4d3f991361d7d258734f83e47bdcdc5d1431",
       "baseRevision": "8d1e7bd966c2f6e833c4623c2e8d840d2758e1cc",
       "reason": "Record the approved Constantine and Donation source comparison; no historical archive files changed."
+    },
+    {
+      "path": "theology-wiki/index.html",
+      "before": "ae0bf7b46d1b1a9c9a46dbf607a3b2d4a813e5a2fa477262315f3b48707f90cb",
+      "after": "3e5f4439bcbf668b2e6fe65330437b549b2be70fae1ac45a7a7d64173d1a80c4",
+      "baseRevision": "ce5bd8caa65e1f7475055e1afa02d29412696d36",
+      "reason": "Add Christology and guarded instruction discovery paths to the Theology Wiki"
+    },
+    {
+      "path": "theology-wiki/purpose/index.html",
+      "before": "5dd51a3f527673b32ba95eec60ab942a62b749315c66640a689c7d12529f730c",
+      "after": "7e8e00bcd803ac8191e35b7744720451cc08c5281376ccc94edb3376727645b5",
+      "baseRevision": "ce5bd8caa65e1f7475055e1afa02d29412696d36",
+      "reason": "Add Christology and guarded instruction discovery paths to the Theology Wiki"
+    },
+    {
+      "path": "theology-wiki/san-reader.html",
+      "before": "1c1d62f7b81a017800ac3fe2693b625c25862128fd37e13aad4b6178dbf473d1",
+      "after": "2b12a2f361c9e689b3098edd32f59fec74e10cf4933f9ebc831252054319bed1",
+      "baseRevision": "ce5bd8caa65e1f7475055e1afa02d29412696d36",
+      "reason": "Add Christology and guarded instruction discovery paths to the Theology Wiki"
     }
   ]
 }
