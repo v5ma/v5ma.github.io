@@ -71,6 +71,8 @@ Edwin Judge's 1991 note explores how an Ephesian market-entry test could be imag
 
 Nor should “Roman trade guilds” become a substitute for the missing evidence. A historically adequate guild claim needs a named association, place, date and evidence for its cultic or commercial requirements. Commercial pressure, exclusion from one association, a ritual test at a particular entrance and an imperial prohibition on all trade are different claims. The consulted note does not establish the universal proposition.
 
+To test this narrower mechanism, use the [allegiance and market-access rule](/theology-wiki/contested-inheritance/allegiance-and-market-access.html#what-has-to-be-connected). It asks for evidence that refusing a specific demand actually blocks a stated economic activity. A case can meet that test without matching every feature of Revelation 13.
+
 This correction leaves room for Micah's prototype hypothesis, but it does not prove it. Lack of documentation for a literal universal mechanism could also fit symbolic intensification, local pressures or a literary critique of imperial allegiance. It therefore does not demonstrate that every first-century interpretation is false, or that a future literal fulfillment must follow. The AD 70 claim also needs care: full preterism, partial preterism and historical readings centered on Roman Asia are not interchangeable positions.
 
 The constructive RPPA question remains valuable: under what independently specified circumstances does political or religious allegiance become a condition of economic participation? That question is more exact than identifying the mark with any account, coin, biometric identifier or technology one finds alarming.
