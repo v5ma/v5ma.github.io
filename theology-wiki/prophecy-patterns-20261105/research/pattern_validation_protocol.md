@@ -111,6 +111,8 @@ For causal estimates, distinguish pre-existing confounders from mediators. Adjus
 
 Start with one tractable component, not a universal history model: **Does a fixed escalation-and-vulnerability score improve 12-month food-access forecasts?**
 
+The [allegiance and market-access test](/theology-wiki/contested-inheritance/allegiance-and-market-access.html#what-has-to-be-connected) asks a different question: does refusing a documented demand actually block economic participation? That evidence review is separate from the food-access forecast proposed here.
+
 Before looking at test outcomes, freeze:
 
 1. One versioned conflict dataset, a coverage period, and a rule for including all eligible country-periods. Specify border changes and international conflicts.

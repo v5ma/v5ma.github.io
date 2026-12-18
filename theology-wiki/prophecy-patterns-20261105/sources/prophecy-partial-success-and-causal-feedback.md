@@ -91,6 +91,8 @@ My suggestion that advanced brain-computer interfaces might eventually character
 
 The prophecy project does not need to wait for exhaustive neural decoding. Its immediate targets are publicly expressed interpretations and observable consequences. A limited measurement can be useful without exhausting everything a thought means.
 
+The [allegiance and market-access test](/theology-wiki/contested-inheritance/allegiance-and-market-access.html#what-has-to-be-connected) applies this distinction to a specific case: record whether a demand was enforced and whether an intervention stopped it. A remedy can change what happens without making a forecast correct.
+
 ## Forecasting does not require predicting every event
 
 The decisive correction is that a useful prediction need not contain every surprise. A model may estimate the probability of a broad development over a declared period and perform better than a baseline while still missing many individual events.
