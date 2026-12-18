@@ -26,6 +26,7 @@
     'gmirkin-hellenistic-bible-theory': ['cross-cultural-references-and-polemics.html','Current editorial direction','This older item is retained as an archived discussion. Its dating theory is not used in the current studies.'],
   };
   const passageRows = {
+    'james-and-contested-succession': ['Leadership and revelation need not have one holder','james-witnesses-and-carriers.html#who-chose-james-in-each-account','Compare who chose James in each account','Being chosen to lead and receiving a private teaching are separate claims. The sources do not all name the same chooser.'],
     'onias-egypt-and-priestly-continuity': [
       ['Josephus preserves disagreements inside the evidence','onias-to-hermetic-witnesses.html#which-onias-founded-the-temple','Compare the two Onias founder accounts','Read the son of Simon in War beside the younger Onias in Antiquities.'],
       ['After the sanctuary closes','onias-to-hermetic-witnesses.html#when-rome-closed-the-sanctuary','Check when the sanctuary closed','Separate Vespasian’s order and the successive closures from the Trajanic revolt decades later.'],
