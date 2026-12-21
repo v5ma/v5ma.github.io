@@ -304,10 +304,22 @@ compact_graph={'version':1,'encoding':'tables-v1','aliases':aliases,'policy':pol
 outputs={'data.json':json.dumps(compact_graph,ensure_ascii=False,separators=(',',':'))+'\n'}
 by_bucket=defaultdict(list)
 for p in pages:by_bucket[p['directory']].append(p)
+# Preserve released fragment URLs when an alphabetical bucket is repaginated.
+legacy_bookmarks={
+    'b-2.html': ('p-3755793f2a81',),
+    'b-3.html': ('p-c2130d05c3a2',),
+}
+def moved_bookmarks(filename, page_by_anchor):
+    return ''.join(
+        '<p id="'+anchor+'">This bookmark moved: <a href="'+esc(p['directory'])+'#'+anchor+'">'+esc(p['title'])+'</a>.</p>'
+        for anchor in legacy_bookmarks.get(filename, ())
+        if (p := page_by_anchor.get(anchor)) and p['directory'] != filename
+    )
+pages_by_anchor={p['anchor']:p for p in pages}
 for filename,group in by_bucket.items():
     intro='<p>Read a connection as a route into another argument, not as proof of agreement. Existing editorial links appear before shared-subject comparisons. All '+str(len(group))+' page sections below are available without JavaScript.</p>'
     toc='<nav aria-label="Pages in this group"><ul>'+''.join('<li><a href="#'+p['anchor']+'">'+esc(p['title'])+'</a> ('+str(len(p['links']))+')</li>' for p in group)+'</ul></nav>'
-    outputs[filename]=shell('Connections: '+filename[0].upper(),intro+toc+''.join(section(p) for p in group))
+    outputs[filename]=shell('Connections: '+filename[0].upper(),intro+moved_bookmarks(filename,pages_by_anchor)+toc+''.join(section(p) for p in group))
 rows=''.join('<li data-title="'+esc(norm(p['title']+' '+p['summary']+' '+p['kind']+' '+' '.join(topic_by_id[t]['label'] for t in matches[p['id']])))+'"><a href="'+p['directory']+'#'+p['anchor']+'">'+esc(p['title'])+'</a><span> '+esc(p['kind'])+' · '+str(len(p['links']))+' connections</span></li>' for p in pages)
 intro='<p><a href="../discover/index.html">Find a study across the wiki</a> · Search titles, topics and study headings, or follow a reading route.</p><p>A single reading network for the archived conversations, developed articles, and standalone studies. Every recommendation has a reason. Up to 100 per page is a ceiling, never a target.</p><p>'+esc(policy['meaning'])+'</p><p>'+esc(policy['archiveScope'])+'</p><label for="wc-search">Find a page, subject or study</label><input id="wc-search" type="search" placeholder="Try RPPA, Samaritan, Gaza, or Qumran"><p id="wc-search-status" role="status">'+str(len(pages))+' pages</p><ul id="wc-directory-list">'+rows+'</ul><p><a href="report.json">Coverage and exceptions</a> · <a href="method.html">How connections are selected</a></p>'
 outputs['index.html']=shell('Explore the wiki’s connections',intro,'<script defer src="directory.js"></script>')
