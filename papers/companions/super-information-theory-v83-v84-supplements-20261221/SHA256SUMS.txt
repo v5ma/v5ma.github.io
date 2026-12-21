@@ -1,0 +1,6 @@
+0e293ff7fa9d78240b37a92174bebefda0bc4a56c508e0ad344aa28f13294fe2  README.md
+2699d8e3266e4e1ace181d0438646faccd501f44fd84c7b2e22ff2d461c6eb4f  SIT83-84-C01-Mathematics-and-Formal-Verification-20261221.zip
+d3c39eec7c3bf6f6d66c3762edfaa9fcef95c7c4209eed2fe39d467516bacfc3  SIT83-84-C02-Galactic-Dynamics-20261221.zip
+92080c9ca67f496d5ac5f6b40fcf0c59f6dd4f4ad6b2c6731d3e92cf2395af89  SIT83-84-C03-Condensation-and-Island-B-20261221.zip
+0639774ee6475a79f9b39e09d6be24fede43a1195d7b3c14aa0d804b60637f4b  SIT83-84-C04-Cosmology-and-Dark-Energy-20261221.zip
+e0d5ec8426c792f3279c6874d9258bb3326281e06dda3376caa4570d1e23ef24  SIT83-84-C05-Computational-Replication-20261221.zip

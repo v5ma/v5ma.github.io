@@ -4,6 +4,8 @@
 
 **New preprint:** [Super Information Theory (Version 83), R4.1: main paper and companion collection](companions/super-information-theory-v83-20261216/) · 16 December 2026
 
+**Supplements:** [Super Information Theory (Versions 83–84): five supplementary research collections](companions/super-information-theory-v83-v84-supplements-20261221/) · 7 December research snapshot · 21 December 2026 public edition
+
 This folder contains exact, checksum-verified copies of the current public PDF for Papers 1–118 as of September 23, 2026.
 
 - Searchable catalog: [pub.svgn.io](https://pub.svgn.io/)
