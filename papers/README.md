@@ -1,6 +1,6 @@
 # Micah Blumberg Research Papers 1–118
 
-**New preprint:** [Super Information Theory 84: Reciprocal Evolution](companions/super-information-theory-v84-20261221/) · 21 December 2026
+**New preprint:** [Super Information Theory (Version 84): Reciprocal Evolution](companions/super-information-theory-v84-20261221/) · 21 December 2026 · [DOI: 10.5281/zenodo.25476777](https://doi.org/10.5281/zenodo.25476777)
 
 **New preprint:** [Super Information Theory (Version 83), R4.1: main paper and companion collection](companions/super-information-theory-v83-20261216/) · 16 December 2026
 
