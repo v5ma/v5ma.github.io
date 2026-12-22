@@ -6,6 +6,8 @@
 
 Daniel’s vision does not collapse every authority into one bearer. In [Daniel 7:9–14, 18, 26–27](https://ebible.org/engwebp/DAN07.htm), the humanlike figure approaches the Ancient of Days and receives dominion after beastlike powers have held sway. The interpreting scene gives the kingdom to the holy ones or their people. An individual representative and the community represented need not be rivals as readings, but neither reading makes the recipient identical to the one who grants authority. The movement with the clouds in the vision is toward the court, not a statement that the figure comes down to earth. A later passage reusing clouds need not carry forward the entire spatial or political setting.
 
+The [Daniel comparison](/theology-wiki/big-religious-history-20261202/jesus-scripture-and-coming-son-of-man.html#daniel-supplies-a-political-and-moral-scene) distinguishes receiving dominion from granting it; the [Mark comparison](/theology-wiki/big-religious-history-20261202/jesus-scripture-and-coming-son-of-man.html#mark-also-presents-an-identification) distinguishes literary identification from historical inference.
+
 | Passage | What the text actually does | What a historical inference would have to add |
 |---|---|---|
 | [Mark 8:38](https://ebible.org/engwebp/MRK08.htm) | Distinguishes shame about the present speaker and his words from the future Son of Man’s response. | The split between voices is compatible with two figures. It is also compatible with one speaker distinguishing present rejection from future vindication. Third-person grammar alone does not decide. |
@@ -21,6 +23,8 @@ The scriptural learning claim has its own evidence. [Mark 12:28–34](https://eb
 ## II. What would Jesus object to: the picture, the act of adoration, or the declaration behind it?
 
 The strongest version of the challenge concerns making Jesus’s likeness a focus of worship **as God**, against his own orientation toward the God of Israel. [Exodus 20:3–6](https://ebible.org/engwebp/EXO20.htm) couples the prohibition of an idol with refusing to bow down to or serve it. [Deuteronomy 4:12, 15–19](https://ebible.org/engwebp/DEU04.htm) makes a distinct point: Israel heard a voice at Horeb but saw no form, so it should not manufacture a likeness to stand for what it did not see. These are stronger grounds for testing a visual claim about God than a bare assertion that a cross-shaped thing is a graven image.
+
+The [Mark comparison](/theology-wiki/big-religious-history-20261202/jesus-scripture-and-coming-son-of-man.html#mark-also-presents-an-identification) establishes a narrative identification, not a documented answer by Jesus to the later question of image worship.
 
 The adverse evidence is within the Torah itself. [Exodus 25:18–22](https://ebible.org/engwebp/EXO25.htm) commands cherubim on the ark’s cover. They belong to sacred space without being portraits of God. In [Numbers 21:8–9](https://ebible.org/engwebp/NUM21.htm) a bronze serpent is made and used for healing; [2 Kings 18:4](https://ebible.org/engwebp/2KI18.htm) reports its later destruction because people burned incense to it. The contrast makes the inquiry practical. The object’s origin, what it represents, the actions performed toward it and what the person thinks they are addressing need not stay the same over time. A cross used to remember an execution, a depiction used to teach, a liturgical gesture of honor, and worship owed to God should therefore be compared rather than treated as one act.
 

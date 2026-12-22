@@ -28,6 +28,8 @@ This gives the historical inquiry a precise shape. One may argue that some sayin
 
 The result is an open comparison between a teacher announcing another agent of judgment, a teacher speaking indirectly about his own vindication, and a Gospel author arranging received sayings into a unified portrait. These models have different implications. A literary identification within Mark is directly observable; the reconstruction of Jesus' earlier self-understanding requires further historical judgment.
 
+Being represented as the coming agent, treated as divine, and worshipped through a likeness are three different claims. Compare the [five Gospel passage readings](/theology-wiki/contested-inheritance/jesus-coming-judge-and-crucifix.html#i-a-teacher-who-announces-judgment-or-the-judge-speaking-about-his-future), then [distinguish the crucifix image from the act of adoration](/theology-wiki/contested-inheritance/jesus-coming-judge-and-crucifix.html#ii-what-would-jesus-object-to-the-picture-the-act-of-adoration-or-the-declaration-behind-it).
+
 ## Scriptural learning as an interpretive practice
 
 The description of Jesus as a Hebrew Bible scholar becomes most useful when it names a demonstrated activity: interpreting Israel's scriptures in disputes about how people should live. In Mark 12:28-34, the answer about the greatest commandments brings together love of God from Deuteronomy and love of neighbor from Leviticus. The scribe's response places those commitments above offerings, and Jesus answers in terms of proximity to God's kingdom. [5]
@@ -46,7 +48,7 @@ The hoped-for outcome is a form of religious maturity: readers can value Jesus' 
 
 ## Continue the inquiry
 
-Read [Jesus, the coming judge, and the image on the cross](../contested-inheritance/jesus-coming-judge-and-crucifix.html) to compare the Gospel passages and distinguish an image from its use in worship.
+Read [Jesus, the coming judge, and the image on the cross](/theology-wiki/contested-inheritance/jesus-coming-judge-and-crucifix.html#i-a-teacher-who-announces-judgment-or-the-judge-speaking-about-his-future) to compare the Gospel passages and distinguish an image from its use in worship.
 
 ## Sources and access notes
 
