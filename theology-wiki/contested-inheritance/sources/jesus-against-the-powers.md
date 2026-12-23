@@ -45,6 +45,10 @@ The closest Jewish control is the *Community Rule*. In **1QS VIII.5–10 and IX.
 
 [Mark 2:1–12](https://www.biblegateway.com/passage/?search=Mark+2%3A1-12&version=NRSVUE) portrays Jesus forgiving a paralytic during the ministry without narrating an offering; the dispute concerns his authority to forgive. [Matthew 6:12–15](https://bible.usccb.org/bible/matthew/6) connects the Father's forgiveness with how people forgive others. These support a positive thesis stronger than merely noting the absence of a later formula: God’s forgiveness already appears in relationships and acts. Conversely, neither passage answers whether its evangelist can also see the death as saving. In [Hebrews 10:5–18](https://bible.usccb.org/bible/hebrews/10) obedience displaces repeated offerings **through** one definitive offering. That is a useful adverse example: a single writer can reject a system of repeated sacrifice and center a sacrificial account of Jesus at the same time. Hebrews is treated here as its own voice, not as a letter by Paul.
 
+#### Clementine baptism and Qumran {#clementine-baptism-and-qumran}
+
+A later narrative makes the contrast explicit: [*Recognitions* I.39 and I.55](https://www.newadvent.org/fathers/080401.htm) presents baptism invoking the Prophet's name as a replacement for animal sacrifice, and depicts the high priest opposing it. [1QS III.4–9](https://intertextual.bible/read/1qs) supplies a different rule about purification: water alone does not cleanse a person who rejects the divine ordinances. Read it with IX.3–6, where communal life and atonement do not require animal flesh. The parallels concern the work of purification, not identical ritual prescriptions. For the narrative setting and its contrast with the Teacher of Righteousness, follow [the Jericho comparison](james-witnesses-and-carriers.html#jericho-baptism-and-sacrifice).
+
 ### The comparison depends on what the rite or death actually does
 
 | Test on the same question | Strongest positive witness | Adverse or narrowing witness | Result |
