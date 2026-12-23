@@ -1,0 +1,45 @@
+{
+  "schema": "theology-standalone-reading-additions/v1",
+  "scope": "December 17 market access link and paragraph; exact published revision 89012629, preserved November/December base receipt.",
+  "records": [
+    {
+      "path": "sources/rppa-battles-economic-power-and-gaza.md",
+      "kind": "source",
+      "baseRevision": "89012629^",
+      "beforeSha256": "5894b54e83f09ae0e7671eeaa19db0b68f2b307ed7a00611c206edcbbbf6a29f",
+      "afterSha256": "2c84dd0a479cd8149655447c2a0c730cd8cfd0aafe94a811b1e10728e5764acf",
+      "insertions": [
+        {
+          "anchor": "\nNor should “Roman trade guilds” become a substitute for the missing evidence. A historically adequate guild claim needs a named association, place, date and evidence for its cultic or commercial requirements. Commercial pressure, exclusion from one association, a ritual test at a particular entrance and an imperial prohibition on all trade are different claims. The consulted note does not establish the universal proposition.\n",
+          "addition": "\nTo test this narrower mechanism, use the [allegiance and market-access rule](/theology-wiki/contested-inheritance/allegiance-and-market-access.html#what-has-to-be-connected). It asks for evidence that refusing a specific demand actually blocks a stated economic activity. A case can meet that test without matching every feature of Revelation 13.\n"
+        }
+      ]
+    },
+    {
+      "path": "index.html",
+      "kind": "page",
+      "baseRevision": "89012629^",
+      "beforeSha256": "0e9fc7df4bcf9d42d6025d03dcca2bbeeeb4eed600839b99b657f40ea9b93229",
+      "afterSha256": "0d36d3bd5ee19d5ba0e25fa6b01a3bffbb598bbe080bf52a2bff2aa809aa9e36",
+      "insertions": [
+        {
+          "anchor": "<p>Edwin Judge&#39;s 1991 note explores how an Ephesian market-entry test could be imagined from ancient practices. He explicitly says there is no evidence that this proposed test was actually applied then. His parallels range across periods and types of mark. The article supports historical plausibility as an interpretive question; it does not document an empire-wide first-century law requiring a bodily mark for every purchase. <a class=\"citation\" href=\"#ref-9\" aria-label=\"Source 9\">[9]</a></p>\n<p>Nor should “Roman trade guilds” become a substitute for the missing evidence. A historically adequate guild claim needs a named association, place, date and evidence for its cultic or commercial requirements. Commercial pressure, exclusion from one association, a ritual test at a particular entrance and an imperial prohibition on all trade are different claims. The consulted note does not establish the universal proposition.</p>\n",
+          "addition": "<p>To test this narrower mechanism, use the <a href=\"/theology-wiki/contested-inheritance/allegiance-and-market-access.html#what-has-to-be-connected\">allegiance and market-access rule</a>. It asks for evidence that refusing a specific demand actually blocks a stated economic activity. A case can meet that test without matching every feature of Revelation 13.</p>\n"
+        }
+      ]
+    },
+    {
+      "path": "rppa-battles-economic-power-and-gaza.html",
+      "kind": "page",
+      "baseRevision": "89012629^",
+      "beforeSha256": "0e9fc7df4bcf9d42d6025d03dcca2bbeeeb4eed600839b99b657f40ea9b93229",
+      "afterSha256": "0d36d3bd5ee19d5ba0e25fa6b01a3bffbb598bbe080bf52a2bff2aa809aa9e36",
+      "insertions": [
+        {
+          "anchor": "<p>Edwin Judge&#39;s 1991 note explores how an Ephesian market-entry test could be imagined from ancient practices. He explicitly says there is no evidence that this proposed test was actually applied then. His parallels range across periods and types of mark. The article supports historical plausibility as an interpretive question; it does not document an empire-wide first-century law requiring a bodily mark for every purchase. <a class=\"citation\" href=\"#ref-9\" aria-label=\"Source 9\">[9]</a></p>\n<p>Nor should “Roman trade guilds” become a substitute for the missing evidence. A historically adequate guild claim needs a named association, place, date and evidence for its cultic or commercial requirements. Commercial pressure, exclusion from one association, a ritual test at a particular entrance and an imperial prohibition on all trade are different claims. The consulted note does not establish the universal proposition.</p>\n",
+          "addition": "<p>To test this narrower mechanism, use the <a href=\"/theology-wiki/contested-inheritance/allegiance-and-market-access.html#what-has-to-be-connected\">allegiance and market-access rule</a>. It asks for evidence that refusing a specific demand actually blocks a stated economic activity. A case can meet that test without matching every feature of Revelation 13.</p>\n"
+        }
+      ]
+    }
+  ]
+}

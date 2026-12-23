@@ -55,7 +55,12 @@
       "title": "From Qumran to Nag Hammadi: what carried forward?",
       "href": "../contested-inheritance/james-reader.html",
       "summary": "Egyptian witnesses show a teaching attributed to James circulated. Compare the continuity conjecture about Qumran and Nag Hammadi separately.",
-      "category": "Evidence reader"
+      "category": "Evidence reader",
+      "related": {
+        "href": "../contested-inheritance/james-witnesses-and-carriers.html#a-closer-look-at-leaf-g",
+        "title": "Check what survives on the Greek leaf",
+        "after": ", including which words are restored."
+      }
     },
     {
       "date": "2026-12-08",

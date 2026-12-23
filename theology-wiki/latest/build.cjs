@@ -19,6 +19,14 @@ function validate(manifest) {
     assert.equal(url.origin, 'https://wiki.example');
     assert.ok(url.pathname.startsWith('/theology-wiki/'));
     assert.ok(!seen.has(e.href), 'Duplicate entry'); seen.add(e.href);
+    if (e.related !== undefined) {
+      assert.ok(e.related && typeof e.related === 'object' && !Array.isArray(e.related));
+      for (const key of ['href','title','after']) assert.ok(typeof e.related[key] === 'string' && e.related[key].trim(), key);
+      assert.match(e.related.href, /^\.\.\/(?:[a-z0-9-]+\/)*[a-z0-9-]+\.html#[a-z0-9-]+$/);
+      const target = new URL(e.related.href, 'https://wiki.example/theology-wiki/latest/');
+      assert.equal(target.origin, 'https://wiki.example');
+      assert.ok(target.pathname.startsWith('/theology-wiki/'));
+    }
   }
   return manifest;
 }
@@ -26,7 +34,7 @@ function render(manifest) {
   validate(manifest);
   const dates = [...new Set(manifest.entries.map(e => e.date))];
   const dateLabel = d => new Intl.DateTimeFormat('en-US', {year:'numeric',month:'long',day:'numeric',timeZone:'UTC'}).format(new Date(d+'T00:00:00Z'));
-  const groups = dates.map(d => `<section class="release" aria-labelledby="release-${d}">\n<h2 id="release-${d}"><time datetime="${d}">${dateLabel(d)}</time></h2>\n<ul class="entries">\n${manifest.entries.filter(e => e.date === d).map(e => `<li class="entry"><div class="meta"><span class="badge ${e.kind.toLowerCase()}">${e.kind}</span><span>${escape(e.category)}</span></div><h3><a href="${escape(e.href)}">${escape(e.title)}</a></h3><p>${escape(e.summary)}</p></li>`).join('\n')}\n</ul>\n</section>`).join('\n');
+  const groups = dates.map(d => `<section class="release" aria-labelledby="release-${d}">\n<h2 id="release-${d}"><time datetime="${d}">${dateLabel(d)}</time></h2>\n<ul class="entries">\n${manifest.entries.filter(e => e.date === d).map(e => `<li class="entry"><div class="meta"><span class="badge ${e.kind.toLowerCase()}">${e.kind}</span><span>${escape(e.category)}</span></div><h3><a href="${escape(e.href)}">${escape(e.title)}</a></h3><p>${escape(e.summary)}</p>${e.related ? `<p><a href="${escape(e.related.href)}">${escape(e.related.title)}</a>${escape(e.related.after)}</p>` : ''}</li>`).join('\n')}\n</ul>\n</section>`).join('\n');
   return `<!doctype html>
 <html lang="en">
 <head>

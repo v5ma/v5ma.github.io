@@ -8,7 +8,7 @@ function integrate(s){const clean=s.replace(tag,'');const anchor=clean.includes(
 function build(check=false){
  const cfg=require('./manifest.json'),known=new Set(require('../data/page-index.json').map(p=>p.slug));
  for(const c of cfg.connections)if(!known.has(c.slug))throw Error('Unknown route '+c.slug);
- const source=fs.readFileSync(path.join(root,cfg.source),'utf8'),renderer=createRenderer(known,new Set()),r=renderer.render(source);
+ const source=fs.readFileSync(path.join(root,cfg.source),'utf8'),renderer=createRenderer(known,new Set()),r=renderer.render(source);require('./reading-additions.cjs').verifySource(cfg.source,Buffer.from(source));
  const a=(t,h)=>'<a href="'+esc(h)+'">'+esc(t)+'</a>';
  const prose=r.html.replaceAll('https://wiki.onlyonedevil.com/theology-wiki/san-reader.html?page=','../san-reader.html?page=');
  const search=r.sections.map(s=>({title:cfg.title,heading:s.heading,url:cfg.slug+'.html#'+s.anchor,text:s.text.replace(/\[\[([^\]|]+)\|([^\]]+)\]\]/g,'$2').replace(/\[([^\]]+)\]\([^\s]+\)/g,'$1').replace(/[*`]/g,'').replace(/\s+/g,' ').trim()}));
@@ -16,7 +16,7 @@ function build(check=false){
  const data={...cfg,search};
  const out={[cfg.slug+'.html']:body,'index.html':body,'search-index.json':JSON.stringify(search,null,2)+'\n','search-data.js':'window.RPPA_SEARCH='+JSON.stringify(search).replace(/</g,'\\u003c')+';\n','reader-links.js':'window.RPPA_POWER='+JSON.stringify(data).replace(/</g,'\\u003c')+';\n'+fs.readFileSync(path.join(root,'reader-extension.js'),'utf8')};
  out['build-report.json']=JSON.stringify({schema:1,source:cfg.source,sourceSha256:hash(source),baseRevision:cfg.baseRevision,words:source.split(/\s+/).length,sections:search.length,connections:cfg.connections.length,wikilinks:[...renderer.wikilinks],outputs:Object.entries(out).map(([p,s])=>({path:p,sha256:hash(s)}))},null,2)+'\n';
- for(const [p,s]of Object.entries(out)){const f=path.join(root,p);if(check){if(fs.readFileSync(f,'utf8')!==s)throw Error('Stale '+p);}else fs.writeFileSync(f,s);}
+ for(const [p,s]of Object.entries(out)){const f=path.join(root,p),reading=require('./reading-additions.cjs').approvedPage(p,s);if(check){if(fs.readFileSync(f,'utf8')!==reading)throw Error('Stale '+p);}else fs.writeFileSync(f,reading);}
  for(const p of ['../san-reader.html','../index.html']){const f=path.join(root,p),s=fs.readFileSync(f,'utf8');if(check){if(integrate(s)!==s)throw Error('Missing integration');}else fs.writeFileSync(f,integrate(s));}
  return {words:source.split(/\s+/).length,sections:search.length,connections:cfg.connections.length};
 }

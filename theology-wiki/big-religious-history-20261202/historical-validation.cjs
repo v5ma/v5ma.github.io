@@ -61,9 +61,16 @@ function publicationBytes(root, file) {
     return bytes.toString('utf8').replace(contestedImport, '').replace(latestImport, '')
       .replace('stripBigHistory(stripContested(original), name)', 'original');
   }
+  if (file.startsWith('theology-wiki/rppa-power-20261109/')) {
+    const rel=path.basename(file);
+    if (['build.cjs','index.html','rppa-battles-economic-power-and-gaza.html'].includes(rel)) {
+      return require('../rppa-power-20261109/reading-additions.cjs').historicalBytes(rel,bytes.toString('utf8'));
+    }
+  }
   if (file === 'theology-wiki/rppa-power-20261109/test.cjs') {
-    // This receipt also pins its own test, so reverse these three exact edits.
+    // This receipt also pins its own test, so reverse these exact bounded edits.
     return bytes.toString('utf8').replace(receiptImport, '')
+      .replace("const p=u.startsWith('/theology-wiki/')?path.resolve(__dirname,'../..','.'+u.split(/[?#]/)[0]):path.resolve(__dirname,u.split(/[?#]/)[0])",'const p=path.resolve(__dirname,u.split(/[?#]/)[0])')
       .replace("hash(stripBigHistory(s,p).replace(tag,''))", "hash(s.replace(tag,''))")
       .replace("hash(publicationBytes(path.join(__dirname,'../..'),r.path))", "hash(fs.readFileSync(path.join(__dirname,'../..',r.path)))");
   }

@@ -1,0 +1,88 @@
+{
+  "schema": "theology-standalone-reading-additions/v1",
+  "scope": "December 8 archival pilot and Sword of His Mouth, Tabor comparison, December 17 market access links; immutable November source/build receipt retained, exact later reading additions from published revisions 49183d2a, 685ef51e, b358ef2e and 0e1e7ffb.",
+  "records": [
+    {
+      "path": "sources/prophecy-partial-success-and-causal-feedback.md",
+      "kind": "source",
+      "baseRevision": "0e1e7ffb^",
+      "beforeSha256": "80cf35f4c1dc2e3c5da8387d3ea19fcdc36b500544d1e91df3ef5035fe4afee7",
+      "afterSha256": "7339f642ae2c376a71af9fd273f65e51e63bbdf9d2bb79c3c0ee8392cd2fa75f",
+      "insertions": [
+        {
+          "anchor": "The prophecy project does not need to wait for exhaustive neural decoding. Its immediate targets are publicly expressed interpretations and observable consequences. A limited measurement can be useful without exhausting everything a thought means.\n\n",
+          "addition": "The [allegiance and market-access test](/theology-wiki/contested-inheritance/allegiance-and-market-access.html#what-has-to-be-connected) applies this distinction to a specific case: record whether a demand was enforced and whether an intervention stopped it. A remedy can change what happens without making a forecast correct.\n\n"
+        }
+      ]
+    },
+    {
+      "path": "research/pattern_validation_protocol.md",
+      "kind": "source",
+      "baseRevision": "0e1e7ffb^",
+      "beforeSha256": "12a7d81fbe4902e81b5b8eedcf07550ef4d0d5849ac1272f488a6206b2428f1a",
+      "afterSha256": "d87be01638cf4f4f54fcbd776a7c0fcb4d0a22e714035863ed99889a56efd107",
+      "insertions": [
+        {
+          "anchor": "Start with one tractable component, not a universal history model: **Does a fixed escalation-and-vulnerability score improve 12-month food-access forecasts?**\n\n",
+          "addition": "The [allegiance and market-access test](/theology-wiki/contested-inheritance/allegiance-and-market-access.html#what-has-to-be-connected) asks a different question: does refusing a documented demand actually block economic participation? That evidence review is separate from the food-access forecast proposed here.\n\n"
+        }
+      ]
+    },
+    {
+      "path": "prophecy-partial-success-and-causal-feedback.html",
+      "kind": "page",
+      "baseRevision": "77ab4896",
+      "beforeSha256": "6a5fd43e1eb616e8942cfb8b8e8ea00edb875ebaee18bbeccbd7c10a61423a1a",
+      "afterSha256": "2bbe31025f7b426ce772406de97573f93e294845e8b0af89b8f7de4d16540e5c",
+      "insertions": [
+        {
+          "anchor": "<p>My suggestion that advanced brain-computer interfaces might eventually characterize thought structures belongs to the larger <a href=\"https://wiki.onlyonedevil.com/theology-wiki/san-reader.html?page=computational-divine-immanence\">computational inquiry</a>. It is not a present demonstration that every belief can be read from neural phase relations. Nor would detecting a belief establish its referent. A neural record of expecting a war would be evidence about the expectation; the war and its causes would still need their own records.</p>\n<p>The prophecy project does not need to wait for exhaustive neural decoding. Its immediate targets are publicly expressed interpretations and observable consequences. A limited measurement can be useful without exhausting everything a thought means.</p>\n",
+          "addition": "<p>The <a href=\"/theology-wiki/contested-inheritance/allegiance-and-market-access.html#what-has-to-be-connected\">allegiance and market-access test</a> applies this distinction to a specific case: record whether a demand was enforced and whether an intervention stopped it. A remedy can change what happens without making a forecast correct.</p>\n"
+        }
+      ]
+    },
+    {
+      "path": "pattern-validation-protocol.html",
+      "kind": "page",
+      "baseRevision": "77ab4896",
+      "beforeSha256": "0a02711336666e22b6dd97b85eb2bc4d2436d73fe9b3c562d37ea958aff3905c",
+      "afterSha256": "26ebac2667fb47e938ecf585991a5037e0818aaadccb29309d81d045547f43d4",
+      "insertions": [
+        {
+          "anchor": "<p>The claim of permanent enlightened leadership cannot be verified by a finite observation period. A modest empirical counterpart could assess improvement sustained for five or ten years, with subsequent relapse recorded. It must be labeled a bounded proxy, not quietly substituted for the stronger theological claim. <a href=\"https://www.v-dem.net/data/the-v-dem-dataset/\">V-Dem</a> offers institutional indicators and uncertainty estimates; it does not measure a ruler&#39;s spiritual status.</p>\n<h3 id=\"c-truthful-speech-withdrawal-of-obedience-and-political-change\">C. Truthful speech, withdrawal of obedience, and political change</h3>\n",
+          "addition": "<p><strong>Worked historical pilot:</strong> <a href=\"../contested-inheritance/corrective-word-archival-pilot.html\">When the word changes what people can do</a> applies fixed coding fields to three selected cases. It is not the proposed population test.</p>\n"
+        },
+        {
+          "anchor": "<h2 id=\"a-concrete-first-benchmark\">A concrete first benchmark</h2>\n<p>Start with one tractable component, not a universal history model: <strong>Does a fixed escalation-and-vulnerability score improve 12-month food-access forecasts?</strong></p>\n",
+          "addition": "<p>The <a href=\"/theology-wiki/contested-inheritance/allegiance-and-market-access.html#what-has-to-be-connected\">allegiance and market-access test</a> asks a different question: does refusing a documented demand actually block economic participation? That evidence review is separate from the food-access forecast proposed here.</p>\n"
+        }
+      ]
+    },
+    {
+      "path": "index.html",
+      "kind": "page",
+      "baseRevision": "77ab4896",
+      "beforeSha256": "0a694bfc96e7bd8f88a3dc59ea1b9b5513f3a7e75a4b0d0b5ebb95310c9a5b3e",
+      "afterSha256": "fd03823262e6a0e60361e74c0be80f18ed4686ba7fa42d7a8b56ec415f49c753",
+      "insertions": [
+        {
+          "anchor": "recast-ledger\">Dated forecast ledger</a></p><p>These links return to existing main-reader studies. Their source text and publication history are unchanged.</p><",
+          "addition": "p><a href=\"../contested-inheritance/tabor-sealed-scroll-and-the-lamb.html\">Who opens the scroll?</a> Read the received story of the slain Lamb alongside James D. Tabor’s reconstruction, where the seals still open but the Lamb’s blood no longer explains redemption.</p><"
+        }
+      ]
+    },
+    {
+      "path": "prophecy-recurring-patterns-and-corrective-word.html",
+      "kind": "page",
+      "baseRevision": "77ab4896",
+      "beforeSha256": "083ff71575cb268daab0f498d17cbf26d3e73247d6f27bb0b88219e31709d686",
+      "afterSha256": "e28e30df6dec1cab7084fb005ea7efeb6fe46019aee90ab22e2c39ef22375eba",
+      "insertions": [
+        {
+          "anchor": "ing it permanent cannot do that work.</p>\n<h2 id=\"the-christic-response-truth-that-changes-allegiance\">The Christic response: truth that changes allegiance</h2>",
+          "addition": "<p><strong>Companion interpretation:</strong> <a href=\"../contested-inheritance/the-sword-of-his-mouth.html\">The Sword of His Mouth</a> compares what the corrective word changes in Ezekiel, 4 Ezra, Revelation, and selected Nag Hammadi texts, at the scale of a life and a public order.</p>"
+        }
+      ]
+    }
+  ]
+}
