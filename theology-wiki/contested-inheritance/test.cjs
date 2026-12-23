@@ -23,7 +23,14 @@ test('the timeline separates Egyptian circulation, continuity of ideas, and indi
 test('the visual and cross-cultural additions have public links, with no private records',()=>{
  assert.match(read('cross-cultural-references-and-polemics.html'),/4Q530/);
  assert.equal((read('sphere-of-core-alignment.html').match(/<img /g)||[]).length,4);
- for(const f of fs.readdirSync(__dirname).filter(f=>f.endsWith('.html'))) assert.doesNotMatch(read(f),/v5ma2026|personal-chat-wiki|Gmirkin|noindex/i,f);
+ for(const f of fs.readdirSync(__dirname).filter(f=>f.endsWith('.html'))) {
+  const html=read(f);
+  assert.doesNotMatch(html,/v5ma2026|personal-chat-wiki|Gmirkin/i,f);
+  if(f==='christology-comparisons.html') {
+   assert.match(html,/<meta name="robots" content="noindex,follow">/i);
+   assert.match(html,/christology-plain-speak\.html/);
+  } else assert.doesNotMatch(html,/noindex/i,f);
+ }
 });
 
 test('related reader notes follow the intended passages and leave the previous article clean',()=>{

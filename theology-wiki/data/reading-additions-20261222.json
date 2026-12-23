@@ -1,0 +1,34 @@
+{
+  "connected-arguments": {
+    "marker": "\n[[rival-continuations-and-restoration|Read the full bridge study]]\n",
+    "side": "after",
+    "markdown": "\n## Three objects to read before the argument\n\nThese are evidence stops, not a chain of descent. Look at each object first, then ask what it lets us put on a timeline.\n\n### The dish that lets water out\n\n![Greywacke dish with two carved arms holding the looped ankh sign at the pouring end.](https://collectionapi.metmuseum.org/api/collection/v1/iiif/543866/1217434/main-image)\n\n**Egyptian libation dish, approximately 3100–2900 BCE.** Look for the loop and knot at the pouring end. Here the sign for life belongs to a working vessel, rather than appearing as a separate decoration. The object can place that pairing in Early Dynastic Egypt; it cannot tell us where every later looped sign came from. [The Metropolitan Museum of Art, 19.2.16, Public Domain](https://www.metmuseum.org/art/collection/search/543866). [Read how an image can teach in more than one setting](/theology-wiki/big-religious-history-20261202/animals-images-and-sacred-education.html#a-familiar-image-can-teach-more-than-once).\n\n### The scroll that plans a battle\n\n![Black-and-white archival photograph of uneven War Scroll fragments with columns of writing.](https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/The_War_Scroll_Photographed_by_Eric_Matson.tiff/lossy-page1-960px-The_War_Scroll_Photographed_by_Eric_Matson.tiff.jpg)\n\n**Part of the War Scroll (1QM).** Does this object put a battle or an expectation of battle on the timeline? The opening of the scroll describes a conflict to come, not one the writer reports having seen. The columns in this photograph are not identified here as the opening. Matson Photo Service, photograph dated 1947–1961, [Library of Congress, LC-DIG-matpc-13011](https://www.loc.gov/item/2019704386/), no known restrictions on publication. [Compare what survives from Qumran to the Egyptian witnesses](/theology-wiki/contested-inheritance/three-timelines.html#what-survives-from-qumran-to-egypt).\n\n### The flask that leaves the shrine\n\n![Two views of a small round pilgrim flask: the Crucifixion on the front and the Ascension on the back.](https://openaccess-cdn.clevelandart.org/1999.46/1999.46_web.jpg)\n\n**Pilgrim flask, about 600 CE.** Turn from the Crucifixion to the Ascension and notice that both belong to an object you could carry in a hand. The flask supports the practice of carrying a blessing away from a shrine; the image does not identify any surviving contents. [Cleveland Museum of Art, 1999.46, CC0](https://www.clevelandart.org/art/1999.46). [Compare what a prayer can carry when its setting changes](/theology-wiki/contested-inheritance/onias-to-hermetic-witnesses.html#what-the-prayer-and-recasting-actually-preserve).\n",
+    "source_sha256": "ab666655c512c8fc110b5d26ec344979738095b7248bcea1eb929b811c0354f5",
+    "reading_sha256": "3c7acfe088d0f4684fce2208ef64394a996663eecf8541f5016bcdc2dce7d115",
+    "reading_revision": "f02bbca9a00510bfe9740de99cc3ec7c897aa16c"
+  },
+  "evidence-workbench": {
+    "marker": "## A copied James revelation and proposed educational use\n\n",
+    "side": "after",
+    "markdown": "[Compare the dates and claims in the James witness matrix](/theology-wiki/contested-inheritance/james-witnesses-and-carriers.html#witness-matrix-date-the-claim-and-the-copy-separately). Keep the time in the story, the date of the work and the date of the surviving copy separate.\n\n",
+    "source_sha256": "30c614b4cf7a3669104c7aaf0b7e388fe5787f6de001e96d1163ae900ea452a9",
+    "reading_sha256": "6a6062d20a56b9e805d0658b85a80191789802fd0803308d34dc10aaf5a190bc",
+    "reading_revision": "f02bbca9a00510bfe9740de99cc3ec7c897aa16c"
+  },
+  "onias-egypt-and-priestly-continuity": {
+    "marker": "## After the sanctuary closes\n\n",
+    "side": "after",
+    "markdown": "[Compare what an identifiable route into Egypt looks like](/theology-wiki/contested-inheritance/james-witnesses-and-carriers.html#what-an-identifiable-route-into-egypt-looks-like). A local priestly title and an Egyptian copy do not name a Jamesian newcomer. Sirach’s translator, by contrast, states both his family relationship and his own arrival in Egypt.\n\n",
+    "source_sha256": "94c11b56f898478ef2a5966a431e7ab183e666d2723f491015ebaf97b3551a87",
+    "reading_sha256": "c0695c3b76de03019ec109c5099372211ab71512a92589251bdbd7d2186bda40",
+    "reading_revision": "f02bbca9a00510bfe9740de99cc3ec7c897aa16c"
+  },
+  "thomas-sayings-and-transmission": {
+    "marker": "\n## A material carrier for a James revelation\n",
+    "side": "after",
+    "markdown": "\n[Compare the Greek and Coptic wording at leaf G](/theology-wiki/contested-inheritance/james-witnesses-and-carriers.html#a-closer-look-at-leaf-g). The Greek fragment preserves part of the Levi-and-war episode; it does not supply the full chain of names.\n",
+    "source_sha256": "debf2e9a32fd3545789cf6d1789b1a5d1c451dfe3bb9b5838100789847a757c9",
+    "reading_sha256": "e8f39668e8f4b89c20346a56e8f5d4e9aa9981c2fc2207d2f4b5afc8ef329f95",
+    "reading_revision": "f02bbca9a00510bfe9740de99cc3ec7c897aa16c"
+  }
+}

@@ -85,8 +85,6 @@ The [[manuscripts-movements-and-survival|manuscripts and movements study]] disti
 
 ## A material carrier for a James revelation
 
-[Compare the Greek and Coptic wording at leaf G](/theology-wiki/contested-inheritance/james-witnesses-and-carriers.html#a-closer-look-at-leaf-g). The Greek fragment preserves part of the Levi-and-war episode; it does not supply the full chain of names.
-
 In 2017, Geoffrey Smith and Brent Landau reported Greek fragments of the First Apocalypse of James, dated in their university announcement to the fifth or sixth century. They interpreted the syllabic divisions as evidence of an educational use. The reported find provides a material example of a James revelation being copied and potentially used for teaching beyond its Coptic transmission.
 
 The educational interpretation is an inference about the object, not a surviving school register. But it makes the carrier question more concrete. A text could persist because someone taught with it, not only because an abstract doctrinal party preserved a theological position. Readers, scribes, and classrooms become possible parts of transmission research.

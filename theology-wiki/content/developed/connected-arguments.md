@@ -65,28 +65,6 @@ Compare six selected textual units across Qumran, Nag Hammadi, the Sibylline Ora
 
 [[rival-continuations-and-restoration|Read the full bridge study]]
 
-## Three objects to read before the argument
-
-These are evidence stops, not a chain of descent. Look at each object first, then ask what it lets us put on a timeline.
-
-### The dish that lets water out
-
-![Greywacke dish with two carved arms holding the looped ankh sign at the pouring end.](https://collectionapi.metmuseum.org/api/collection/v1/iiif/543866/1217434/main-image)
-
-**Egyptian libation dish, approximately 3100–2900 BCE.** Look for the loop and knot at the pouring end. Here the sign for life belongs to a working vessel, rather than appearing as a separate decoration. The object can place that pairing in Early Dynastic Egypt; it cannot tell us where every later looped sign came from. [The Metropolitan Museum of Art, 19.2.16, Public Domain](https://www.metmuseum.org/art/collection/search/543866). [Read how an image can teach in more than one setting](/theology-wiki/big-religious-history-20261202/animals-images-and-sacred-education.html#a-familiar-image-can-teach-more-than-once).
-
-### The scroll that plans a battle
-
-![Black-and-white archival photograph of uneven War Scroll fragments with columns of writing.](https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/The_War_Scroll_Photographed_by_Eric_Matson.tiff/lossy-page1-960px-The_War_Scroll_Photographed_by_Eric_Matson.tiff.jpg)
-
-**Part of the War Scroll (1QM).** Does this object put a battle or an expectation of battle on the timeline? The opening of the scroll describes a conflict to come, not one the writer reports having seen. The columns in this photograph are not identified here as the opening. Matson Photo Service, photograph dated 1947–1961, [Library of Congress, LC-DIG-matpc-13011](https://www.loc.gov/item/2019704386/), no known restrictions on publication. [Compare what survives from Qumran to the Egyptian witnesses](/theology-wiki/contested-inheritance/three-timelines.html#what-survives-from-qumran-to-egypt).
-
-### The flask that leaves the shrine
-
-![Two views of a small round pilgrim flask: the Crucifixion on the front and the Ascension on the back.](https://openaccess-cdn.clevelandart.org/1999.46/1999.46_web.jpg)
-
-**Pilgrim flask, about 600 CE.** Turn from the Crucifixion to the Ascension and notice that both belong to an object you could carry in a hand. The flask supports the practice of carrying a blessing away from a shrine; the image does not identify any surviving contents. [Cleveland Museum of Art, 1999.46, CC0](https://www.clevelandart.org/art/1999.46). [Compare what a prayer can carry when its setting changes](/theology-wiki/contested-inheritance/onias-to-hermetic-witnesses.html#what-the-prayer-and-recasting-actually-preserve).
-
 ## The seventeen chapter transitions
 
 These editorial handoffs supplement [[book-contents|the existing table of contents]]. They keep its chapter identities and reading membership unchanged.

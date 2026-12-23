@@ -2052,14 +2052,33 @@
     elements.articleBody.innerHTML = '<p>Loading source page...</p>';
     try {
       const path = pageSourceHref(page);
-      const markdown = await fetchText(path);
+      const sourceMarkdown = await fetchText(path);
+      // Keep the preserved article bytes and provenance unchanged. The reviewed
+      // reading additions are a separately identified, narrowly scoped layer.
+      let markdown = sourceMarkdown, additionNotice = '';
+      if (['connected-arguments','evidence-workbench','onias-egypt-and-priestly-continuity','thomas-sayings-and-transmission'].includes(page.slug)) {
+        try {
+          const additions = await fetchJson('./data/reading-additions-20261222.json');
+          const entry = additions[page.slug];
+          const digest = async text => Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(text))), b=>b.toString(16).padStart(2,'0')).join('');
+          if (!entry || !entry.marker || !['before','after'].includes(entry.side) ||
+              sourceMarkdown.split(entry.marker).length !== 2 ||
+              await digest(sourceMarkdown) !== entry.source_sha256) throw Error('Reading addition does not match preserved source');
+          const revised = sourceMarkdown.replace(entry.marker, () => entry.side === 'after' ? entry.marker + entry.markdown : entry.markdown + entry.marker);
+          if (await digest(revised) !== entry.reading_sha256) throw Error('Reading edition hash mismatch');
+          markdown = revised;
+          additionNotice = '<aside class="page-review-status"><strong>Reading edition</strong><span>Includes the separately recorded December 22 reading additions. The source and archive links retain the preserved article version. <a href="./data/reading-additions-20261222.json">Addition record</a>.</span></aside>';
+        } catch (error) {
+          additionNotice = '<aside class="page-review-status"><strong>Preserved article</strong><span>The supplementary reading additions could not be verified. <a href="./data/reading-additions-20261222.json">Open the addition record</a>.</span></aside>';
+        }
+      }
       if (generation !== renderGeneration) return;
       const leadSummary = page.renderMode === 'source-archive'
         ? displaySummaryExcerpt(page.summary)
         : completeLeadSentence(markdown, page);
       setText(elements.articleSummary, leadSummary);
       updateDocumentMetadata(page, leadSummary);
-      elements.articleBody.innerHTML = publicReviewStatusHtml(page) + (page.renderMode === 'source-archive'
+      elements.articleBody.innerHTML = additionNotice + publicReviewStatusHtml(page) + (page.renderMode === 'source-archive'
         ? renderSourceArchive(page)
         : renderMarkdown(markdown, { ...page, summary: leadSummary }));
       applyPublicLinkPolicy(elements.articleBody);

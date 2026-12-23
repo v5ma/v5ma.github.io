@@ -63,3 +63,44 @@ test('Title deduplication stops at a different heading or intervening prose',()=
  assert.equal(R.renderMarkdown('# An exact title\n\nOpening prose.\n\n# An exact title\n\nBody.',page),'<p>Opening prose.</p>\n<h2>An exact title</h2>\n<p>Body.</p>');
  assert.equal(R.renderMarkdown('# An exact title\n\n# An exact title!\n\nBody.',page),'<h2>An exact title!</h2>\n<p>Body.</p>');
 });
+
+test('Four reading editions reconstruct prior visible text exactly without altering preserved articles',async()=>{
+ const crypto=require('node:crypto');
+ const allowed=JSON.parse(read('data/reading-additions-20261222.json'));
+ const source=read('assets/js/theology-reader.js');
+ const begin=source.indexOf('      let markdown = sourceMarkdown, additionNotice');
+ const end=source.indexOf('      if (generation !== renderGeneration) return;',begin);
+ assert(begin>=0&&end>begin);
+ const block=source.slice(begin,end);
+ const evaluate=async (slug,md,data)=>{
+  const context={crypto:crypto.webcrypto,TextEncoder,fetchJson:async()=>data};
+  return vm.runInNewContext('(async (page,sourceMarkdown)=>{'+block+'; return {markdown,additionNotice};})',context)({slug},md);
+ };
+ for(const [slug,entry] of Object.entries(allowed)){
+  const page=R.pages.find(p=>p.slug===slug);
+  const md=read('content/'+page.path);
+  const archive=read('public-corpus/pages/'+slug+'.md');
+  assert.equal(md,archive);
+  assert.equal(crypto.createHash('sha256').update(md).digest('hex'),entry.source_sha256);
+  const result=await evaluate(slug,md,allowed);
+  assert.equal(crypto.createHash('sha256').update(result.markdown).digest('hex'),entry.reading_sha256);
+  assert.match(result.additionNotice,/Reading edition/);
+  const rejected=await evaluate(slug,md+'unexpected change',allowed);
+  assert.equal(rejected.markdown,md+'unexpected change');
+  assert.match(rejected.additionNotice,/could not be verified/);
+  const tampered=structuredClone(allowed);
+  tampered[slug].markdown+='unexpected change';
+  const corrupt=await evaluate(slug,md,tampered);
+  assert.equal(corrupt.markdown,md);
+  assert.match(corrupt.additionNotice,/could not be verified/);
+  const html=R.renderMarkdown(result.markdown,page);
+  for(const [,label] of entry.markdown.matchAll(/(?<!!)\[([^\]]+)\]\(/g)) assert(html.includes(label),label);
+  if(slug==='connected-arguments'){
+   assert.match(html,/Three objects to read before the argument/);
+   assert.equal((html.match(/<img\b/g)||[]).length-(R.renderMarkdown(md,page).match(/<img\b/g)||[]).length,3);
+  }
+ }
+ const untouched=await evaluate('home','unchanged',allowed);
+ assert.equal(untouched.markdown,'unchanged');
+ assert.equal(untouched.additionNotice,'');
+});

@@ -273,8 +273,6 @@ Access scope: Consulted the Cambridge-published extract describing the partial G
 
 ## A copied James revelation and proposed educational use
 
-[Compare the dates and claims in the James witness matrix](/theology-wiki/contested-inheritance/james-witnesses-and-carriers.html#witness-matrix-date-the-claim-and-the-copy-separately). Keep the time in the story, the date of the work and the date of the surviving copy separate.
-
 Institutional material report / Textual witnesses. Locator: University of Texas announcement, November 29, 2017.
 
 The researchers report fifth/sixth-century Greek fragments and infer educational use from syllabic divisions.

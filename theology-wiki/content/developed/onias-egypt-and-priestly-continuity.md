@@ -75,8 +75,6 @@ A community can preserve a founder's authority even while changing the grounds o
 
 ## After the sanctuary closes
 
-[Compare what an identifiable route into Egypt looks like](/theology-wiki/contested-inheritance/james-witnesses-and-carriers.html#what-an-identifiable-route-into-egypt-looks-like). A local priestly title and an Egyptian copy do not name a Jamesian newcomer. Sirach’s translator, by contrast, states both his family relationship and his own arrival in Egypt.
-
 The closure in War matters because the proposed Egyptian destination cannot be treated as an indefinitely available refuge after Jerusalem's destruction. A version involving reunion must ask where people could gather when an Egyptian sanctuary also became inaccessible. A brief period of contact, a dispersed family network, and a later community using inherited texts are different scenarios. The reported closure gives each scenario a constraint.
 
 It also creates a more demanding form of the [[gnosticism-and-temple-trauma|Temple-trauma investigation]]. The problem is not simply that a population moves from a destroyed sanctuary to a stable replacement. More than one center can fail, and an inheritance may have to change its institutional form. Teaching, ritual, textual interpretation, or an inward account of access to the divine might become more important when the former center cannot perform its role.
