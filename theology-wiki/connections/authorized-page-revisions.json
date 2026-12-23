@@ -645,6 +645,55 @@
       "after": "7cae41779cdff34b854b896bff42c3af4960bbbd3c261329af56d9a18ae26af9",
       "baseRevision": "acb88f801be4cd407275adf33feae5d10378325f",
       "reason": "Feature the approved Plain Speak edition; preserve the earlier verse comparison as an archive."
+    },
+    {
+      "path": "theology-wiki/index.html",
+      "before": "33a07541c02211446fdb7479ab944e2a0cd1adc83f7118dd627dc7cf83bf642c",
+      "after": "f3194dee48658ebd58bb5e8a448c715835e4752687a78517066cd802aacbcf56",
+      "baseRevision": "20e724629185afe7e23720c5b8238f8521d3f170",
+      "reason": "Reconcile seven reviewed HTML revisions documented in data/reading-additions-20261222.md; historical Markdown and corpus hashes independently validated."
+    },
+    {
+      "path": "theology-wiki/latest/index.html",
+      "before": "9aec2fb126f3a7314309fdff1e50130740d95ce45f5207b5b76b0da5f67cac59",
+      "after": "1bd015d61806aee1bdc20914ad44710223309f7eb8e5700299c378a848523c12",
+      "baseRevision": "20e724629185afe7e23720c5b8238f8521d3f170",
+      "reason": "Reconcile seven reviewed HTML revisions documented in data/reading-additions-20261222.md; historical Markdown and corpus hashes independently validated."
+    },
+    {
+      "path": "theology-wiki/prophecy-patterns-20261105/pattern-validation-protocol.html",
+      "before": "f5560767144414fcc8e48247b9ffb0664caa20541817bc50c10ac80478f405c2",
+      "after": "26ebac2667fb47e938ecf585991a5037e0818aaadccb29309d81d045547f43d4",
+      "baseRevision": "20e724629185afe7e23720c5b8238f8521d3f170",
+      "reason": "Reconcile seven reviewed HTML revisions documented in data/reading-additions-20261222.md; historical Markdown and corpus hashes independently validated."
+    },
+    {
+      "path": "theology-wiki/prophecy-patterns-20261105/prophecy-partial-success-and-causal-feedback.html",
+      "before": "6a5fd43e1eb616e8942cfb8b8e8ea00edb875ebaee18bbeccbd7c10a61423a1a",
+      "after": "2bbe31025f7b426ce772406de97573f93e294845e8b0af89b8f7de4d16540e5c",
+      "baseRevision": "20e724629185afe7e23720c5b8238f8521d3f170",
+      "reason": "Reconcile seven reviewed HTML revisions documented in data/reading-additions-20261222.md; historical Markdown and corpus hashes independently validated."
+    },
+    {
+      "path": "theology-wiki/rppa-power-20261109/index.html",
+      "before": "0e9fc7df4bcf9d42d6025d03dcca2bbeeeb4eed600839b99b657f40ea9b93229",
+      "after": "0d36d3bd5ee19d5ba0e25fa6b01a3bffbb598bbe080bf52a2bff2aa809aa9e36",
+      "baseRevision": "20e724629185afe7e23720c5b8238f8521d3f170",
+      "reason": "Reconcile seven reviewed HTML revisions documented in data/reading-additions-20261222.md; historical Markdown and corpus hashes independently validated."
+    },
+    {
+      "path": "theology-wiki/rppa-power-20261109/rppa-battles-economic-power-and-gaza.html",
+      "before": "0e9fc7df4bcf9d42d6025d03dcca2bbeeeb4eed600839b99b657f40ea9b93229",
+      "after": "0d36d3bd5ee19d5ba0e25fa6b01a3bffbb598bbe080bf52a2bff2aa809aa9e36",
+      "baseRevision": "20e724629185afe7e23720c5b8238f8521d3f170",
+      "reason": "Reconcile seven reviewed HTML revisions documented in data/reading-additions-20261222.md; historical Markdown and corpus hashes independently validated."
+    },
+    {
+      "path": "theology-wiki/san-reader.html",
+      "before": "7cae41779cdff34b854b896bff42c3af4960bbbd3c261329af56d9a18ae26af9",
+      "after": "abefe4c94163e415544dd2ef692c27f1186f4c6ed12f553e8459066009b8ace4",
+      "baseRevision": "20e724629185afe7e23720c5b8238f8521d3f170",
+      "reason": "Reconcile seven reviewed HTML revisions documented in data/reading-additions-20261222.md; historical Markdown and corpus hashes independently validated."
     }
   ]
 }
