@@ -1,0 +1,636 @@
+{
+  "schema": "theology-historical-release-chain/v1",
+  "scope": "Reversible exact Git history after frozen RPPA publication receipts; no earlier expected hash replaced. The final Latest test edit uses the restored receipt while continuing to verify current statement blocks.",
+  "records": [
+    {
+      "path": "theology-wiki/index.html",
+      "baseRevision": "0651f5c17c2573dcd3a1e8f376eef66525bb5060",
+      "baseSha256": "0955940d77e6ed9a925ca0bf24b13813ce6d42ad6329ba727b39d31522b659dd",
+      "currentSha256": "f3194dee48658ebd58bb5e8a448c715835e4752687a78517066cd802aacbcf56",
+      "steps": [
+        {
+          "revision": "3848d9c5f25196783423d803f4089ec554f8cddc",
+          "beforeSha256": "0955940d77e6ed9a925ca0bf24b13813ce6d42ad6329ba727b39d31522b659dd",
+          "afterSha256": "00e1b4feadd42767f63cb63c7ec3648e79680e96233363bc4bba184a2ea82c1f",
+          "edits": [
+            {
+              "beforeIndex": 73,
+              "afterIndex": 73,
+              "removed": "        <p class=\"hero-text\">A theology-domain reader for authored pages and source notes, with local wikilinks only.</p>\r\n",
+              "added": "        <p class=\"hero-text\">We revisit humanity's sacred inheritance through archaeology, critical history, and research aided by AI, exploring how our ancestors understood the world and how we might learn to care for it.</p>\r\n"
+            },
+            {
+              "beforeIndex": 91,
+              "afterIndex": 91,
+              "removed": "",
+              "added": "<!-- theology-big-history-intro:start -->\n    <section class=\"purpose-entry\" aria-labelledby=\"big-history-entry-title\">\n      <p class=\"purpose-entry-kicker\">New connected history</p>\n      <h2 id=\"big-history-entry-title\">Big Religious History</h2>\n      <p class=\"purpose-entry-context\">Explore 17 studies of Eden, childhood, ancient civilizations, personal revelation, Christian ethics, and humanity's search for a shared moral compass.</p>\n      <a class=\"purpose-entry-link\" href=\"./big-religious-history-20261202/index.html\">Read the overview and explore the studies</a>\n    </section>\n<!-- theology-big-history-intro:end -->\n"
+            },
+            {
+              "beforeIndex": 106,
+              "afterIndex": 114,
+              "removed": "        <a class=\"wiki-family-link\" href=\"./latest/index.html\">Latest</a>\n",
+              "added": "        <a class=\"wiki-family-link\" href=\"./big-religious-history-20261202/index.html\">Big Religious History</a>\n      <a class=\"wiki-family-link\" href=\"./latest/index.html\">Latest</a>\n"
+            },
+            {
+              "beforeIndex": 163,
+              "afterIndex": 172,
+              "removed": "  <script src=\"./assets/js/research-core.js?v=2026.09.18-comparative-religion-1\"></script><script src=\"./assets/js/depth-tools.js?v=2026.09.18-comparative-religion-1&amp;release=20261106&amp;purpose=20261109\"></script><script src=\"./assets/js/foundation-tools.js?v=2026.09.18-comparative-religion-1\"></script><script src=\"./assets/js/roadmap-tools.js?v=2026.09.18-comparative-religion-1\"></script><script src=\"./assets/js/atlas-core.js?v=2026.09.18-comparative-religion-1\"></script><script src=\"./assets/js/atlas-tools.js?v=2026.09.18-comparative-religion-1\"></script><script src=\"./assets/js/listening-core.js?v=2026.09.18-comparative-religion-1\"></script><script src=\"./assets/js/products-tools.js?v=2026.09.18-comparative-religion-1&amp;asset=c036256e7bc657e8\"></script><script src=\"./assets/js/evidence-core.js?v=2026.09.18-comparative-religion-1\"></script><script src=\"./assets/js/evidence-tools.js?v=2026.09.18-comparative-religion-1\"></script><script src=\"./assets/js/pauline-core.js?v=2026.09.18-comparative-religion-1&amp;asset=e3741a499022231d\"></script><script src=\"./assets/js/pauline-tools.js?v=2026.09.18-comparative-religion-1&amp;asset=a8fa11674bc58013\"></script><script src=\"./assets/js/connected-tools.js?v=2026.09.18-comparative-religion-1&amp;asset=ae19e5e48710f629\"></script><!-- evidence-review-assets --><script src=\"./evidence-review-20261109/reader-guide.js?v=20261109-1\"></script><script src=\"./assets/js/research-tools.js?v=a65f00b1ce7fb169\"></script><script src=\"./assets/js/theology-reader.js?v=04b8bfb9bc6e5ef4\" defer></script>\n",
+              "added": "  <script src=\"./assets/js/research-core.js?v=2026.09.18-comparative-religion-1\"></script><script src=\"./assets/js/depth-tools.js?v=2026.09.18-comparative-religion-1&amp;release=20261106&amp;purpose=20261109&amp;bighistory=20261202\"></script><script src=\"./assets/js/foundation-tools.js?v=2026.09.18-comparative-religion-1\"></script><script src=\"./assets/js/roadmap-tools.js?v=2026.09.18-comparative-religion-1\"></script><script src=\"./assets/js/atlas-core.js?v=2026.09.18-comparative-religion-1\"></script><script src=\"./assets/js/atlas-tools.js?v=2026.09.18-comparative-religion-1\"></script><script src=\"./assets/js/listening-core.js?v=2026.09.18-comparative-religion-1\"></script><script src=\"./assets/js/products-tools.js?v=2026.09.18-comparative-religion-1&amp;asset=c036256e7bc657e8\"></script><script src=\"./assets/js/evidence-core.js?v=2026.09.18-comparative-religion-1\"></script><script src=\"./assets/js/evidence-tools.js?v=2026.09.18-comparative-religion-1\"></script><script src=\"./assets/js/pauline-core.js?v=2026.09.18-comparative-religion-1&amp;asset=e3741a499022231d\"></script><script src=\"./assets/js/pauline-tools.js?v=2026.09.18-comparative-religion-1&amp;asset=a8fa11674bc58013\"></script><script src=\"./assets/js/connected-tools.js?v=2026.09.18-comparative-religion-1&amp;asset=ae19e5e48710f629\"></script><!-- evidence-review-assets --><script src=\"./evidence-review-20261109/reader-guide.js?v=20261109-1\"></script><script src=\"./assets/js/research-tools.js?v=a65f00b1ce7fb169\"></script><script src=\"./assets/js/theology-reader.js?v=04b8bfb9bc6e5ef4\" defer></script>\n"
+            }
+          ]
+        },
+        {
+          "revision": "6b1a0c952105f48c68d7d04cc173392ca6e608c4",
+          "beforeSha256": "00e1b4feadd42767f63cb63c7ec3648e79680e96233363bc4bba184a2ea82c1f",
+          "afterSha256": "833617407d74d9081e3689ec834508c99feeec649a7ef2dad0b57a7d436b911a",
+          "edits": [
+            {
+              "beforeIndex": 66,
+              "afterIndex": 66,
+              "removed": "</head>\r\n",
+              "added": "<!-- theology-contested-inheritance-assets --><script defer src=\"./contested-inheritance/reader-links.js?v=a43c9546410d\"></script></head>\r\n"
+            }
+          ]
+        },
+        {
+          "revision": "58b06c84a3110e24c7e3885bdd203be36d3d4ae4",
+          "beforeSha256": "833617407d74d9081e3689ec834508c99feeec649a7ef2dad0b57a7d436b911a",
+          "afterSha256": "93f694d2619c0e7166d02386029cb2c06479c59bdac335d9fdb8d358eec63905",
+          "edits": [
+            {
+              "beforeIndex": 65,
+              "afterIndex": 65,
+              "removed": "<!-- theology-purpose-assets --><link rel=\"stylesheet\" href=\"./purpose/entrance.css?v=20261109\">\n<!-- theology-contested-inheritance-assets --><script defer src=\"./contested-inheritance/reader-links.js?v=a43c9546410d\"></script></head>\r\n",
+              "added": "<!-- theology-contested-inheritance-assets --><script defer src=\"./contested-inheritance/reader-links.js?v=a43c9546410d\"></script><!-- theology-purpose-assets --><link rel=\"stylesheet\" href=\"./purpose/entrance.css?v=20261109\">\n</head>\r\n"
+            }
+          ]
+        },
+        {
+          "revision": "6293a98dcf22708d713fe090a37cc0c761686215",
+          "beforeSha256": "93f694d2619c0e7166d02386029cb2c06479c59bdac335d9fdb8d358eec63905",
+          "afterSha256": "3237e4135485d57140e9e1f0cc392fefdc01a10f76d3949274e79af6bc621cd4",
+          "edits": [
+            {
+              "beforeIndex": 65,
+              "afterIndex": 65,
+              "removed": "<!-- theology-contested-inheritance-assets --><script defer src=\"./contested-inheritance/reader-links.js?v=a43c9546410d\"></script><!-- theology-purpose-assets --><link rel=\"stylesheet\" href=\"./purpose/entrance.css?v=20261109\">\n",
+              "added": "<!-- theology-contested-inheritance-assets --><script defer src=\"./contested-inheritance/reader-links.js?v=5d026effd705\"></script><!-- theology-purpose-assets --><link rel=\"stylesheet\" href=\"./purpose/entrance.css?v=20261109\">\n"
+            }
+          ]
+        },
+        {
+          "revision": "dd19c1529fc3747a4f9a5ce33d967b2d8a98c722",
+          "beforeSha256": "3237e4135485d57140e9e1f0cc392fefdc01a10f76d3949274e79af6bc621cd4",
+          "afterSha256": "ca63c069fa08597cf20ae5000b8d8530658e61bf748a1f472c167fc33d406393",
+          "edits": [
+            {
+              "beforeIndex": 65,
+              "afterIndex": 65,
+              "removed": "<!-- theology-contested-inheritance-assets --><script defer src=\"./contested-inheritance/reader-links.js?v=5d026effd705\"></script><!-- theology-purpose-assets --><link rel=\"stylesheet\" href=\"./purpose/entrance.css?v=20261109\">\n",
+              "added": "<!-- theology-contested-inheritance-assets --><script defer src=\"./contested-inheritance/reader-links.js?v=63bd214fa056\"></script><!-- theology-purpose-assets --><link rel=\"stylesheet\" href=\"./purpose/entrance.css?v=20261109\">\n"
+            }
+          ]
+        },
+        {
+          "revision": "3b11071af7d34ddc8ebd9975ef7430f078a002ca",
+          "beforeSha256": "ca63c069fa08597cf20ae5000b8d8530658e61bf748a1f472c167fc33d406393",
+          "afterSha256": "5b210a90e0825f14f35106591f31b7384559b0864cd809fa0120d21b77d1892b",
+          "edits": [
+            {
+              "beforeIndex": 59,
+              "afterIndex": 59,
+              "removed": "",
+              "added": "    /* theology-truth-statement-style:start */\r\n    body.wiki-reader-page #truth-and-religious-authority {\r\n      display: none;\r\n    }\r\n    #truth-and-religious-authority :is(.purpose-entry-context, .truth-statement-body) {\r\n      max-inline-size: 70ch;\r\n    }\r\n    .truth-statement-disclosure > summary {\r\n      box-sizing: border-box;\r\n      width: fit-content;\r\n      max-width: 100%;\r\n      min-height: 44px;\r\n      padding: 10px 12px;\r\n      border: 1px solid var(--line);\r\n      border-radius: 8px;\r\n      color: var(--wiki-link);\r\n      font-weight: 700;\r\n      line-height: 1.5;\r\n      cursor: pointer;\r\n    }\r\n    .truth-statement-disclosure > summary:focus-visible {\r\n      outline: 2px solid var(--wiki-link);\r\n      outline-offset: 3px;\r\n    }\r\n    .truth-statement-body {\r\n      margin-top: 16px;\r\n      color: var(--ink);\r\n      line-height: 1.65;\r\n    }\r\n    .truth-statement-body > p {\r\n      margin: 0 0 0.9em;\r\n    }\r\n    .truth-statement-body > p:last-child {\r\n      margin-bottom: 0;\r\n    }\r\n    /* theology-truth-statement-style:end */\r\n"
+            },
+            {
+              "beforeIndex": 91,
+              "afterIndex": 127,
+              "removed": "",
+              "added": "<!-- theology-truth-statement:start -->\n    <section class=\"purpose-entry\" id=\"truth-and-religious-authority\" aria-labelledby=\"truth-statement-title\">\n      <p class=\"purpose-entry-kicker\">An editorial principle</p>\n      <h2 id=\"truth-statement-title\">Truth and religious authority</h2>\n      <p class=\"purpose-entry-quote\" data-truth-paragraph>If God is truth, then no genuine discovery of truth can constitute rebellion against God.</p>\n      <p class=\"purpose-entry-context\" data-truth-paragraph>If a historical discovery contradicts something your church teaches, the discovery itself is not an attack on God. It is an opportunity to correct a potentially mistaken human understanding of God.</p>\n      <details class=\"truth-statement-disclosure\">\n        <summary>Read the full statement</summary>\n        <div class=\"truth-statement-body\">\n          <p data-truth-paragraph>The moment you begin questioning someone's motives rather than examining the evidence they present, you risk placing the preservation of religious authority above the pursuit of truth.</p>\n          <p data-truth-paragraph>This is what I mean by Christo-authoritarianism. It is the appropriation of the authority of Christ to protect human religious authority from scrutiny, accountability, and correction.</p>\n          <p data-truth-paragraph>The Catholic Church must confront this problem when defending its claims about apostolic succession, ecclesiastical authority, and the historical development of the papacy.</p>\n          <p data-truth-paragraph>Calvary Chapel must confront this same problem when defending biblical inerrancy, pastoral authority, the Moses model, and its particular interpretations of Scripture.</p>\n          <p data-truth-paragraph>Rejecting the Pope does not automatically free a religious institution from the authoritarian tendencies it identifies in Roman Catholicism. A Protestant pastor can reproduce the same underlying problem without claiming apostolic succession.</p>\n          <p data-truth-paragraph>Jesus confronted religious authorities who elevated human traditions above the commandments of God. In Mark 7:8-13, he explicitly condemned the practice of nullifying the word of God through human tradition.</p>\n          <p data-truth-paragraph>In Matthew 23, Jesus condemned religious leaders who exalted their own authority while neglecting justice, mercy, and faithfulness.</p>\n          <p data-truth-paragraph>In Acts 17:11, the Bereans were praised for examining the Scriptures to determine whether what they were being taught was true. Their scrutiny was treated as a virtue, not as rebellion.</p>\n          <p data-truth-paragraph>In 1 Thessalonians 5:21, believers are instructed to test everything and hold fast to what is good.</p>\n          <p data-truth-paragraph>In Acts 5:29, the apostles declare that we must obey God rather than human beings.</p>\n          <p data-truth-paragraph>These principles cannot legitimately be applied to every religious institution except your own.</p>\n          <p data-truth-paragraph>If you believe that another denomination has been deceived by centuries of religious tradition, you must acknowledge the possibility that your own denomination has been deceived as well.</p>\n          <p data-truth-paragraph>If you believe that another religious authority should submit its historical claims to examination, your own religious authority must be willing to do the same.</p>\n          <p data-truth-paragraph>If you believe that another church has confused its institutional authority with the authority of God, you must examine whether your own church has committed the same error.</p>\n          <p data-truth-paragraph>Otherwise, you are not applying a universal theological principle. You are defending a religious hierarchy through a double standard.</p>\n          <p data-truth-paragraph>The fundamental question is not whether you believe in biblical inerrancy or apostolic succession. The fundamental question is whether your commitment to these doctrines permits you to acknowledge evidence that challenges your understanding of them.</p>\n          <p data-truth-paragraph>God does not become less true when a pastor is proven wrong. God does not become less holy when a pope is proven wrong. God does not lose authority when a religious institution is corrected.</p>\n          <p data-truth-paragraph>But a religious institution that knowingly suppresses truth to preserve its authority places itself in opposition to the very God it claims to serve.</p>\n          <p data-truth-paragraph>That is why Christo-authoritarianism is not merely a political or sociological problem. It is a theological problem.</p>\n          <p data-truth-paragraph>It substitutes loyalty to human authority for loyalty to God.</p>\n          <p data-truth-paragraph>It treats the defense of institutional certainty as more important than intellectual honesty.</p>\n          <p data-truth-paragraph>It risks condemning the pursuit of truth as rebellion against the source of truth itself.</p>\n          <p data-truth-paragraph>If we genuinely love God, we should welcome the discovery that we have been wrong, because every correction brings us closer to the truth.</p>\n          <p data-truth-paragraph>A church should never require someone to choose between intellectual honesty and faithfulness to God.</p>\n          <p data-truth-paragraph>Any church that does so has fundamentally misunderstood what faithfulness to God means.</p>\n        </div>\n      </details>\n    </section>\n<!-- theology-truth-statement:end -->\n\n"
+            }
+          ]
+        },
+        {
+          "revision": "b74d9e8f85ff03783b2d769835f4dbf0d232333a",
+          "beforeSha256": "5b210a90e0825f14f35106591f31b7384559b0864cd809fa0120d21b77d1892b",
+          "afterSha256": "a4aa323e178df164541d8824bd172b8adb5e34d15ed4a6efd377ca5e28d6e7f3",
+          "edits": [
+            {
+              "beforeIndex": 131,
+              "afterIndex": 131,
+              "removed": "",
+              "added": "<!-- theology-truth-lead:start -->\n      <div class=\"truth-statement-body\">\n        <p>When evidence challenges something our church teaches, do we examine the evidence or put the person who brought it on trial?</p>\n        <p>Scripture itself is open to examination. Who wrote a passage, when it took shape, how it changed in transmission, and whether it accurately reports an event are historical questions. Historical inquiry cannot decide by itself whether God inspired a text. Faith in its inspiration cannot decide the historical answers in advance.</p>\n      </div>\n<!-- theology-truth-lead:end -->\n"
+            },
+            {
+              "beforeIndex": 163,
+              "afterIndex": 169,
+              "removed": "",
+              "added": "<!-- theology-truth-outro:start -->\n      <div class=\"truth-statement-body\">\n        <p>The same standard applies to Catholic claims about apostolic succession, to Calvary Chapel’s claims about Scripture and pastoral authority, and to the alternative histories proposed on this Wiki. Disagreement is welcome. Show where the evidence is wrong or where the conclusion goes beyond it. When a church knowingly suppresses truth and calls that obedience to Christ, it acts against the God it claims to serve.</p>\n        <p>Start with <a href=\"./purpose/index.html#method\">how the Wiki weighs evidence</a>. Then see the rule applied to <a href=\"./contested-inheritance/eden-agriculture.html#the-king-list-and-compressed-reigns\">the Wiki’s own King List hypothesis</a>: the numbers did not add up as the simplest version predicted, so that version lost support.</p>\n      </div>\n      <details class=\"truth-statement-disclosure\">\n        <summary>Read the churches’ own sources</summary>\n        <div class=\"truth-statement-body\">\n          <p>The Catholic <a href=\"https://1981.catholic-resources.org/ChurchDocs/PBC_1993_InterpBibleChurch.htm\">Pontifical Biblical Commission (1993, I.A)</a> calls the historical-critical method indispensable for studying ancient texts. <a href=\"https://www.vatican.va/content/benedict-xvi/en/speeches/2008/october/documents/hf_ben-xvi_spe_20081014_sinodo.html\">Benedict XVI (2008)</a> affirms its necessity alongside theological interpretation. <a href=\"https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/02/04/260204a.html\">Leo XIV (February 4, 2026)</a> says interpretation cannot dispense with historical setting or literary form.</p>\n          <p>The <a href=\"https://calvarycca.org/statement-of-faith/\">Calvary Chapel Association</a> and <a href=\"https://calvarychapel.com/beliefs/\">Calvary Global Network</a> profess biblical inerrancy. That commitment does not answer, for example, which ending the earliest copies of Mark preserve or who wrote the longer ending. Those questions are open to examination.</p>\n        </div>\n      </details>\n<!-- theology-truth-outro:end -->\n"
+            }
+          ]
+        },
+        {
+          "revision": "d747c783b459b635ec0ed0352289d0368687ebac",
+          "beforeSha256": "a4aa323e178df164541d8824bd172b8adb5e34d15ed4a6efd377ca5e28d6e7f3",
+          "afterSha256": "ae0bf7b46d1b1a9c9a46dbf607a3b2d4a813e5a2fa477262315f3b48707f90cb",
+          "edits": [
+            {
+              "beforeIndex": 101,
+              "afterIndex": 101,
+              "removed": "<!-- theology-contested-inheritance-assets --><script defer src=\"./contested-inheritance/reader-links.js?v=63bd214fa056\"></script><!-- theology-purpose-assets --><link rel=\"stylesheet\" href=\"./purpose/entrance.css?v=20261109\">\n",
+              "added": "<!-- theology-contested-inheritance-assets --><script defer src=\"./contested-inheritance/reader-links.js?v=d198da77d6fc\"></script><!-- theology-purpose-assets --><link rel=\"stylesheet\" href=\"./purpose/entrance.css?v=20261109\">\n"
+            },
+            {
+              "beforeIndex": 184,
+              "afterIndex": 184,
+              "removed": "",
+              "added": "\n    <section class=\"purpose-entry\" aria-labelledby=\"traveling-life-entry-title\">\n      <p class=\"purpose-entry-kicker\">The Braided River, worked example</p>\n      <h2 id=\"traveling-life-entry-title\">Traveling Life</h2>\n      <p class=\"purpose-entry-context\">An Egyptian dish pours through the sign for life. A pilgrim carries a blessing away from a shrine. Follow two strands, ritual contact and a mother’s extended care, as they meet in baptism.</p>\n      <a class=\"purpose-entry-link\" href=\"./contested-inheritance/traveling-life.html\">Read Traveling Life</a>\n    </section>\n"
+            }
+          ]
+        },
+        {
+          "revision": "fb8dc744e93b37f5f8b63ebfad6fca1825e89d06",
+          "beforeSha256": "ae0bf7b46d1b1a9c9a46dbf607a3b2d4a813e5a2fa477262315f3b48707f90cb",
+          "afterSha256": "3e5f4439bcbf668b2e6fe65330437b549b2be70fae1ac45a7a7d64173d1a80c4",
+          "edits": [
+            {
+              "beforeIndex": 184,
+              "afterIndex": 184,
+              "removed": "",
+              "added": "    <section class=\"purpose-entry\" id=\"start-with-a-question\" aria-labelledby=\"start-with-a-question-title\">\n      <p class=\"purpose-entry-kicker\">Read the evidence</p>\n      <h2 id=\"start-with-a-question-title\">What does John mean by “one”?</h2>\n      <p class=\"purpose-entry-context\">Put Jesus’s words about the Father beside his prayer that his followers may be one. The verse deck shows competing readings and the grammatical and historical notes behind them.</p>\n      <p><a href=\"./contested-inheritance/christology-comparisons.html#passage-19\">Compare John 10:30</a> · <a href=\"./contested-inheritance/christology-comparisons.html#passage-163\">Read John 17:11</a></p>\n      <p><a href=\"./contested-inheritance/christology-comparisons.html\">Browse all 170 Christology comparisons</a> · <a href=\"./contested-inheritance/onias-to-hermetic-witnesses.html#three-rules-for-passing-on-a-secret\">How James and Hermetic texts pass on a secret</a> · <a href=\"./discover/index.html\">Find more studies</a></p>\n    </section>\n"
+            }
+          ]
+        },
+        {
+          "revision": "c986b9297014a4b5340afbe2a0bcf06d90466130",
+          "beforeSha256": "3e5f4439bcbf668b2e6fe65330437b549b2be70fae1ac45a7a7d64173d1a80c4",
+          "afterSha256": "39b7269e2ec485764e72dd15d884aeb0d532a64000b20519432f5c5a0998a1d9",
+          "edits": [
+            {
+              "beforeIndex": 184,
+              "afterIndex": 184,
+              "removed": "",
+              "added": "\n"
+            }
+          ]
+        },
+        {
+          "revision": "840240913751a6c7fa0b7a709800a10ef9d98886",
+          "beforeSha256": "39b7269e2ec485764e72dd15d884aeb0d532a64000b20519432f5c5a0998a1d9",
+          "afterSha256": "33a07541c02211446fdb7479ab944e2a0cd1adc83f7118dd627dc7cf83bf642c",
+          "edits": [
+            {
+              "beforeIndex": 0,
+              "afterIndex": 0,
+              "removed": "<!DOCTYPE html>\r\n<html lang=\"en\">\r\n<head>\r\n  <meta charset=\"UTF-8\">\r\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\r\n  <title>Theology Wiki</title>\r\n",
+              "added": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  <title>Theology Wiki</title>\n"
+            },
+            {
+              "beforeIndex": 7,
+              "afterIndex": 7,
+              "removed": "  <style>\r\nbody.wiki-theme-theology {\r\n  --paper: #f6f0df;\r\n  --paper-strong: #fff9ea;\r\n  --ink: #241a16;\r\n  --ink-soft: #66584c;\r\n  --line: rgba(95, 54, 111, 0.18);\r\n  --deep: #261634;\r\n  --deep-2: #4a2f64;\r\n  --accent: #8055a2;\r\n  --accent-soft: rgba(128, 85, 162, 0.12);\r\n  --teal: #b88737;\r\n  --wiki-link: #6b3e9b;\r\n  --wiki-crosslink: #b88737;\r\n  --wiki-missing: #b15c55;\r\n  --wiki-background: radial-gradient(circle at top left, rgba(128,85,162,0.12), transparent 24%), linear-gradient(180deg, #f3ebd8 0%, #efe2c8 100%);\r\n  --wiki-panel: rgba(255, 249, 234, 0.84);\r\n  --wiki-hero-panel: linear-gradient(150deg, rgba(63, 37, 82, 0.96), rgba(36, 22, 52, 0.96));\r\n  --wiki-hero-panel-text: #fff6df;\r\n  --shadow: 0 22px 60px rgba(54, 35, 18, 0.16);\r\n  --wiki-font: Georgia, \"Times New Roman\", serif;\r\n}\r\nbody.wiki-theme-theology .hero-copy::before {\r\n  content: \"illuminated manuscript\";\r\n}\r\n    .wiki-family-strip {\r\n      display: flex;\r\n      flex-wrap: wrap;\r\n      gap: 8px;\r\n      align-items: center;\r\n      margin: 0 0 18px;\r\n      padding: 10px;\r\n      border: 1px solid var(--line);\r\n      border-radius: 8px;\r\n      background: var(--wiki-panel);\r\n    }\r\n    .wiki-family-link {\r\n      display: inline-flex;\r\n      min-height: 32px;\r\n      align-items: center;\r\n      padding: 6px 9px;\r\n      border: 1px solid var(--line);\r\n      border-radius: 6px;\r\n      color: var(--wiki-link);\r\n      background: rgba(0, 0, 0, 0.14);\r\n      text-decoration: none;\r\n      font-weight: 700;\r\n    }\r\n    .wiki-family-link.current {\r\n      color: var(--wiki-hero-panel-text);\r\n      background: var(--accent-soft);\r\n    }\r\n    /* theology-truth-statement-style:start */\r\n    body.wiki-reader-page #truth-and-religious-authority {\r\n      display: none;\r\n    }\r\n    #truth-and-religious-authority :is(.purpose-entry-context, .truth-statement-body) {\r\n      max-inline-size: 70ch;\r\n    }\r\n    .truth-statement-disclosure > summary {\r\n      box-sizing: border-box;\r\n      width: fit-content;\r\n      max-width: 100%;\r\n      min-height: 44px;\r\n      padding: 10px 12px;\r\n      border: 1px solid var(--line);\r\n      border-radius: 8px;\r\n      color: var(--wiki-link);\r\n      font-weight: 700;\r\n      line-height: 1.5;\r\n      cursor: pointer;\r\n    }\r\n    .truth-statement-disclosure > summary:focus-visible {\r\n      outline: 2px solid var(--wiki-link);\r\n      outline-offset: 3px;\r\n    }\r\n    .truth-statement-body {\r\n      margin-top: 16px;\r\n      color: var(--ink);\r\n      line-height: 1.65;\r\n    }\r\n    .truth-statement-body > p {\r\n      margin: 0 0 0.9em;\r\n    }\r\n    .truth-statement-body > p:last-child {\r\n      margin-bottom: 0;\r\n    }\r\n    /* theology-truth-statement-style:end */\r\n  </style>\r\n",
+              "added": "  <style>\nbody.wiki-theme-theology {\n  --paper: #f6f0df;\n  --paper-strong: #fff9ea;\n  --ink: #241a16;\n  --ink-soft: #66584c;\n  --line: rgba(95, 54, 111, 0.18);\n  --deep: #261634;\n  --deep-2: #4a2f64;\n  --accent: #8055a2;\n  --accent-soft: rgba(128, 85, 162, 0.12);\n  --teal: #b88737;\n  --wiki-link: #6b3e9b;\n  --wiki-crosslink: #b88737;\n  --wiki-missing: #b15c55;\n  --wiki-background: radial-gradient(circle at top left, rgba(128,85,162,0.12), transparent 24%), linear-gradient(180deg, #f3ebd8 0%, #efe2c8 100%);\n  --wiki-panel: rgba(255, 249, 234, 0.84);\n  --wiki-hero-panel: linear-gradient(150deg, rgba(63, 37, 82, 0.96), rgba(36, 22, 52, 0.96));\n  --wiki-hero-panel-text: #fff6df;\n  --shadow: 0 22px 60px rgba(54, 35, 18, 0.16);\n  --wiki-font: Georgia, \"Times New Roman\", serif;\n}\nbody.wiki-theme-theology .hero-copy::before {\n  content: \"illuminated manuscript\";\n}\n    .wiki-family-strip {\n      display: flex;\n      flex-wrap: wrap;\n      gap: 8px;\n      align-items: center;\n      margin: 0 0 18px;\n      padding: 10px;\n      border: 1px solid var(--line);\n      border-radius: 8px;\n      background: var(--wiki-panel);\n    }\n    .wiki-family-link {\n      display: inline-flex;\n      min-height: 32px;\n      align-items: center;\n      padding: 6px 9px;\n      border: 1px solid var(--line);\n      border-radius: 6px;\n      color: var(--wiki-link);\n      background: rgba(0, 0, 0, 0.14);\n      text-decoration: none;\n      font-weight: 700;\n    }\n    .wiki-family-link.current {\n      color: var(--wiki-hero-panel-text);\n      background: var(--accent-soft);\n    }\n    /* theology-truth-statement-style:start */\n    body.wiki-reader-page #truth-and-religious-authority {\n      display: none;\n    }\n    #truth-and-religious-authority :is(.purpose-entry-context, .truth-statement-body) {\n      max-inline-size: 70ch;\n    }\n    .truth-statement-disclosure > summary {\n      box-sizing: border-box;\n      width: fit-content;\n      max-width: 100%;\n      min-height: 44px;\n      padding: 10px 12px;\n      border: 1px solid var(--line);\n      border-radius: 8px;\n      color: var(--wiki-link);\n      font-weight: 700;\n      line-height: 1.5;\n      cursor: pointer;\n    }\n    .truth-statement-disclosure > summary:focus-visible {\n      outline: 2px solid var(--wiki-link);\n      outline-offset: 3px;\n    }\n    .truth-statement-body {\n      margin-top: 16px;\n      color: var(--ink);\n      line-height: 1.65;\n    }\n    .truth-statement-body > p {\n      margin: 0 0 0.9em;\n    }\n    .truth-statement-body > p:last-child {\n      margin-bottom: 0;\n    }\n    /* theology-truth-statement-style:end */\n  </style>\n"
+            },
+            {
+              "beforeIndex": 102,
+              "afterIndex": 102,
+              "removed": "</head>\r\n<body class=\"wiki-theme wiki-theme-theology\">\r\n  <main class=\"page-shell\">\r\n    <section class=\"hero\">\r\n      <div class=\"hero-copy\">\r\n        <p class=\"eyebrow\">Self-contained public-candidate wiki</p>\r\n        <h1>Theology Wiki</h1>\r\n        <p class=\"hero-text\">We revisit humanity's sacred inheritance through archaeology, critical history, and research aided by AI, exploring how our ancestors understood the world and how we might learn to care for it.</p>\r\n      </div>\r\n      <aside class=\"hero-panel\">\r\n        <div class=\"metric\">\r\n          <span class=\"metric-label\">Reader status</span>\r\n          <span class=\"metric-value\">Self-contained; no cross-wiki backlinks.</span>\r\n        </div>\r\n        <div class=\"metric\">\r\n          <span class=\"metric-label\">Indexed pages</span>\r\n",
+              "added": "</head>\n<body class=\"wiki-theme wiki-theme-theology\">\n  <main class=\"page-shell\">\n    <section class=\"hero\">\n      <div class=\"hero-copy\">\n        <p class=\"eyebrow\">Self-contained public-candidate wiki</p>\n        <h1>Theology Wiki</h1>\n        <p class=\"hero-text\">We revisit humanity's sacred inheritance through archaeology, critical history, and research aided by AI, exploring how our ancestors understood the world and how we might learn to care for it.</p>\n      </div>\n      <aside class=\"hero-panel\">\n        <div class=\"metric\">\n          <span class=\"metric-label\">Reader status</span>\n          <span class=\"metric-value\">Self-contained; no cross-wiki backlinks.</span>\n        </div>\n        <div class=\"metric\">\n          <span class=\"metric-label\">Indexed pages</span>\n"
+            },
+            {
+              "beforeIndex": 119,
+              "afterIndex": 119,
+              "removed": "        </div>\r\n        <div class=\"metric\">\r\n          <span class=\"metric-label\">Wikilink policy</span>\r\n          <span class=\"metric-value\">local Theology wikilinks only</span>\r\n        </div>\r\n      </aside>\r\n    </section>\r\n\r\n",
+              "added": "        </div>\n        <div class=\"metric\">\n          <span class=\"metric-label\">Wikilink policy</span>\n          <span class=\"metric-value\">local Theology wikilinks only</span>\n        </div>\n      </aside>\n    </section>\n\n"
+            },
+            {
+              "beforeIndex": 189,
+              "afterIndex": 189,
+              "removed": "      <p><a href=\"./contested-inheritance/christology-comparisons.html#passage-19\">Compare John 10:30</a> · <a href=\"./contested-inheritance/christology-comparisons.html#passage-163\">Read John 17:11</a></p>\n      <p><a href=\"./contested-inheritance/christology-comparisons.html\">Browse all 170 Christology comparisons</a> · <a href=\"./contested-inheritance/onias-to-hermetic-witnesses.html#three-rules-for-passing-on-a-secret\">How James and Hermetic texts pass on a secret</a> · <a href=\"./discover/index.html\">Find more studies</a></p>\n",
+              "added": "      <p><a href=\"./contested-inheritance/christology-plain-speak.html#passage-19\">Compare John 10:30</a> · <a href=\"./contested-inheritance/christology-plain-speak.html#passage-163\">Read John 17:11</a></p>\n      <p><a href=\"./contested-inheritance/christology-plain-speak.html\">Read all 170 Christology cards in Plain Speak</a> · <a href=\"./contested-inheritance/onias-to-hermetic-witnesses.html#three-rules-for-passing-on-a-secret\">How James and Hermetic texts pass on a secret</a> · <a href=\"./discover/index.html\">Find more studies</a></p>\n"
+            },
+            {
+              "beforeIndex": 227,
+              "afterIndex": 227,
+              "removed": "    </nav>\r\n\r\n    <nav class=\"wiki-family-strip\" aria-label=\"New research series\"><a class=\"wiki-family-link\" href=\"./religious-development/index.html\">New series: Evil, Agency, and the Repair of the World</a></nav>\r\n\r\n    <section class=\"layout\">\r\n      <aside class=\"panel\">\r\n        <label class=\"panel-label\" for=\"page-search\">Pages</label>\r\n        <input id=\"page-search\" type=\"search\" placeholder=\"Search pages\">\r\n        <ul id=\"page-list\" class=\"page-list\"></ul>\r\n      </aside>\r\n\r\n      <article class=\"panel article-panel\">\r\n        <p id=\"article-topic\" class=\"article-topic\">Loading</p>\r\n        <h2 id=\"article-title\">Loading wiki</h2>\r\n        <p id=\"article-summary\" class=\"article-summary\"></p>\r\n        <div id=\"article-body\" class=\"article-body\"></div>\r\n      </article>\r\n\r\n      <aside class=\"panel\">\r\n        <span class=\"panel-label\">Reader metadata</span>\r\n        <p class=\"panel-note\"><strong>Room:</strong> <span id=\"xr-room\">Loading</span></p>\r\n        <p class=\"panel-note\"><strong>Deck:</strong> <span id=\"xr-deck\">Loading</span></p>\r\n\r\n        <span class=\"panel-label\">Tags</span>\r\n        <div id=\"tag-list\" class=\"tag-list\"></div>\r\n\r\n        <span class=\"panel-label\">Related</span>\r\n        <ul id=\"related-list\" class=\"meta-list\"></ul>\r\n\r\n        <span class=\"panel-label\">Sources</span>\r\n        <ul id=\"source-list\" class=\"meta-list\"></ul>\r\n      </aside>\r\n    </section>\r\n  </main>\r\n  <script>\r\n    window.WIKI_READER_CONFIG = {\r\n      \"routeParam\": \"page\",\r\n      \"fallbackSlug\": \"home\",\r\n",
+              "added": "    </nav>\n\n    <nav class=\"wiki-family-strip\" aria-label=\"New research series\"><a class=\"wiki-family-link\" href=\"./religious-development/index.html\">New series: Evil, Agency, and the Repair of the World</a></nav>\n\n    <section class=\"layout\">\n      <aside class=\"panel\">\n        <label class=\"panel-label\" for=\"page-search\">Pages</label>\n        <input id=\"page-search\" type=\"search\" placeholder=\"Search pages\">\n        <ul id=\"page-list\" class=\"page-list\"></ul>\n      </aside>\n\n      <article class=\"panel article-panel\">\n        <p id=\"article-topic\" class=\"article-topic\">Loading</p>\n        <h2 id=\"article-title\">Loading wiki</h2>\n        <p id=\"article-summary\" class=\"article-summary\"></p>\n        <div id=\"article-body\" class=\"article-body\"></div>\n      </article>\n\n      <aside class=\"panel\">\n        <span class=\"panel-label\">Reader metadata</span>\n        <p class=\"panel-note\"><strong>Room:</strong> <span id=\"xr-room\">Loading</span></p>\n        <p class=\"panel-note\"><strong>Deck:</strong> <span id=\"xr-deck\">Loading</span></p>\n\n        <span class=\"panel-label\">Tags</span>\n        <div id=\"tag-list\" class=\"tag-list\"></div>\n\n        <span class=\"panel-label\">Related</span>\n        <ul id=\"related-list\" class=\"meta-list\"></ul>\n\n        <span class=\"panel-label\">Sources</span>\n        <ul id=\"source-list\" class=\"meta-list\"></ul>\n      </aside>\n    </section>\n  </main>\n  <script>\n    window.WIKI_READER_CONFIG = {\n      \"routeParam\": \"page\",\n      \"fallbackSlug\": \"home\",\n"
+            },
+            {
+              "beforeIndex": 274,
+              "afterIndex": 274,
+              "removed": "      \"crossWiki\": {\r\n            \"currentWiki\": \"theology\",\r\n            \"allowedOutboundWikis\": [],\r\n",
+              "added": "      \"crossWiki\": {\n            \"currentWiki\": \"theology\",\n            \"allowedOutboundWikis\": [],\n"
+            },
+            {
+              "beforeIndex": 278,
+              "afterIndex": 278,
+              "removed": "      }\r\n};\r\n  </script>\r\n",
+              "added": "      }\n};\n  </script>\n"
+            },
+            {
+              "beforeIndex": 282,
+              "afterIndex": 282,
+              "removed": "</body>\r\n</html>\r\n",
+              "added": "</body>\n</html>\n"
+            }
+          ]
+        },
+        {
+          "revision": "bf3301b59db2235ca025fc8eb3c7e2b9b8e99a77",
+          "beforeSha256": "33a07541c02211446fdb7479ab944e2a0cd1adc83f7118dd627dc7cf83bf642c",
+          "afterSha256": "f25f913767380492335953a94558744db6fa2e3bfe3f919d320f4948c06c0867",
+          "edits": [
+            {
+              "beforeIndex": 190,
+              "afterIndex": 190,
+              "removed": "      <p><a href=\"./contested-inheritance/christology-plain-speak.html\">Read all 170 Christology cards in Plain Speak</a> · <a href=\"./contested-inheritance/onias-to-hermetic-witnesses.html#three-rules-for-passing-on-a-secret\">How James and Hermetic texts pass on a secret</a> · <a href=\"./discover/index.html\">Find more studies</a></p>\n",
+              "added": "      <p><a href=\"./contested-inheritance/christology-plain-speak.html\">Read all 170 Christology cards in Plain Speak</a> · <a href=\"./contested-inheritance/onias-to-hermetic-witnesses.html#three-rules-for-passing-on-a-secret\">How James and Hermetic texts pass on a secret</a> · <a href=\"./discover/index.html#routes\">Browse guided reading routes</a></p>\n"
+            }
+          ]
+        },
+        {
+          "revision": "20e724629185afe7e23720c5b8238f8521d3f170",
+          "beforeSha256": "f25f913767380492335953a94558744db6fa2e3bfe3f919d320f4948c06c0867",
+          "afterSha256": "f3194dee48658ebd58bb5e8a448c715835e4752687a78517066cd802aacbcf56",
+          "edits": [
+            {
+              "beforeIndex": 101,
+              "afterIndex": 101,
+              "removed": "<!-- theology-contested-inheritance-assets --><script defer src=\"./contested-inheritance/reader-links.js?v=d198da77d6fc\"></script><!-- theology-purpose-assets --><link rel=\"stylesheet\" href=\"./purpose/entrance.css?v=20261109\">\n",
+              "added": "<!-- theology-contested-inheritance-assets --><script defer src=\"./contested-inheritance/reader-links.js?v=c42e97f92a73\"></script><!-- theology-purpose-assets --><link rel=\"stylesheet\" href=\"./purpose/entrance.css?v=20261109\">\n"
+            },
+            {
+              "beforeIndex": 281,
+              "afterIndex": 281,
+              "removed": "  <script src=\"./assets/js/research-core.js?v=2026.09.18-comparative-religion-1\"></script><script src=\"./assets/js/depth-tools.js?v=2026.09.18-comparative-religion-1&amp;release=20261106&amp;purpose=20261109&amp;bighistory=20261202\"></script><script src=\"./assets/js/foundation-tools.js?v=2026.09.18-comparative-religion-1\"></script><script src=\"./assets/js/roadmap-tools.js?v=2026.09.18-comparative-religion-1\"></script><script src=\"./assets/js/atlas-core.js?v=2026.09.18-comparative-religion-1\"></script><script src=\"./assets/js/atlas-tools.js?v=2026.09.18-comparative-religion-1\"></script><script src=\"./assets/js/listening-core.js?v=2026.09.18-comparative-religion-1\"></script><script src=\"./assets/js/products-tools.js?v=2026.09.18-comparative-religion-1&amp;asset=c036256e7bc657e8\"></script><script src=\"./assets/js/evidence-core.js?v=2026.09.18-comparative-religion-1\"></script><script src=\"./assets/js/evidence-tools.js?v=2026.09.18-comparative-religion-1\"></script><script src=\"./assets/js/pauline-core.js?v=2026.09.18-comparative-religion-1&amp;asset=e3741a499022231d\"></script><script src=\"./assets/js/pauline-tools.js?v=2026.09.18-comparative-religion-1&amp;asset=a8fa11674bc58013\"></script><script src=\"./assets/js/connected-tools.js?v=2026.09.18-comparative-religion-1&amp;asset=ae19e5e48710f629\"></script><!-- evidence-review-assets --><script src=\"./evidence-review-20261109/reader-guide.js?v=20261109-1\"></script><script src=\"./assets/js/research-tools.js?v=a65f00b1ce7fb169\"></script><script src=\"./assets/js/theology-reader.js?v=04b8bfb9bc6e5ef4\" defer></script>\n",
+              "added": "  <script src=\"./assets/js/research-core.js?v=2026.09.18-comparative-religion-1\"></script><script src=\"./assets/js/depth-tools.js?v=2026.09.18-comparative-religion-1&amp;release=20261106&amp;purpose=20261109&amp;bighistory=20261202\"></script><script src=\"./assets/js/foundation-tools.js?v=2026.09.18-comparative-religion-1\"></script><script src=\"./assets/js/roadmap-tools.js?v=2026.09.18-comparative-religion-1\"></script><script src=\"./assets/js/atlas-core.js?v=2026.09.18-comparative-religion-1\"></script><script src=\"./assets/js/atlas-tools.js?v=2026.09.18-comparative-religion-1\"></script><script src=\"./assets/js/listening-core.js?v=2026.09.18-comparative-religion-1\"></script><script src=\"./assets/js/products-tools.js?v=2026.09.18-comparative-religion-1&amp;asset=c036256e7bc657e8\"></script><script src=\"./assets/js/evidence-core.js?v=2026.09.18-comparative-religion-1\"></script><script src=\"./assets/js/evidence-tools.js?v=2026.09.18-comparative-religion-1\"></script><script src=\"./assets/js/pauline-core.js?v=2026.09.18-comparative-religion-1&amp;asset=e3741a499022231d\"></script><script src=\"./assets/js/pauline-tools.js?v=2026.09.18-comparative-religion-1&amp;asset=a8fa11674bc58013\"></script><script src=\"./assets/js/connected-tools.js?v=2026.09.18-comparative-religion-1&amp;asset=ae19e5e48710f629\"></script><!-- evidence-review-assets --><script src=\"./evidence-review-20261109/reader-guide.js?v=20261109-1\"></script><script src=\"./assets/js/research-tools.js?v=a65f00b1ce7fb169\"></script><script src=\"./assets/js/theology-reader.js?v=b3cb15e56508b7c5\" defer></script>\n"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "theology-wiki/san-reader.html",
+      "baseRevision": "d2c1d8680d6d1b6b27d3fcae12508b5288b4d733",
+      "baseSha256": "601b54a8eb19db3335dd427c94cd8068ae013eff366f487c652d656756c8bb05",
+      "currentSha256": "abefe4c94163e415544dd2ef692c27f1186f4c6ed12f553e8459066009b8ace4",
+      "steps": [
+        {
+          "revision": "3848d9c5f25196783423d803f4089ec554f8cddc",
+          "beforeSha256": "601b54a8eb19db3335dd427c94cd8068ae013eff366f487c652d656756c8bb05",
+          "afterSha256": "9004ae31bacead6856a56487d901c05965515a0a16b928d21932dd59e5661a4e",
+          "edits": [
+            {
+              "beforeIndex": 1263,
+              "afterIndex": 1263,
+              "removed": "        <p class=\"hero-text\">Follow the argument. Read the conversation. Explore awakening, authority and repair through a connected research library.</p>\n",
+              "added": "        <p class=\"hero-text\">We revisit humanity's sacred inheritance through archaeology, critical history, and research aided by AI, exploring how our ancestors understood the world and how we might learn to care for it.</p>\n"
+            },
+            {
+              "beforeIndex": 1267,
+              "afterIndex": 1267,
+              "removed": "",
+              "added": "<!-- theology-big-history-intro:start -->\n    <section class=\"purpose-entry\" aria-labelledby=\"big-history-entry-title\">\n      <p class=\"purpose-entry-kicker\">New connected history</p>\n      <h2 id=\"big-history-entry-title\">Big Religious History</h2>\n      <p class=\"purpose-entry-context\">Explore 17 studies of Eden, childhood, ancient civilizations, personal revelation, Christian ethics, and humanity's search for a shared moral compass.</p>\n      <a class=\"purpose-entry-link\" href=\"./big-religious-history-20261202/index.html\">Read the overview and explore the studies</a>\n    </section>\n<!-- theology-big-history-intro:end -->\n"
+            },
+            {
+              "beforeIndex": 1279,
+              "afterIndex": 1287,
+              "removed": "",
+              "added": "      <a class=\"wiki-family-link\" href=\"./big-religious-history-20261202/index.html\">Big Religious History</a>\n"
+            },
+            {
+              "beforeIndex": 1593,
+              "afterIndex": 1602,
+              "removed": "  <script src=\"./assets/js/depth-tools.js?v=2026.09.18-comparative-religion-1&amp;release=20261106&amp;purpose=20261109\"></script>\n",
+              "added": "  <script src=\"./assets/js/depth-tools.js?v=2026.09.18-comparative-religion-1&amp;release=20261106&amp;purpose=20261109&amp;bighistory=20261202\"></script>\n"
+            }
+          ]
+        },
+        {
+          "revision": "6b1a0c952105f48c68d7d04cc173392ca6e608c4",
+          "beforeSha256": "9004ae31bacead6856a56487d901c05965515a0a16b928d21932dd59e5661a4e",
+          "afterSha256": "ff65b99b00b6dd293ac475bcf8e322a664d935445a1eb622bf105cf117b4894f",
+          "edits": [
+            {
+              "beforeIndex": 1250,
+              "afterIndex": 1250,
+              "removed": "</head>\n",
+              "added": "<!-- theology-contested-inheritance-assets --><script defer src=\"./contested-inheritance/reader-links.js?v=a43c9546410d\"></script></head>\n"
+            }
+          ]
+        },
+        {
+          "revision": "58b06c84a3110e24c7e3885bdd203be36d3d4ae4",
+          "beforeSha256": "ff65b99b00b6dd293ac475bcf8e322a664d935445a1eb622bf105cf117b4894f",
+          "afterSha256": "29aebff4496574cf0eb3c3910ccd8285b7da5339a6c394243e6c066904376259",
+          "edits": [
+            {
+              "beforeIndex": 1249,
+              "afterIndex": 1249,
+              "removed": "<!-- theology-purpose-assets --><link rel=\"stylesheet\" href=\"./purpose/entrance.css?v=20261109\">\n<!-- theology-contested-inheritance-assets --><script defer src=\"./contested-inheritance/reader-links.js?v=a43c9546410d\"></script></head>\n",
+              "added": "<!-- theology-contested-inheritance-assets --><script defer src=\"./contested-inheritance/reader-links.js?v=a43c9546410d\"></script><!-- theology-purpose-assets --><link rel=\"stylesheet\" href=\"./purpose/entrance.css?v=20261109\">\n</head>\n"
+            }
+          ]
+        },
+        {
+          "revision": "6293a98dcf22708d713fe090a37cc0c761686215",
+          "beforeSha256": "29aebff4496574cf0eb3c3910ccd8285b7da5339a6c394243e6c066904376259",
+          "afterSha256": "6cf4dcd5d7469d3ae1d91281148b31411253a0ace0225a773ef367680f13b434",
+          "edits": [
+            {
+              "beforeIndex": 1249,
+              "afterIndex": 1249,
+              "removed": "<!-- theology-contested-inheritance-assets --><script defer src=\"./contested-inheritance/reader-links.js?v=a43c9546410d\"></script><!-- theology-purpose-assets --><link rel=\"stylesheet\" href=\"./purpose/entrance.css?v=20261109\">\n",
+              "added": "<!-- theology-contested-inheritance-assets --><script defer src=\"./contested-inheritance/reader-links.js?v=5d026effd705\"></script><!-- theology-purpose-assets --><link rel=\"stylesheet\" href=\"./purpose/entrance.css?v=20261109\">\n"
+            }
+          ]
+        },
+        {
+          "revision": "dd19c1529fc3747a4f9a5ce33d967b2d8a98c722",
+          "beforeSha256": "6cf4dcd5d7469d3ae1d91281148b31411253a0ace0225a773ef367680f13b434",
+          "afterSha256": "50015c83f92c76e133d8d50cbceddbff307d76446626d98c6a62f86eeecf821d",
+          "edits": [
+            {
+              "beforeIndex": 1249,
+              "afterIndex": 1249,
+              "removed": "<!-- theology-contested-inheritance-assets --><script defer src=\"./contested-inheritance/reader-links.js?v=5d026effd705\"></script><!-- theology-purpose-assets --><link rel=\"stylesheet\" href=\"./purpose/entrance.css?v=20261109\">\n",
+              "added": "<!-- theology-contested-inheritance-assets --><script defer src=\"./contested-inheritance/reader-links.js?v=63bd214fa056\"></script><!-- theology-purpose-assets --><link rel=\"stylesheet\" href=\"./purpose/entrance.css?v=20261109\">\n"
+            }
+          ]
+        },
+        {
+          "revision": "3b11071af7d34ddc8ebd9975ef7430f078a002ca",
+          "beforeSha256": "50015c83f92c76e133d8d50cbceddbff307d76446626d98c6a62f86eeecf821d",
+          "afterSha256": "e769f60b198ede5e34d43aa2a509ab75b7e40cf98ca8151403bb3902958d3e39",
+          "edits": [
+            {
+              "beforeIndex": 1239,
+              "afterIndex": 1239,
+              "removed": "",
+              "added": "    /* theology-truth-statement-style:start */\n    body.wiki-reader-page #truth-and-religious-authority {\n      display: none;\n    }\n    #truth-and-religious-authority :is(.purpose-entry-context, .truth-statement-body) {\n      max-inline-size: 70ch;\n    }\n    .truth-statement-disclosure > summary {\n      box-sizing: border-box;\n      width: fit-content;\n      max-width: 100%;\n      min-height: 44px;\n      padding: 10px 12px;\n      border: 1px solid var(--line);\n      border-radius: 8px;\n      color: var(--wiki-link);\n      font-weight: 700;\n      line-height: 1.5;\n      cursor: pointer;\n    }\n    .truth-statement-disclosure > summary:focus-visible {\n      outline: 2px solid var(--wiki-link);\n      outline-offset: 3px;\n    }\n    .truth-statement-body {\n      margin-top: 16px;\n      color: var(--ink);\n      line-height: 1.65;\n    }\n    .truth-statement-body > p {\n      margin: 0 0 0.9em;\n    }\n    .truth-statement-body > p:last-child {\n      margin-bottom: 0;\n    }\n    /* theology-truth-statement-style:end */\n"
+            },
+            {
+              "beforeIndex": 1266,
+              "afterIndex": 1302,
+              "removed": "",
+              "added": "\n<!-- theology-truth-statement:start -->\n    <section class=\"purpose-entry\" id=\"truth-and-religious-authority\" aria-labelledby=\"truth-statement-title\">\n      <p class=\"purpose-entry-kicker\">An editorial principle</p>\n      <h2 id=\"truth-statement-title\">Truth and religious authority</h2>\n      <p class=\"purpose-entry-quote\" data-truth-paragraph>If God is truth, then no genuine discovery of truth can constitute rebellion against God.</p>\n      <p class=\"purpose-entry-context\" data-truth-paragraph>If a historical discovery contradicts something your church teaches, the discovery itself is not an attack on God. It is an opportunity to correct a potentially mistaken human understanding of God.</p>\n      <details class=\"truth-statement-disclosure\">\n        <summary>Read the full statement</summary>\n        <div class=\"truth-statement-body\">\n          <p data-truth-paragraph>The moment you begin questioning someone's motives rather than examining the evidence they present, you risk placing the preservation of religious authority above the pursuit of truth.</p>\n          <p data-truth-paragraph>This is what I mean by Christo-authoritarianism. It is the appropriation of the authority of Christ to protect human religious authority from scrutiny, accountability, and correction.</p>\n          <p data-truth-paragraph>The Catholic Church must confront this problem when defending its claims about apostolic succession, ecclesiastical authority, and the historical development of the papacy.</p>\n          <p data-truth-paragraph>Calvary Chapel must confront this same problem when defending biblical inerrancy, pastoral authority, the Moses model, and its particular interpretations of Scripture.</p>\n          <p data-truth-paragraph>Rejecting the Pope does not automatically free a religious institution from the authoritarian tendencies it identifies in Roman Catholicism. A Protestant pastor can reproduce the same underlying problem without claiming apostolic succession.</p>\n          <p data-truth-paragraph>Jesus confronted religious authorities who elevated human traditions above the commandments of God. In Mark 7:8-13, he explicitly condemned the practice of nullifying the word of God through human tradition.</p>\n          <p data-truth-paragraph>In Matthew 23, Jesus condemned religious leaders who exalted their own authority while neglecting justice, mercy, and faithfulness.</p>\n          <p data-truth-paragraph>In Acts 17:11, the Bereans were praised for examining the Scriptures to determine whether what they were being taught was true. Their scrutiny was treated as a virtue, not as rebellion.</p>\n          <p data-truth-paragraph>In 1 Thessalonians 5:21, believers are instructed to test everything and hold fast to what is good.</p>\n          <p data-truth-paragraph>In Acts 5:29, the apostles declare that we must obey God rather than human beings.</p>\n          <p data-truth-paragraph>These principles cannot legitimately be applied to every religious institution except your own.</p>\n          <p data-truth-paragraph>If you believe that another denomination has been deceived by centuries of religious tradition, you must acknowledge the possibility that your own denomination has been deceived as well.</p>\n          <p data-truth-paragraph>If you believe that another religious authority should submit its historical claims to examination, your own religious authority must be willing to do the same.</p>\n          <p data-truth-paragraph>If you believe that another church has confused its institutional authority with the authority of God, you must examine whether your own church has committed the same error.</p>\n          <p data-truth-paragraph>Otherwise, you are not applying a universal theological principle. You are defending a religious hierarchy through a double standard.</p>\n          <p data-truth-paragraph>The fundamental question is not whether you believe in biblical inerrancy or apostolic succession. The fundamental question is whether your commitment to these doctrines permits you to acknowledge evidence that challenges your understanding of them.</p>\n          <p data-truth-paragraph>God does not become less true when a pastor is proven wrong. God does not become less holy when a pope is proven wrong. God does not lose authority when a religious institution is corrected.</p>\n          <p data-truth-paragraph>But a religious institution that knowingly suppresses truth to preserve its authority places itself in opposition to the very God it claims to serve.</p>\n          <p data-truth-paragraph>That is why Christo-authoritarianism is not merely a political or sociological problem. It is a theological problem.</p>\n          <p data-truth-paragraph>It substitutes loyalty to human authority for loyalty to God.</p>\n          <p data-truth-paragraph>It treats the defense of institutional certainty as more important than intellectual honesty.</p>\n          <p data-truth-paragraph>It risks condemning the pursuit of truth as rebellion against the source of truth itself.</p>\n          <p data-truth-paragraph>If we genuinely love God, we should welcome the discovery that we have been wrong, because every correction brings us closer to the truth.</p>\n          <p data-truth-paragraph>A church should never require someone to choose between intellectual honesty and faithfulness to God.</p>\n          <p data-truth-paragraph>Any church that does so has fundamentally misunderstood what faithfulness to God means.</p>\n        </div>\n      </details>\n    </section>\n<!-- theology-truth-statement:end -->\n"
+            }
+          ]
+        },
+        {
+          "revision": "b74d9e8f85ff03783b2d769835f4dbf0d232333a",
+          "beforeSha256": "e769f60b198ede5e34d43aa2a509ab75b7e40cf98ca8151403bb3902958d3e39",
+          "afterSha256": "dab4b4b9646f3da419cc2d6a88f29c9a665154cb1071f1d1a8d80a3fb04df2a4",
+          "edits": [
+            {
+              "beforeIndex": 1307,
+              "afterIndex": 1307,
+              "removed": "",
+              "added": "<!-- theology-truth-lead:start -->\n      <div class=\"truth-statement-body\">\n        <p>When evidence challenges something our church teaches, do we examine the evidence or put the person who brought it on trial?</p>\n        <p>Scripture itself is open to examination. Who wrote a passage, when it took shape, how it changed in transmission, and whether it accurately reports an event are historical questions. Historical inquiry cannot decide by itself whether God inspired a text. Faith in its inspiration cannot decide the historical answers in advance.</p>\n      </div>\n<!-- theology-truth-lead:end -->\n"
+            },
+            {
+              "beforeIndex": 1339,
+              "afterIndex": 1345,
+              "removed": "",
+              "added": "<!-- theology-truth-outro:start -->\n      <div class=\"truth-statement-body\">\n        <p>The same standard applies to Catholic claims about apostolic succession, to Calvary Chapel’s claims about Scripture and pastoral authority, and to the alternative histories proposed on this Wiki. Disagreement is welcome. Show where the evidence is wrong or where the conclusion goes beyond it. When a church knowingly suppresses truth and calls that obedience to Christ, it acts against the God it claims to serve.</p>\n        <p>Start with <a href=\"./purpose/index.html#method\">how the Wiki weighs evidence</a>. Then see the rule applied to <a href=\"./contested-inheritance/eden-agriculture.html#the-king-list-and-compressed-reigns\">the Wiki’s own King List hypothesis</a>: the numbers did not add up as the simplest version predicted, so that version lost support.</p>\n      </div>\n      <details class=\"truth-statement-disclosure\">\n        <summary>Read the churches’ own sources</summary>\n        <div class=\"truth-statement-body\">\n          <p>The Catholic <a href=\"https://1981.catholic-resources.org/ChurchDocs/PBC_1993_InterpBibleChurch.htm\">Pontifical Biblical Commission (1993, I.A)</a> calls the historical-critical method indispensable for studying ancient texts. <a href=\"https://www.vatican.va/content/benedict-xvi/en/speeches/2008/october/documents/hf_ben-xvi_spe_20081014_sinodo.html\">Benedict XVI (2008)</a> affirms its necessity alongside theological interpretation. <a href=\"https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/02/04/260204a.html\">Leo XIV (February 4, 2026)</a> says interpretation cannot dispense with historical setting or literary form.</p>\n          <p>The <a href=\"https://calvarycca.org/statement-of-faith/\">Calvary Chapel Association</a> and <a href=\"https://calvarychapel.com/beliefs/\">Calvary Global Network</a> profess biblical inerrancy. That commitment does not answer, for example, which ending the earliest copies of Mark preserve or who wrote the longer ending. Those questions are open to examination.</p>\n        </div>\n      </details>\n<!-- theology-truth-outro:end -->\n"
+            }
+          ]
+        },
+        {
+          "revision": "d747c783b459b635ec0ed0352289d0368687ebac",
+          "beforeSha256": "dab4b4b9646f3da419cc2d6a88f29c9a665154cb1071f1d1a8d80a3fb04df2a4",
+          "afterSha256": "1c1d62f7b81a017800ac3fe2693b625c25862128fd37e13aad4b6178dbf473d1",
+          "edits": [
+            {
+              "beforeIndex": 1285,
+              "afterIndex": 1285,
+              "removed": "<!-- theology-contested-inheritance-assets --><script defer src=\"./contested-inheritance/reader-links.js?v=63bd214fa056\"></script><!-- theology-purpose-assets --><link rel=\"stylesheet\" href=\"./purpose/entrance.css?v=20261109\">\n",
+              "added": "<!-- theology-contested-inheritance-assets --><script defer src=\"./contested-inheritance/reader-links.js?v=d198da77d6fc\"></script><!-- theology-purpose-assets --><link rel=\"stylesheet\" href=\"./purpose/entrance.css?v=20261109\">\n"
+            }
+          ]
+        },
+        {
+          "revision": "fb8dc744e93b37f5f8b63ebfad6fca1825e89d06",
+          "beforeSha256": "1c1d62f7b81a017800ac3fe2693b625c25862128fd37e13aad4b6178dbf473d1",
+          "afterSha256": "2b12a2f361c9e689b3098edd32f59fec74e10cf4933f9ebc831252054319bed1",
+          "edits": [
+            {
+              "beforeIndex": 1360,
+              "afterIndex": 1360,
+              "removed": "",
+              "added": "    <section class=\"purpose-entry\" id=\"start-with-a-question\" aria-labelledby=\"start-with-a-question-title\">\n      <p class=\"purpose-entry-kicker\">Read the evidence</p>\n      <h2 id=\"start-with-a-question-title\">What does John mean by “one”?</h2>\n      <p class=\"purpose-entry-context\">Put Jesus’s words about the Father beside his prayer that his followers may be one. The verse deck shows competing readings and the grammatical and historical notes behind them.</p>\n      <p><a href=\"./contested-inheritance/christology-comparisons.html#passage-19\">Compare John 10:30</a> · <a href=\"./contested-inheritance/christology-comparisons.html#passage-163\">Read John 17:11</a></p>\n      <p><a href=\"./contested-inheritance/christology-comparisons.html\">Browse all 170 Christology comparisons</a> · <a href=\"./contested-inheritance/onias-to-hermetic-witnesses.html#three-rules-for-passing-on-a-secret\">How James and Hermetic texts pass on a secret</a> · <a href=\"./discover/index.html\">Find more studies</a></p>\n    </section>\n"
+            }
+          ]
+        },
+        {
+          "revision": "c986b9297014a4b5340afbe2a0bcf06d90466130",
+          "beforeSha256": "2b12a2f361c9e689b3098edd32f59fec74e10cf4933f9ebc831252054319bed1",
+          "afterSha256": "5cfb65f791406393b8eff3d7a77d6218729df6334e598d023b11eee70549387a",
+          "edits": [
+            {
+              "beforeIndex": 1360,
+              "afterIndex": 1360,
+              "removed": "",
+              "added": "\n"
+            }
+          ]
+        },
+        {
+          "revision": "840240913751a6c7fa0b7a709800a10ef9d98886",
+          "beforeSha256": "5cfb65f791406393b8eff3d7a77d6218729df6334e598d023b11eee70549387a",
+          "afterSha256": "7cae41779cdff34b854b896bff42c3af4960bbbd3c261329af56d9a18ae26af9",
+          "edits": [
+            {
+              "beforeIndex": 1365,
+              "afterIndex": 1365,
+              "removed": "      <p><a href=\"./contested-inheritance/christology-comparisons.html#passage-19\">Compare John 10:30</a> · <a href=\"./contested-inheritance/christology-comparisons.html#passage-163\">Read John 17:11</a></p>\n      <p><a href=\"./contested-inheritance/christology-comparisons.html\">Browse all 170 Christology comparisons</a> · <a href=\"./contested-inheritance/onias-to-hermetic-witnesses.html#three-rules-for-passing-on-a-secret\">How James and Hermetic texts pass on a secret</a> · <a href=\"./discover/index.html\">Find more studies</a></p>\n",
+              "added": "      <p><a href=\"./contested-inheritance/christology-plain-speak.html#passage-19\">Compare John 10:30</a> · <a href=\"./contested-inheritance/christology-plain-speak.html#passage-163\">Read John 17:11</a></p>\n      <p><a href=\"./contested-inheritance/christology-plain-speak.html\">Read all 170 Christology cards in Plain Speak</a> · <a href=\"./contested-inheritance/onias-to-hermetic-witnesses.html#three-rules-for-passing-on-a-secret\">How James and Hermetic texts pass on a secret</a> · <a href=\"./discover/index.html\">Find more studies</a></p>\n"
+            }
+          ]
+        },
+        {
+          "revision": "bb1c7e163c50b66b6b7dce7c2ae1c1c335f82ab1",
+          "beforeSha256": "7cae41779cdff34b854b896bff42c3af4960bbbd3c261329af56d9a18ae26af9",
+          "afterSha256": "3481bc8de66ec0c96b3be6ab3dbb38201930be98de95b38144357904e271f36d",
+          "edits": [
+            {
+              "beforeIndex": 1285,
+              "afterIndex": 1285,
+              "removed": "<!-- theology-contested-inheritance-assets --><script defer src=\"./contested-inheritance/reader-links.js?v=d198da77d6fc\"></script><!-- theology-purpose-assets --><link rel=\"stylesheet\" href=\"./purpose/entrance.css?v=20261109\">\n",
+              "added": "<!-- theology-contested-inheritance-assets --><script defer src=\"./contested-inheritance/reader-links.js?v=c42e97f92a73\"></script><!-- theology-purpose-assets --><link rel=\"stylesheet\" href=\"./purpose/entrance.css?v=20261109\">\n"
+            }
+          ]
+        },
+        {
+          "revision": "44d50359be4801c2633a0764841327122a69f3a5",
+          "beforeSha256": "3481bc8de66ec0c96b3be6ab3dbb38201930be98de95b38144357904e271f36d",
+          "afterSha256": "462367df676c181f81f0f61e7a8eff69e00b97157dcfa2a8b97432c61fd0b4f2",
+          "edits": [
+            {
+              "beforeIndex": 1590,
+              "afterIndex": 1590,
+              "removed": "",
+              "added": "        const workbenchReading = heading.closest('details.evidence-fallback');\n        if (workbenchReading) workbenchReading.open = true;\n"
+            },
+            {
+              "beforeIndex": 1706,
+              "afterIndex": 1708,
+              "removed": "  <script src=\"./assets/js/roadmap-tools.js?v=2026.09.18-comparative-religion-1\"></script><script src=\"./assets/js/atlas-core.js?v=2026.09.18-comparative-religion-1\"></script><script src=\"./assets/js/atlas-tools.js?v=2026.09.18-comparative-religion-1\"></script><script src=\"./assets/js/listening-core.js?v=2026.09.18-comparative-religion-1\"></script><script src=\"./assets/js/products-tools.js?v=2026.09.18-comparative-religion-1&amp;asset=c036256e7bc657e8\"></script><script src=\"./assets/js/evidence-core.js?v=2026.09.18-comparative-religion-1\"></script><script src=\"./assets/js/evidence-tools.js?v=2026.09.18-comparative-religion-1\"></script><script src=\"./assets/js/pauline-core.js?v=2026.09.18-comparative-religion-1&amp;asset=e3741a499022231d\"></script><script src=\"./assets/js/pauline-tools.js?v=2026.09.18-comparative-religion-1&amp;asset=a8fa11674bc58013\"></script><script src=\"./assets/js/connected-tools.js?v=2026.09.18-comparative-religion-1&amp;asset=ae19e5e48710f629\"></script><!-- evidence-review-assets --><script src=\"./evidence-review-20261109/reader-guide.js?v=20261109-1\"></script><script src=\"./assets/js/research-tools.js?v=a65f00b1ce7fb169\"></script>\n",
+              "added": "  <script src=\"./assets/js/roadmap-tools.js?v=2026.09.18-comparative-religion-1\"></script><script src=\"./assets/js/atlas-core.js?v=2026.09.18-comparative-religion-1\"></script><script src=\"./assets/js/atlas-tools.js?v=2026.09.18-comparative-religion-1\"></script><script src=\"./assets/js/listening-core.js?v=2026.09.18-comparative-religion-1\"></script><script src=\"./assets/js/products-tools.js?v=2026.09.18-comparative-religion-1&amp;asset=c036256e7bc657e8\"></script><script src=\"./assets/js/evidence-core.js?v=2026.09.18-comparative-religion-1\"></script><script src=\"./assets/js/evidence-tools.js?v=2026.09.18-comparative-religion-1&amp;asset=reading-bookmark-20261221\"></script><script src=\"./assets/js/pauline-core.js?v=2026.09.18-comparative-religion-1&amp;asset=e3741a499022231d\"></script><script src=\"./assets/js/pauline-tools.js?v=2026.09.18-comparative-religion-1&amp;asset=a8fa11674bc58013\"></script><script src=\"./assets/js/connected-tools.js?v=2026.09.18-comparative-religion-1&amp;asset=ae19e5e48710f629\"></script><!-- evidence-review-assets --><script src=\"./evidence-review-20261109/reader-guide.js?v=20261109-1\"></script><script src=\"./assets/js/research-tools.js?v=a65f00b1ce7fb169\"></script>\n"
+            }
+          ]
+        },
+        {
+          "revision": "20e724629185afe7e23720c5b8238f8521d3f170",
+          "beforeSha256": "462367df676c181f81f0f61e7a8eff69e00b97157dcfa2a8b97432c61fd0b4f2",
+          "afterSha256": "abefe4c94163e415544dd2ef692c27f1186f4c6ed12f553e8459066009b8ace4",
+          "edits": [
+            {
+              "beforeIndex": 1712,
+              "afterIndex": 1712,
+              "removed": "      readerScript.src = './assets/js/theology-reader.js?v=04b8bfb9bc6e5ef4';\n",
+              "added": "      readerScript.src = './assets/js/theology-reader.js?v=b3cb15e56508b7c5';\n"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "theology-wiki/purpose/index.html",
+      "baseRevision": "c8221151c9716cc2b427b40f747cdba0474088f7",
+      "baseSha256": "5dd51a3f527673b32ba95eec60ab942a62b749315c66640a689c7d12529f730c",
+      "currentSha256": "04365decd5bbadae6429cf01521d89132c74da9599300bb546ac8bbc93dd8b00",
+      "steps": [
+        {
+          "revision": "fb8dc744e93b37f5f8b63ebfad6fca1825e89d06",
+          "beforeSha256": "5dd51a3f527673b32ba95eec60ab942a62b749315c66640a689c7d12529f730c",
+          "afterSha256": "7e8e00bcd803ac8191e35b7744720451cc08c5281376ccc94edb3376727645b5",
+          "edits": [
+            {
+              "beforeIndex": 35,
+              "afterIndex": 35,
+              "removed": "",
+              "added": "<p><a href=\"../contested-inheritance/christology-comparisons.html\">Start with the 170 Christology comparisons</a> · <a href=\"../discover/index.html\">Find another study</a></p>\n"
+            }
+          ]
+        },
+        {
+          "revision": "840240913751a6c7fa0b7a709800a10ef9d98886",
+          "beforeSha256": "7e8e00bcd803ac8191e35b7744720451cc08c5281376ccc94edb3376727645b5",
+          "afterSha256": "04365decd5bbadae6429cf01521d89132c74da9599300bb546ac8bbc93dd8b00",
+          "edits": [
+            {
+              "beforeIndex": 35,
+              "afterIndex": 35,
+              "removed": "<p><a href=\"../contested-inheritance/christology-comparisons.html\">Start with the 170 Christology comparisons</a> · <a href=\"../discover/index.html\">Find another study</a></p>\n",
+              "added": "<p><a href=\"../contested-inheritance/christology-plain-speak.html\">Start with the 170 Plain Speak Christology cards</a> · <a href=\"../discover/index.html\">Find another study</a></p>\n"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "theology-wiki/latest/test.cjs",
+      "baseRevision": "d2c1d8680d6d1b6b27d3fcae12508b5288b4d733",
+      "baseSha256": "d88104f3b39b863a8c83f01f671f77a2f0cfe070626d9a7f0f5ad15fc77a6987",
+      "currentSha256": "aeab9845cdf90a1c5eceb593a56b363f6911170ff5af0c04f46265b321696bc7",
+      "steps": [
+        {
+          "revision": "3848d9c5f25196783423d803f4089ec554f8cddc",
+          "beforeSha256": "d88104f3b39b863a8c83f01f671f77a2f0cfe070626d9a7f0f5ad15fc77a6987",
+          "afterSha256": "d84b66a310527ed9699e6814b4fabc835caede9cce03763cc8c0db7b44f1487f",
+          "edits": [
+            {
+              "beforeIndex": 11,
+              "afterIndex": 11,
+              "removed": "",
+              "added": "const {stripIntegration: stripBigHistory} = require('../big-religious-history-20261202/entrypoints.cjs');\n"
+            },
+            {
+              "beforeIndex": 40,
+              "afterIndex": 41,
+              "removed": "    assert.equal(crypto.createHash('sha256').update(stripIntegration(stripInheritances(original.replace(cloudsTag,'').replace(rppaTag,''))).replace('<!-- evidence-review-assets --><script src=\"./evidence-review-20261109/reader-guide.js?v=20261109-1\"></script>','').replace(pattern,'').replace(/&amp;release=20261106/g,'').replace(/research-tools\\.js\\?v=[a-f0-9]+/g,'research-tools.js?v=0bb91b3092c1cf07')).digest('hex'),hash);\n",
+              "added": "    assert.equal(crypto.createHash('sha256').update(stripIntegration(stripInheritances(stripBigHistory(original, name).replace(cloudsTag,'').replace(rppaTag,''))).replace('<!-- evidence-review-assets --><script src=\"./evidence-review-20261109/reader-guide.js?v=20261109-1\"></script>','').replace(pattern,'').replace(/&amp;release=20261106/g,'').replace(/research-tools\\.js\\?v=[a-f0-9]+/g,'research-tools.js?v=0bb91b3092c1cf07')).digest('hex'),hash);\n"
+            }
+          ]
+        },
+        {
+          "revision": "6b1a0c952105f48c68d7d04cc173392ca6e608c4",
+          "beforeSha256": "d84b66a310527ed9699e6814b4fabc835caede9cce03763cc8c0db7b44f1487f",
+          "afterSha256": "29a6aa6b6aca471502732c8462deac1749a14dbe4066a0e22dd9c65251ef8bef",
+          "edits": [
+            {
+              "beforeIndex": 11,
+              "afterIndex": 11,
+              "removed": "",
+              "added": "const {stripIntegration: stripContested} = require('../contested-inheritance/entrypoints.cjs');\n"
+            },
+            {
+              "beforeIndex": 41,
+              "afterIndex": 42,
+              "removed": "    assert.equal(crypto.createHash('sha256').update(stripIntegration(stripInheritances(stripBigHistory(original, name).replace(cloudsTag,'').replace(rppaTag,''))).replace('<!-- evidence-review-assets --><script src=\"./evidence-review-20261109/reader-guide.js?v=20261109-1\"></script>','').replace(pattern,'').replace(/&amp;release=20261106/g,'').replace(/research-tools\\.js\\?v=[a-f0-9]+/g,'research-tools.js?v=0bb91b3092c1cf07')).digest('hex'),hash);\n",
+              "added": "    assert.equal(crypto.createHash('sha256').update(stripIntegration(stripInheritances(stripBigHistory(stripContested(original), name).replace(cloudsTag,'').replace(rppaTag,''))).replace('<!-- evidence-review-assets --><script src=\"./evidence-review-20261109/reader-guide.js?v=20261109-1\"></script>','').replace(pattern,'').replace(/&amp;release=20261106/g,'').replace(/research-tools\\.js\\?v=[a-f0-9]+/g,'research-tools.js?v=0bb91b3092c1cf07')).digest('hex'),hash);\n"
+            }
+          ]
+        },
+        {
+          "revision": "3b11071af7d34ddc8ebd9975ef7430f078a002ca",
+          "beforeSha256": "29a6aa6b6aca471502732c8462deac1749a14dbe4066a0e22dd9c65251ef8bef",
+          "afterSha256": "aa5946d9236435a8c1103f3c751b4635d3f1af16e557a3dfe4d8e114d2eebf77",
+          "edits": [
+            {
+              "beforeIndex": 39,
+              "afterIndex": 39,
+              "removed": "    const original=fs.readFileSync(path.join(__dirname,'..',name),'utf8');\n",
+              "added": "    const reader=fs.readFileSync(path.join(__dirname,'..',name),'utf8');\n    const statement=/^<!-- theology-truth-statement:start -->\\r?\\n[\\s\\S]*?^<!-- theology-truth-statement:end -->\\r?\\n\\r?\\n/gm;\n    const statementStyle=/^    \\/\\* theology-truth-statement-style:start \\*\\/\\r?\\n[\\s\\S]*?^    \\/\\* theology-truth-statement-style:end \\*\\/\\r?\\n/gm;\n    for (const [addition, expected] of [[statement,'ea27c7d6c26c93fa9281d1d33d016e75eebe9b484f34ffdca3a593694ba4f043'],[statementStyle,'e57c4bf5443ae7a827f5012859e565730cc39cfa107cd5abe13c07a6fe00a809']]) {\n      const matches=[...reader.matchAll(addition)];\n      assert.equal(matches.length,1,`One approved homepage statement block: ${name}`);\n      assert.equal(crypto.createHash('sha256').update(matches[0][0].replace(/\\r\\n/g,'\\n')).digest('hex'),expected);\n    }\n    const original=reader.replace(statement,'').replace(statementStyle,'');\n"
+            }
+          ]
+        },
+        {
+          "revision": "b74d9e8f85ff03783b2d769835f4dbf0d232333a",
+          "beforeSha256": "aa5946d9236435a8c1103f3c751b4635d3f1af16e557a3dfe4d8e114d2eebf77",
+          "afterSha256": "c412e2ff32cd088bb61a269de5028606ead033957329193fb23f4db550fbdd96",
+          "edits": [
+            {
+              "beforeIndex": 41,
+              "afterIndex": 41,
+              "removed": "",
+              "added": "    const originalStatement=reader.replace(/^<!-- theology-truth-(lead|outro):start -->\\r?\\n[\\s\\S]*?^<!-- theology-truth-\\1:end -->\\r?\\n/gm, '');\n"
+            },
+            {
+              "beforeIndex": 43,
+              "afterIndex": 44,
+              "removed": "      const matches=[...reader.matchAll(addition)];\n",
+              "added": "      const matches=[...originalStatement.matchAll(addition)];\n"
+            },
+            {
+              "beforeIndex": 47,
+              "afterIndex": 48,
+              "removed": "    const original=reader.replace(statement,'').replace(statementStyle,'');\n",
+              "added": "    for (const [part, expected] of [['lead', '138bbcfd1c8906eb0332b04f9900a35788718e1e31becabfef2a6669a5d1a7ad'],['outro','5f6362d0ba9667a55b3afce75f7b3e97dc092533639dfa7a9c194267528c1e80']]) {\n      const pattern=new RegExp('^<!-- theology-truth-'+part+':start -->[\\\\s\\\\S]*?^<!-- theology-truth-'+part+':end -->\\\\r?\\\\n','gm');\n      const matches=[...reader.matchAll(pattern)];\n      assert.equal(matches.length,1,`One approved ${part} block: ${name}`);\n      assert.equal(crypto.createHash('sha256').update(matches[0][0].replace(/\\r\\n/g,'\\n')).digest('hex'),expected);\n    }\n    const original=originalStatement.replace(statement,'').replace(statementStyle,'');\n"
+            }
+          ]
+        },
+        {
+          "revision": "current reviewed verifier change",
+          "beforeSha256": "c412e2ff32cd088bb61a269de5028606ead033957329193fb23f4db550fbdd96",
+          "afterSha256": "aeab9845cdf90a1c5eceb593a56b363f6911170ff5af0c04f46265b321696bc7",
+          "edits": [
+            {
+              "beforeIndex": 54,
+              "afterIndex": 54,
+              "removed": "    const original=originalStatement.replace(statement,'').replace(statementStyle,'');\n",
+              "added": "    const original=require('../big-religious-history-20261202/historical-release-chain.cjs').historicalRelease('theology-wiki/'+name,reader);\n"
+            },
+            {
+              "beforeIndex": 57,
+              "afterIndex": 57,
+              "removed": "    assert.equal(crypto.createHash('sha256').update(stripIntegration(stripInheritances(stripBigHistory(stripContested(original), name).replace(cloudsTag,'').replace(rppaTag,''))).replace('<!-- evidence-review-assets --><script src=\"./evidence-review-20261109/reader-guide.js?v=20261109-1\"></script>','').replace(pattern,'').replace(/&amp;release=20261106/g,'').replace(/research-tools\\.js\\?v=[a-f0-9]+/g,'research-tools.js?v=0bb91b3092c1cf07')).digest('hex'),hash);\n",
+              "added": "    assert.equal(crypto.createHash('sha256').update(stripIntegration(stripInheritances(original.replace(cloudsTag,'').replace(rppaTag,''))).replace('<!-- evidence-review-assets --><script src=\"./evidence-review-20261109/reader-guide.js?v=20261109-1\"></script>','').replace(pattern,'').replace(/&amp;release=20261106/g,'').replace(/research-tools\\.js\\?v=[a-f0-9]+/g,'research-tools.js?v=0bb91b3092c1cf07')).digest('hex'),hash);\n"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

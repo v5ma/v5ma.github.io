@@ -5,9 +5,8 @@
 const fs = require('node:fs');
 const path = require('node:path');
 const assert = require('node:assert/strict');
-const {stripIntegration: stripBigHistory} = require('./entrypoints.cjs');
-const {stripIntegration: stripContested} = require('../contested-inheritance/entrypoints.cjs');
-const stripIntegration = (html,name) => stripBigHistory(stripContested(html),name);
+const {historicalRelease} = require('./historical-release-chain.cjs');
+const stripIntegration = (html,name) => historicalRelease('theology-wiki/'+name,html);
 const {render} = require('../latest/build.cjs');
 // Keep these removals independent of the evolving edition manifest. Only the
 // original 17 routes and the explicitly added source record belong here.
@@ -31,8 +30,6 @@ const editionHrefs = new Set([
   'historical-jesus-criticism-and-teacher-hypothesis.html',
   'eden-childhood-and-greater-works-source-discussion.html'
 ].map(output => '../big-religious-history-20261202/' + output));
-const contestedImport = "const {stripIntegration: stripContested} = require('../contested-inheritance/entrypoints.cjs');\n";
-const latestImport = "const {stripIntegration: stripBigHistory} = require('../big-religious-history-20261202/entrypoints.cjs');\n";
 const receiptImport = "const {stripIntegration: stripBigHistory, publicationBytes} = require('../big-religious-history-20261202/historical-validation.cjs');\n";
 
 function latestManifests(root) {
@@ -57,9 +54,8 @@ function publicationBytes(root, file) {
     assert.equal(bytes.toString('utf8'), render(current), 'Current Latest HTML differs from its manifest');
     return render(previous);
   }
-  if (file === 'theology-wiki/latest/test.cjs') {
-    return bytes.toString('utf8').replace(contestedImport, '').replace(latestImport, '')
-      .replace('stripBigHistory(stripContested(original), name)', 'original');
+  if (file === 'theology-wiki/purpose/index.html' || file === 'theology-wiki/latest/test.cjs') {
+    return historicalRelease(file,bytes.toString('utf8'));
   }
   if (file.startsWith('theology-wiki/rppa-power-20261109/')) {
     const rel=path.basename(file);
