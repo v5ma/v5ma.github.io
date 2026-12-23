@@ -1,6 +1,6 @@
 {
-  "pages": 649,
-  "servedPageAddresses": 653,
+  "pages": 650,
+  "servedPageAddresses": 654,
   "aliases": {
     "static:contested-inheritance/christology-comparisons.html": "static:contested-inheritance/christology-plain-speak.html",
     "static:alternative-inheritances-20261109/index.html": "static:alternative-inheritances-20261109/alternative-inheritances.html",
@@ -8,20 +8,20 @@
     "static:rppa-power-20261109/index.html": "static:rppa-power-20261109/rppa-battles-economic-power-and-gaza.html"
   },
   "readerPages": 443,
-  "standalonePages": 210,
-  "directedConnections": 9720,
-  "reciprocalPairs": 4860,
+  "standalonePages": 211,
+  "directedConnections": 9774,
+  "reciprocalPairs": 4887,
   "minimum": 0,
   "median": 9,
-  "maximum": 94,
+  "maximum": 95,
   "at100": 0,
   "under12": 366,
   "zero": 117,
   "linkTypes": {
-    "Existing reading link": 806,
-    "Shared subject": 7098,
+    "Existing reading link": 814,
+    "Shared subject": 7136,
     "Develops the argument": 218,
-    "Linked from": 692,
+    "Linked from": 700,
     "conceptual connection": 10,
     "related comparison": 260,
     "introduces": 7,
@@ -1333,7 +1333,7 @@
     {
       "id": "static:contested-inheritance/traveling-life.html",
       "title": "Traveling Life",
-      "connections": 3,
+      "connections": 4,
       "reason": "Only these supported connections were found; no quota padding"
     },
     {

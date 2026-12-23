@@ -105,6 +105,8 @@ The Wiki’s distinctive proposal is the longer comparison: from Qumran through 
 
 ## Qumran and Nag Hammadi: the continuity to test
 
+Follow the [four-find Akhmim evidence map](akhmim-the-missing-bridge.html): a Greek Enoch manuscript bound beside Petrine apocalypses, the Berlin and Nag Hammadi recensions of the Apocryphon of John, and the distinct Melchizedek tradition.
+
 Blumberg’s conjecture is that distinctive patterns of teaching and authority in the Qumran texts continued, in changed forms, in some of the works preserved at Nag Hammadi. This is an argument about the development of ideas. It does not require naming the people who took them from one place to another. The James manuscripts provide a separate, positive result: teaching attributed to James was in circulation in Egypt. We can compare that teaching with the earlier material without turning the place where a copy survives into a biography of its author.
 
 | Earlier witness | Later comparison | What helps distinguish continuity from a broad resemblance |
