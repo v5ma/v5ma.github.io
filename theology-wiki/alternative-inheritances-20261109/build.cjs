@@ -5,7 +5,7 @@ const ROOT=__dirname,hash=s=>crypto.createHash('sha256').update(s).digest('hex')
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const tag='<!-- theology-alternative-inheritances-assets --><script defer src="./alternative-inheritances-20261109/reader-links.js?v=20261109-1"></script>\n';
 const stripIntegration=s=>s.replace(tag,'');
-const integrate=s=>{const clean=stripIntegration(s),anchor=clean.includes('<!-- theology-purpose-assets -->')?'<!-- theology-purpose-assets -->':'</head>';return clean.replace(anchor,tag+anchor);};
+const integrate=s=>{const clean=stripIntegration(s),anchor=clean.includes('<!-- theology-contested-inheritance-assets -->')?'<!-- theology-contested-inheritance-assets -->':clean.includes('<!-- theology-purpose-assets -->')?'<!-- theology-purpose-assets -->':'</head>';return clean.replace(anchor,tag+anchor);};
 const a=(text,href)=>'<a href="'+esc(href)+'">'+esc(text)+'</a>';
 function build(check=false){
  const cfg=JSON.parse(fs.readFileSync(path.join(ROOT,'manifest.json'))),pages=JSON.parse(fs.readFileSync(path.join(ROOT,'../data/page-index.json'))),known=new Set(pages.map(p=>p.slug));
