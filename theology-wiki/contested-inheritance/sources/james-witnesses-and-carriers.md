@@ -408,6 +408,30 @@ The comparison gives the [Onias-to-Hermetic inquiry](onias-to-hermetic-witnesses
 
 In [chapter 33 of *Leviathan* (1651)](https://en.wikisource.org/wiki/Leviathan_%281651%29/Chapter_33), Thomas Hobbes points out that “the five books of Moses” can name the subject rather than the writer, just as the title of the Book of Ruth does not establish that Ruth wrote it. He distinguishes the received compilation from particular material the text attributes to Moses, including the law written down in Deuteronomy 31:9. Read beside [Spinoza’s test of the narrator](#ibn-ezra-and-spinoza), this is a parallel way of checking a claim from the text. The comparison does not establish how Spinoza arrived at his argument.
 
+<a id="spinoza-moses-and-the-date-of-the-narrator"></a>
+
+##### Spinoza: date the narrator separately from the tradition
+
+**The end of Deuteronomy.** [Deuteronomy 34:5–12](https://bible.usccb.org/bible/deuteronomy/34) reports Moses's death and burial, says the grave remained unknown at the narrator's time, and looks back on succeeding prophets. In [*Theological-Political Treatise* (1670), VIII §§32–41, 100–117 and IX §3](https://www.gutenberg.org/cache/epub/990/pg990-images.html), Spinoza uses retrospective narration to distinguish the received compilation from material Moses may have written. He proposes Ezra as a compiler but treats him as a provisional candidate and argues that the narrative remained unfinished. This is not the modern Documentary Hypothesis, nor does the passage fix the age of every tradition in the compilation. The same distinction matters when evaluating [Exodus and Canaan](three-timelines.html#exodus-and-canaan) and the [written shaping of Eden](three-timelines.html#eden-and-oral-memory).
+
+<a id="spinoza-meaning-and-evidence"></a>
+
+##### Spinoza: study a text as one studies nature
+
+In [chapter VII §§9–30, 41–46](https://www.gutenberg.org/cache/epub/990/pg990-images.html), Spinoza compares scriptural interpretation with investigating nature: examine language and ordinary usage, gather related and apparently conflicting passages, then establish the author's setting, audience and the book's transmission when possible. He separates what a sentence meant from whether its claim is true. His program extends the earlier questions of [Ibn Ezra](#ibn-ezra-and-spinoza) and the [parallel example in Hobbes](#hobbes-on-moses); it is not a claim that he originated attention to variants. The [Eusebian discussion of Mark's ending](../jesus-ethics-20261105/early-resurrection-accounts-and-source-criticism.html#people-noticed-problems-before-modern-criticism) supplies an ancient counterexample. The Wiki can use this method without adopting all of Spinoza's interpretive or philosophical conclusions.
+
+<a id="spinoza-hume-and-miracle-reports"></a>
+
+##### Spinoza and Hume: two different questions about miracles
+
+[Spinoza, chapter VI §§10–21](https://www.gutenberg.org/cache/epub/990/pg990-images.html), argues that divine action is not a suspension of nature's order; a report may express the narrator's limited grasp of its causes. [Hume, *Enquiry* (1748), section X, part I §§88–91](https://www.gutenberg.org/files/9662/old/8echu10h.htm), instead weighs the credibility of testimony against evidence for the regular course of nature. Distinguish the metaphysical claim from the evidentiary question. A natural explanation for a report would not, by itself, establish the historical event behind it. For example, the [Ahmose storm and stela inquiry](three-timelines.html#ahmose-the-storm-and-the-record) still needs dated, independent evidence to identify a particular storm with a particular inscription.
+
+<a id="spinoza-prophetic-insight-and-cosmology"></a>
+
+##### Spinoza: revelation is not a lesson in astronomy
+
+In [chapter II §§68–78](https://www.gutenberg.org/cache/epub/989/pg989-images.html), Spinoza discusses Joshua's sun in [Joshua 10:12–14](https://bible.usccb.org/bible/joshua/10). He argues that prophetic insight does not make Joshua a learned astronomer: the account expresses the cosmological understanding of Joshua or the narrator. This is a historical-contextual argument, not an astronomical explanation of the reported event. The Pattern Theology comparison likewise separates an image's meaning for its ancient audience from a recurring pattern a later reader proposes. A later application should preserve that difference rather than treating the original cosmology as a prediction of modern science.
+
 <a id="richard-simon-and-cains-missing-words"></a>
 
 ##### Richard Simon: what did Cain say?
