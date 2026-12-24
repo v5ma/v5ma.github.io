@@ -74,6 +74,8 @@ Saying 12 explicitly directs the disciples to James the Just. It is positive evi
 
 The [three Greek Oxyrhynchus fragments](https://fontes.page/texts/greek-gospel-of-thomas-papyri/) and the Coptic codex establish material circulation in Egypt, not the time or direction of transmission from Leontopolis. The extant Greek fragments do not preserve sayings 12 or 100, so neither can simply be assigned the date of one of those pieces of papyrus. Compare [the James witnesses](/theology-wiki/contested-inheritance/james-witnesses-and-carriers.html): evidence for a teaching's circulation and evidence for a named lineage or itinerary are separate. Thomas can preserve a distinct memory even if it cannot by itself put the Teacher, Jesus and James in the second or first century BCE.
 
+For the proposed Pauline identity in the Jericho tradition, compare [the narrative, the Saul heading and the reported marginal gloss](james-witnesses-and-carriers.html#jericho-who-is-the-enemy) with [the separate letter attributed to Peter](james-witnesses-and-carriers.html#jericho-peters-enemy). The Clementine stories of religious opposition and the ethnarch who pursues Paul in his letter ask distinct questions of identity and date.
+
 ## Two kings, one unqualified name {#two-kings-one-unqualified-name}
 
 [2 Corinthians 11:32–33](https://bible.usccb.org/bible/2corinthians/11) identifies the pursuer as an ethnarch serving King Aretas; Paul was the man being pursued, not an agent of that official. The letter gives neither the official's name nor a regnal number. “Aretas” was used by several nonconsecutive Nabataean kings; [2 Maccabees 5:8](https://bible.usccb.org/bible/2maccabees/5) already mentions a King Aretas in a different episode. The alternatives make distinct predictions.
