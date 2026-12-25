@@ -566,6 +566,48 @@ In his second edition of [*The Origin of the Old Catholic Church* (1857)](https:
 
 Richard Kabisch made expectations about judgment and the end of the present age central to his 1893 account of Paul. [Schweitzer's chapter III, pp. 58–63](https://www.gutenberg.org/files/76284/76284-h/76284-h.htm#page58), describes that approach. The [1894 *Theologische Literaturzeitung*, cols. 131–138](https://opendigi.ub.uni-tuebingen.de/opendigi/thlz_019_1894), lists William Wrede's review of Kabisch. In [chapter VI, pp. 168–170](https://www.gutenberg.org/files/76284/76284-h/76284-h.htm#page168), Schweitzer compares Wrede's later *Paul* with Kabisch's work. [His note 134](https://www.gutenberg.org/files/76284/76284-h/76284-h.htm#c6n17) distinguishes knowing the book from knowing what Wrede took from it. A review documents engagement; it does not settle the source of each later argument. This is separate from [the later discussion of Schweitzer's reading of Jesus](#ehrman-and-schweitzer).
 
+<a id="before-and-after-eisenman"></a>
+
+### Before and after Eisenman: compare the claims, then the dates
+
+The earlier-Teacher investigation starts with a distinction: the identity proposed for a character in an ancient commentary is not the same claim as the survival of that character's teaching. Compare the [two paths to a later biography](#two-paths-to-a-later-biography) with the [Egyptian manuscript witnesses](#egyptian-manuscripts-and-modern-readers).
+
+<a id="eisenman-publication-sequence"></a>
+
+#### Eisenman's publication sequence
+
+The [1983 Brill title page](https://brill.com/display/book/9789004509078/front-1.pdf#page=3) establishes *Maccabees, Zadokites, Christians and Qumran: A New Hypothesis of Qumran Origins*. The [Cosenza edition of *James the Just in the Habakkuk Pesher*](https://www.persee.fr/doc/ether_0014-2239_1990_num_65_4_4280_t1_0629_0000_1) appeared in 1984, before the [1986 Leiden edition](https://archive.org/details/jamesjustinhabak0000eise). The [Orion Center's 1996 bibliography](https://orion.huji.ac.il/resources/bib/year/1996.shtml) identifies the essays on Paul as a Herodian (pp. 226–246) and James as Teacher (pp. 332–351) in *The Dead Sea Scrolls and the First Christians*. The 1997 *James the Brother of Jesus*, 2006 *The New Testament Code*, and 2012–2013 [two-volume treatment](https://robertheisenman.com/about/) are later expansions. That sequence credits the early work without assigning the first occurrence of every proposed identification to a page not yet collated.
+
+<a id="eisenman-three-roles"></a>
+
+#### Which opponent is which?
+
+Eisenman's [own description of his early hypothesis](https://robertheisenman.com/maccabees-zadokites-christians-and-qumran/) distinguishes James as Teacher, a Pauline ideological opponent and the Wicked Priest. His [James as Teacher essay](https://robertheisenman.com/wp-content/uploads/2013/08/James-the-Just-as-Righteous-Teacher.pdf#page=16) relates the priestly adversary to Ananus. In [1QpHab V.9–12 and X.9–13](https://fontes.page/texts/dss-pesher-habakkuk/) opposition and false teaching appear; VIII.8–13 and XI.4–8 portray the Wicked Priest's conduct and pursuit. Neither Paul nor Ananus is named there. [Josephus, Antiquities 20.199–203](https://lexundria.com/j_aj/20.200/wst), supplies the later James's death at the hands of Ananus's council, not the Day of Atonement encounter. Eisenman's identification addresses a conflict internal to a movement and a different conflict with priestly power. The Wiki asks separately whether earlier memories of priestly teaching and succession survived into a later generation, even if the named opponents cannot be identified.
+
+<a id="teacher-chronology-comparators"></a>
+
+#### Four different chronological proposals
+
+[Mead in 1903](#mead-and-the-rabbinic-chronologies) investigated earlier rabbinic memories of Jesus before Qumran was discovered. [Teicher, Eisenman and Ellegård](#teicher-eisenman-and-ellegard) subsequently proposed different identifications and dates: Jesus as Teacher in a Jewish-Christian reading, James as Teacher in a first-century reconstruction, and an earlier founder remembered by Paul. Barbara Thiering and George Rodley's [1999 article, pp. 174–175](https://doi.org/10.1017/S0033822200019524), instead interprets the Damascus Document's chronological notices as pointing to a Teacher active around 26 CE and deceased around 30 CE, assuming the later fall of Jerusalem supplies the intended endpoint. These are distinct proposals with distinct assumptions. Neither earlier-Jesus speculation nor a first-century Teacher identification by itself accounts for the Wiki's [proposed succession and tests in Egypt](john-jesus-james-and-the-two-deposits.html#the-proposed-succession-and-its-independent-tests).
+
+<a id="habakkuk-sample-aa-13417"></a>
+
+#### One sample, two calibrations
+
+[Jull and colleagues, 1995, Table 2, p. 14](https://doi.org/10.1017/S0033822200014740) report the Tucson measurement AA-13417 for 1QpHab, 2054 ± 22 radiocarbon years before 1950. Their one-standard-deviation calibrated range is 104–43 BCE; the two-standard-deviation ranges are 153–143 and 120–5 BCE. Their handwriting estimate is 30–1 BCE. [Rodley and Thiering, 1999, Table 1 and pp. 174–175](https://doi.org/10.1017/S0033822200019524), report an updated calibration of 88–2 BCE at one standard deviation, based on Doudna's use of the 1998 calibration curve. This is a second interpretation of the same measurement, not a second laboratory sample. Their argument invokes a later handwriting estimate and the possibility of stored parchment to accommodate a first-century CE Teacher. The date of the writing material, the date of inscription and the date of the event mentioned need separate tests. An earlier material date makes a later inscription possible in principle, but does not establish that this manuscript was inscribed decades after the source animal's death. The two calibrations give an earlier-Teacher proposal a concrete chronological constraint, without supplying his name.
+
+<a id="qumran-sample-specific-dating"></a>
+
+#### Different scrolls, different material histories
+
+In the same Jull table, 4Q266 (AA-13415) has a 5–80 CE one-standard-deviation calibrated interval, while 4Q267 (AA-13422) has 172–98 BCE. The Psalms pesher 4Q171 has 22–78 CE. Thus a date from another scroll cannot replace the Habakkuk sample. Modern plant oil introduced during conservation, if retained, can make a sample appear younger: see [Rasmussen and colleagues' experiment](https://doi.org/10.1017/S0033822200031702). [Carmi's Table 1, entry 14](https://doi.org/10.1017/S0033822200064808) classifies the Habakkuk Commentary among the untreated samples. That is a documented assessment of treatment history, not a guarantee that future measurements cannot differ. The productive next test is object-specific sample history and manuscript handwriting, rather than applying a single date or contamination correction to an entire library.
+
+<a id="habakkuk-three-receptions"></a>
+
+#### A third witness to Habakkuk
+
+Extend [Lim's comparison of the Qumran commentary and Paul](#lim-habakkuk-and-paul) by including [Hebrews 10:37–39](https://bible.usccb.org/bible/hebrews/10). The Qumran interpretation at VIII.1–3 attaches deliverance to fidelity to the Teacher and observance of the law; [Romans 1:17](https://bible.usccb.org/bible/romans/1) and [Galatians 3:11](https://bible.usccb.org/bible/galatians/3) use Habakkuk 2:4 in Paul's account of righteousness and faith. Hebrews brings Habakkuk 2:3–4 into an exhortation to persevere rather than withdraw. The same prophetic passage thus becomes a resource for several distinct arguments. The third comparison tests whether shared Scripture explains the recurrence without needing to identify all the writers with one institution. A distinct sequence of teaching and a locatable witness of its transmission would strengthen the more specific [James and Egypt reconstruction](#a-fingerprint-that-travels-without-a-pedigree).
+
 ## What changes in the competing models?
 
 Use the four models already set out in [Sacred Inheritance and Rival Continuations](/theology-wiki/san-reader.html?page=sacred-inheritance-and-rival-continuations), not a new binary between orthodox history and an Egyptian succession.
