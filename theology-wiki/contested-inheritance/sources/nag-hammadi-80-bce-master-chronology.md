@@ -155,3 +155,6 @@ The promising cases for earlier material still stand. *Eugnostos* and *Sophia* p
 **3. Require a documentary bridge for the family model.** Compare the *First Apocalypse*'s formula with Irenaeus and the Greek leaf; collate the *Second Apocalypse*'s Mareim–Theuda wording separately; keep Clement's report and Josephus's prophet in separate rows. An early quotation with distinctive wording or a papyrus securely assigned to a BCE context could change the chronology. A shared name, known Nile travel and a religious resemblance cannot supply that date together.
 
 A secondary lead is [*The Apocalypse of Adam*, NHC V,5](https://scholarlyeditions.brill.com/cglo/): its Adam–Seth revelation reuses Genesis and does not clearly name Jesus. A Jewish or non-Christian source layer is worth testing, but lack of Jesus's name is not a dating criterion. The [James–Egypt dossier](https://v5ma.github.io/theology-wiki/contested-inheritance/onias-to-hermetic-witnesses.html) retains the difference between a demonstrably Egyptian copy and a conjectural institutional route.
+
+
+**Related evidence study:** [Which Gospels came first?](gospels-and-nag-hammadi-dating.html) Apply the same material, dating and provenance tests to canonical Gospel copies and Greek/Coptic noncanonical witnesses.

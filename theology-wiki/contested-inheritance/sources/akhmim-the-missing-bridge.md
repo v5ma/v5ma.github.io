@@ -64,3 +64,6 @@ Next compare image, line and reconstruction in the primary critical editions. Te
 [Three timelines: Qumran and Nag Hammadi](three-timelines.html#qumran-and-nag-hammadi) · [Onias to the Hermetic witnesses](onias-to-hermetic-witnesses.html) · [The two deposits: John, Jesus, James](john-jesus-james-and-the-two-deposits.html) · [A master chronology for Nag Hammadi](nag-hammadi-80-bce-master-chronology.html#unified-master-chart) · [Archons and correctable authority](archons-and-correctable-authority.html) · [Traveling Life](traveling-life.html) · [Melchizedek: priesthood, release and transmission](../san-reader.html?page=melchizedek-priesthood-and-transmission).
 
 Reader exercise for *The Handbag, the Ankh, and the Cross*: examine two separate ancient books associated with the same Egyptian town, then trace two intellectual strands back to Second Temple Judaism. Keep what the artifacts actually contain distinct from how they reached their modern collections. Ask what traveled even when the vessel, language, and context changed.
+
+
+**Related evidence study:** [Which Gospels came first?](gospels-and-nag-hammadi-dating.html) Apply the same material, dating and provenance tests to canonical Gospel copies and Greek/Coptic noncanonical witnesses.
