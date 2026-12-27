@@ -199,6 +199,31 @@ Both Bodmer photographs were inspected on the page-aligned Theosis Library repro
 
 **Notebook challenge.** Find the divider on page 62 and the word Enoch on page 66. Look at the difference between the main column and the small supplementary line. Then compare the Aramaic fragment and the Akhmim witness. Record separately when each physical copy was made, what it preserves, and the relationship the surviving wording actually establishes. This is the braided river in a form one can physically inspect.
 
+## The Origen exhibit: a saying that passed the canon boundary {#origen-thomas-82}
+
+A third-century Christian teacher who upheld four Gospels also preached a saying that is preserved in the *Gospel of Thomas*. This gives the dating inquiry a witness independent of assigning a precise handwriting date to the surviving Coptic book.
+
+| Witness | What the record actually contains |
+| --- | --- |
+| **Origen, Homilies on Luke 1**, preached at Caesarea, generally dated 233–244 CE | Origen distinguishes the church's four Gospels from other Gospels and names Thomas and Matthias. |
+| **Origen, Homilies on Jeremiah 27.3.7** (Latin Homily I.3; also cited as 20.3) | He says he read the saying elsewhere: being close to Jesus is being close to fire; being far from him is being far from the kingdom. He considers whether the words really originated with Jesus. This homily survives in Latin translation, not the original Greek. |
+| **Origen, Homilies on Joshua 4.3** | He invokes the fire half as something written, using it to explain how proximity to divine fire refines a person like precious metal. |
+| **Nag Hammadi Codex II, tractate 2, page 47, lines 17–19**, Thomas saying 82 | Both halves occur in that order. [View the actual page and line-aligned text](https://theosislibrary.com/library/verified-gospel-of-thomas-page-47); [photograph](https://theosis-scans.pages.dev/assets/scans/gospel-of-thomas/nhc2-p47.jpg); [Claremont manuscript record](https://ccdl.claremont.edu/digital/collection/nha/id/2863). |
+
+[AnneMarie Luijendijk's 2011 study, pp. 258–261](https://religion.princeton.edu/sites/g/files/toruqf1291/files/documents/luijendijk-reading-the-gospel-of-thomas-in-the-third-century-1.pdf#page=21) cites the Latin homilies and explains why Thomas is a plausible source. It remains possible that Origen read the same saying in a different work. The saying does not occur in the surviving Greek Thomas fragments. We inspected the reproduction of Coptic page 47: line 17 begins the saying after the preceding sentence, line 18 contains the fire clause (ⲥⲁⲧⲉ), and line 19 completes the kingdom clause (ⲙⲛ̄ⲧⲉⲣⲟ). The photograph is linked rather than republished. Text alignment follows Paul Dilley's Coptic SCRIPTORIUM edition, v6.2.0, identified in the page reader.
+
+**Notebook challenge.** Origen's testimony establishes that the two-part saying circulated in a written source in the third century. Compare the complete saying with its shorter use in Joshua. Which evidence establishes written circulation, which identifies a possible source, and which would be needed to establish whether Jesus actually spoke those words? A later canon boundary is not a date of origin, and encountering a saying in a sermon is not the same as accepting the entire collection as scripture.
+
+### A dated archive is not just a findspot {#leonides-archive}
+
+The excavation editors reported that P.Oxy. II 209 (P10), a fragment of Romans 1:1–7 probably used as a writing exercise, was found tied together with a contract dated 316 CE. [Luijendijk's archive reconstruction, 2010, pp. 578–581](https://religion.princeton.edu/sites/g/files/toruqf1291/files/documents/luijendijk-p.oxy-ii-209p10-jbl-129-2010-1.pdf#page=4) identifies the contract as P.Oxy. I 103 and the associated documents as the archive of Aurelius Leonides. The dated archive spans 315–334 CE; the exercise's probable fourth-century copying date is an inference, not an explicitly dated colophon. [P10 catalogue and photographs](https://4care-skos.mf.no/4care-artefacts/1405/).
+
+[Smith and Landau, 2019, pp. 143–160](https://poj.peeters-leuven.be/content.php?id=3285817&journal_code=ETL&url=article) propose that the person who copied P10 also copied P.Oxy. II 210, an unidentified noncanonical Christian text. Their published abstract describes a principally handwriting-based identification; the full letter-form comparison has not been independently reproduced here. [P.Oxy. II 210 catalogue](https://4care-skos.mf.no/4care-artefacts/241/). This is evidence worth pursuing because a shared hand would connect the writing practices of the same person, rather than simply placing two texts in the same town. It does not establish that 210 was in the tied bundle.
+
+This fragment supplies another useful safeguard: [Landau, Harrington and Henriques, pp. 53–56, figs. 3.1–3.4](https://brill.com/display/book/edcoll/9789004399297/BP000004.pdf#page=4) show how microscopic inspection changed readings of individual letters in 210. In one case, a twisted papyrus fiber preserved part of a tau on the reverse. The revised reading brought a possible reference to Abraham into view and weakened the earlier interpretation as an infancy narrative. The distinction between visible ink, reconstructed words, and interpretation matters as much here as it does in the [lost-sheep exhibit](#lost-sheep-exhibit).
+
+Compare the British Library's [two-sided Thomas fragment](#thomas-and-oxyrhynchus), where the land survey's date is estimated from handwriting, with the [348 CE deed](#radiocarbon-and-cartonnage) used in Nag Hammadi Codex VII's cover. Both preserve a material sequence; only the latter supplies a dated administrative document reused to make the book.
+
 ## The comparative claim and how to test it {#equal-standard}
 
 **Canonical status does not establish chronological priority. Chronological priority does not establish historical accuracy.** It is legitimate to investigate whether a particular ostensibly noncanonical tradition preserves earlier material than a particular canonical passage. Neither library should be awarded priority in advance, and neither should be dismissed in advance.
