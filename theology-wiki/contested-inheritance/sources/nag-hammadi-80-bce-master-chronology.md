@@ -156,6 +156,8 @@ The promising cases for earlier material still stand. *Eugnostos* and *Sophia* p
 
 **What the hypothesis predicts:** if material came to Egypt with Judean communities before 70 CE, some passages may preserve old wording, a distinctive ritual, or a teaching sequence not best explained through later literature. That can be tested independently of whether particular people carried it, whether a given later author knew of 70, and [when the surviving codices were deposited](john-jesus-james-and-the-two-deposits.html). Do not infer a pre-70 date solely from silence, a standing Temple in a narrative, or a lack of a named Roman official.
 
+For a concrete literary alternative to geographical inference, compare [Twigg’s Name and mountain reading](paul-and-the-missing-emperor.html#the-name-and-the-mountain). The [three clocks of the Corinthian witnesses](paul-and-the-missing-emperor.html#most-are-still-alive) and [collection correspondence](onias-to-hermetic-witnesses.html#corinthian-letters-and-collection) distinguish the time of an event from its assertion, later preservation and reception.
+
 ### Four ways of preserving authority without dating the narrator {#distinctive-authority-traditions}
 
 A literary voice can preserve a distinctive tradition even when a later copy is our only witness. Compare the actual operations rather than asking only whether the author mentions Rome:
