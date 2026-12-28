@@ -756,3 +756,5 @@ Return to [James, Peter and Paul: agreement and dissent](#galatians-peter-paul-a
 - [James reader](james-reader.html#leaf-g-evidence) · Open the evidence for the Greek fragment.
 - [James and contested succession](/theology-wiki/san-reader.html?page=james-and-contested-succession) · Read the earlier kinship and leadership comparison.
 - [Onias and Hermetic witnesses](onias-to-hermetic-witnesses.html) · Compare carriage and textual reframing.
+
+Continue the comparison in [Apocalypse of Adam: the seed, mountain, and water of life](../apocalypse-of-adam-seed-and-water.html) and the [Braided River manuscript route](../braided-river.html).
