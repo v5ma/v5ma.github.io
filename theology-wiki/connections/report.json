@@ -1,6 +1,6 @@
 {
-  "pages": 655,
-  "servedPageAddresses": 659,
+  "pages": 656,
+  "servedPageAddresses": 660,
   "aliases": {
     "static:contested-inheritance/christology-comparisons.html": "static:contested-inheritance/christology-plain-speak.html",
     "static:alternative-inheritances-20261109/index.html": "static:alternative-inheritances-20261109/alternative-inheritances.html",
@@ -8,9 +8,9 @@
     "static:rppa-power-20261109/index.html": "static:rppa-power-20261109/rppa-battles-economic-power-and-gaza.html"
   },
   "readerPages": 443,
-  "standalonePages": 216,
-  "directedConnections": 10116,
-  "reciprocalPairs": 5058,
+  "standalonePages": 217,
+  "directedConnections": 10150,
+  "reciprocalPairs": 5075,
   "minimum": 0,
   "median": 9,
   "maximum": 98,
@@ -18,10 +18,10 @@
   "under12": 365,
   "zero": 117,
   "linkTypes": {
-    "Existing reading link": 872,
-    "Shared subject": 7394,
+    "Existing reading link": 878,
+    "Shared subject": 7418,
     "Develops the argument": 218,
-    "Linked from": 726,
+    "Linked from": 730,
     "conceptual connection": 10,
     "related comparison": 260,
     "introduces": 7,
