@@ -1,6 +1,6 @@
 {
-  "pages": 651,
-  "servedPageAddresses": 655,
+  "pages": 653,
+  "servedPageAddresses": 657,
   "aliases": {
     "static:contested-inheritance/christology-comparisons.html": "static:contested-inheritance/christology-plain-speak.html",
     "static:alternative-inheritances-20261109/index.html": "static:alternative-inheritances-20261109/alternative-inheritances.html",
@@ -8,20 +8,20 @@
     "static:rppa-power-20261109/index.html": "static:rppa-power-20261109/rppa-battles-economic-power-and-gaza.html"
   },
   "readerPages": 443,
-  "standalonePages": 212,
-  "directedConnections": 9852,
-  "reciprocalPairs": 4926,
+  "standalonePages": 214,
+  "directedConnections": 10072,
+  "reciprocalPairs": 5036,
   "minimum": 0,
   "median": 9,
-  "maximum": 96,
+  "maximum": 98,
   "at100": 0,
   "under12": 364,
   "zero": 117,
   "linkTypes": {
-    "Existing reading link": 824,
-    "Shared subject": 7204,
+    "Existing reading link": 857,
+    "Shared subject": 7370,
     "Develops the argument": 218,
-    "Linked from": 700,
+    "Linked from": 721,
     "conceptual connection": 10,
     "related comparison": 260,
     "introduces": 7,
@@ -457,12 +457,6 @@
     {
       "id": "static:event-forecast-register/index.html",
       "title": "Events, interpretations and future observations",
-      "connections": 4,
-      "reason": "Only these supported connections were found; no quota padding"
-    },
-    {
-      "id": "reader:evidence-workbench",
-      "title": "Evidence workbench: passages and interpretations",
       "connections": 4,
       "reason": "Only these supported connections were found; no quota padding"
     },
@@ -1328,12 +1322,6 @@
       "id": "reader:topic-traditions",
       "title": "Traditions in conversation",
       "connections": 2,
-      "reason": "Only these supported connections were found; no quota padding"
-    },
-    {
-      "id": "static:contested-inheritance/traveling-life.html",
-      "title": "Traveling Life",
-      "connections": 4,
       "reason": "Only these supported connections were found; no quota padding"
     },
     {

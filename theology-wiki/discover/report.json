@@ -1,10 +1,10 @@
 {
-  "pages": 651,
+  "pages": 653,
   "counts": {
-    "study": 226,
+    "study": 228,
     "guide": 70,
     "discussion": 355
   },
-  "routes": 8,
+  "routes": 9,
   "scope": "Titles, topics, tags and study section headings; not full-text search of archived conversations."
 }

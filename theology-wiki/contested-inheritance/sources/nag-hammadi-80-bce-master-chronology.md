@@ -68,6 +68,8 @@ The [Library of Congress dates 4Q201 to 200–150 BCE](https://www.loc.gov/exhib
 
 **Verdict: the strongest positive link to material already circulating before 80 BCE.** The specific feature that would move the date of the *reworking*, rather than its source, is an early witness combining post-Flood placement, metal gifts and the counterfeit spirit. Both recensions preserve much of that cluster, so it is worth looking for an earlier shared version. Agreement across recensions supplies a relative sequence, not a calendar date. There is also a productive theological comparison: *Eugnostos* rejects fate as the final explanation, while *John* makes astral fate something the rulers impose. That is a relationship between arguments, not evidence that one author borrowed from the other or that the two were composed by 80 BCE.
 
+**Continue the war-and-survival comparison:** [After the War Scroll](../after-the-war-scroll.html#turning-point) distinguishes the proposed Qumran turning point, the altered flood refuge and the inward water tradition from the dates of the surviving sources.
+
 ### Caesar and taxes: test the layers separately
 
 | Layer or comparison | Result of the 80 BCE test |
