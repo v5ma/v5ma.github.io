@@ -44,3 +44,5 @@ At 28.32–30.11 John reworks Noah and the Watchers; the counterfeit spirit belo
 ## Read the books as a network {#read-the-network}
 
 The Egyptian codices physically place these works near each other. To go further back in time, compare [Akhmim](../akhmim-the-missing-bridge.html), [the Qumran and Nag Hammadi chronology](../nag-hammadi-80-bce-master-chronology.html#qumran-and-gnostic-overlap), and [the manuscripts and dates of rival Gospels](../gospels-and-nag-hammadi-dating.html). One network link is the material co-collection; another is a distinctive sequence or group of terms; another is a dated external witness. Combining them can reveal a historical route that a single resemblance cannot. Put the local contexts back in after making the comparative abstraction.
+
+Continue the story into Jewish mystical and Renaissance reception in [Kabbalah epilogue: the archive after the king](../kabbalah-epilogue-the-archive-after-the-king.html).
