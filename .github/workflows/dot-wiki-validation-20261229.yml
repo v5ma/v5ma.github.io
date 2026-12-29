@@ -1,0 +1,69 @@
+name: Temporary read-only Wiki release validation
+on:
+  push:
+    branches: [dot-wiki-validation-20261229-1633]
+    paths: ['.github/workflows/dot-wiki-validation-20261229.yml']
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check candidate base and restrict changed paths
+        run: |
+          set -eu
+          test "$(git rev-parse HEAD^)" = "75f3575f2857189c048922a0e05a812f6a728110"
+          git reset --mixed "75f3575f2857189c048922a0e05a812f6a728110"
+          python - <<'PY'
+          import subprocess
+          paths=subprocess.check_output(['git','diff','--name-only'],text=True).splitlines()
+          assert len(paths)==10 and all(p.startswith('theology-wiki/contested-inheritance/') and p.endswith(('.html','.md')) for p in paths), paths
+          print('Ten approved page and Markdown edits match the expected scope.')
+          PY
+      - name: Regenerate the existing graph and verify source preservation
+        run: |
+          set -eu
+          node scripts/theology-release-sync.cjs --accept-page-changes --base-revision "75f3575f2857189c048922a0e05a812f6a728110" --reason "Add source-checked manuscript transmission and Melchizedek studies" --build-connections
+          python theology-wiki/discover/build.py
+          node scripts/theology-release-sync.cjs --check
+      - name: Run exact existing release tests
+        run: |
+          set -eu
+          node --test theology-wiki/connections/test.cjs scripts/theology-connectivity-artifact.test.cjs scripts/theology-release-sync.test.cjs theology-wiki/discover/test.cjs theology-wiki/evidence-review-20261109/test.cjs
+          python -m unittest discover -s scripts -p 'test_theology_publication_bytes.py'
+          git diff --check
+      - name: Package only approved page edits and generated outputs
+        run: |
+          set -eu
+          mkdir -p /tmp/dot-wiki-validated
+          python - <<'PY'
+          import subprocess, pathlib, hashlib, json
+          files=subprocess.check_output(['git','diff','--name-only'],text=True).splitlines()
+          allowed=lambda p: p.startswith('theology-wiki/contested-inheritance/') or p.startswith('theology-wiki/connections/') or p.startswith('theology-wiki/discover/')
+          assert all(allowed(p) for p in files), files
+          assert not any('transcript' in p or 'public-corpus' in p for p in files)
+          out=pathlib.Path('/tmp/dot-wiki-validated')
+          report=[]
+          for p in files:
+              src=pathlib.Path(p); data=src.read_bytes()
+              dest=out/p; dest.parent.mkdir(parents=True,exist_ok=True); dest.write_bytes(data)
+              report.append(dict(path=p,sha256=hashlib.sha256(data).hexdigest(),bytes=len(data)))
+          (out/'receipt.json').write_text(json.dumps(dict(base='75f3575f2857189c048922a0e05a812f6a728110',files=report),indent=2))
+          print('Packaged',len(files),'approved changed source/generated files only.')
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dot-wiki-validated-output
+          path: /tmp/dot-wiki-validated
+          retention-days: 1

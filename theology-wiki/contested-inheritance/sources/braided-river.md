@@ -27,6 +27,8 @@ The archive photographs of the shared III page 40 and V pages 84–85 were visua
 
 The James study already compares the Tchacos handover, the Greek fragments, and the Irenaeus formula independently. Keep those attestations distinct rather than count one recovered relationship a second time just because it has another route.
 
+Two further manuscript journeys take this map beyond the Mediterranean: [follow the Book of Giants east and the Buddha’s renunciation west](/theology-wiki/contested-inheritance/cross-cultural-references-and-polemics.html#two-stories-cross-continents). Their named characters and surviving language witnesses make adaptation visible.
+
 ## James and the name that changes its relation {#james-prayer-and-names}
 
 The [synoptic First Apocalypse of James, Zinner translation](https://www.studylight.org/historical-writings/nag-hammadi/first-revelation-of-james.html) juxtaposes NHC V,3 pp. 31–32 and Codex Tchacos pp. 18–19: James's earlier prayer to the figure called the Just God is discontinued after the encounter with the revealer. The account associates James's epithet with an earlier relation of service. Compare [the younger heir, Isaianic spirits and the ascent answers in the James dossier](../james-witnesses-and-carriers.html#how-james-hands-on-the-teaching), with [Irenaeus, 1.21.5](https://www.newadvent.org/fathers/0103121.htm) for a separate external witness to related boundary speech.
