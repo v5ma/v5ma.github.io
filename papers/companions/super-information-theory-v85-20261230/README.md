@@ -22,3 +22,7 @@ Blumberg, M. (2026). *Super Information Theory 85: The Physical Origin of Gravit
 - OSF: [Collected PDF](https://osf.io/3vsar/files/osfstorage/6b34ad9452920e3cbdaed91d) · [Compact ZIP](https://osf.io/3vsar/files/osfstorage/6b34adf5ec5a923800077bf2)
 
 The author's original material is available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Third-party material retains its own terms.
+
+## Research supplements
+
+[Return passage and the rotation-data review](volume-IV/): interactive experiment, two films, reproducibility files and a 13-page historical review. This is a selection from Volume IV. New original material is [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); the compact edition above remains CC BY 4.0.
