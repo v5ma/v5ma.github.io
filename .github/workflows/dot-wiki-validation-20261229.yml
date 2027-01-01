@@ -1,0 +1,69 @@
+name: Temporary read-only Wiki release validation
+on:
+  push:
+    branches: [dot-wiki-validation-20270101-2200]
+    paths: ['.github/workflows/dot-wiki-validation-20261229.yml']
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check candidate base and restrict changed paths
+        run: |
+          set -eu
+          test "$(git rev-parse HEAD^)" = "5e093fd053bf497f784d47d8081a0dd93a1e37bf"
+          git reset --mixed "5e093fd053bf497f784d47d8081a0dd93a1e37bf"
+          python - <<'PY'
+          import subprocess
+          paths=subprocess.check_output(['git','diff','--name-only'],text=True).splitlines()
+          assert set(paths)==set(["theology-wiki/contested-inheritance/sources/onias-to-hermetic-witnesses.md","theology-wiki/contested-inheritance/onias-to-hermetic-witnesses.html"]), paths
+          print('Two approved page and Markdown edits match the expected scope.')
+          PY
+      - name: Regenerate the existing graph and verify source preservation
+        run: |
+          set -eu
+          node scripts/theology-release-sync.cjs --accept-page-changes --base-revision "5e093fd053bf497f784d47d8081a0dd93a1e37bf" --reason "Compare Schedia and priestly readings of 3 Maccabees in Alexandrinus and Roman 1587" --build-connections
+          python theology-wiki/discover/build.py
+          node scripts/theology-release-sync.cjs --check
+      - name: Run exact existing release tests
+        run: |
+          set -eu
+          node --test theology-wiki/connections/test.cjs scripts/theology-connectivity-artifact.test.cjs scripts/theology-release-sync.test.cjs theology-wiki/discover/test.cjs theology-wiki/evidence-review-20261109/test.cjs
+          python -m unittest discover -s scripts -p 'test_theology_publication_bytes.py'
+          git diff --check
+      - name: Package only approved page edits and generated outputs
+        run: |
+          set -eu
+          mkdir -p /tmp/dot-wiki-validated
+          python - <<'PY'
+          import subprocess, pathlib, hashlib, json
+          files=subprocess.check_output(['git','diff','--name-only'],text=True).splitlines()
+          allowed=lambda p: p in {'theology-wiki/contested-inheritance/sources/onias-to-hermetic-witnesses.md','theology-wiki/contested-inheritance/onias-to-hermetic-witnesses.html','theology-wiki/discover/data.js','theology-wiki/connections/index.html','theology-wiki/connections/data.json'}
+          assert all(allowed(p) for p in files), files
+          assert not any('transcript' in p or 'public-corpus' in p for p in files)
+          out=pathlib.Path('/tmp/dot-wiki-validated')
+          report=[]
+          for p in files:
+              src=pathlib.Path(p); data=src.read_bytes()
+              dest=out/p; dest.parent.mkdir(parents=True,exist_ok=True); dest.write_bytes(data)
+              report.append(dict(path=p,sha256=hashlib.sha256(data).hexdigest(),bytes=len(data)))
+          (out/'receipt.json').write_text(json.dumps(dict(base='5e093fd053bf497f784d47d8081a0dd93a1e37bf',files=report),indent=2))
+          print('Packaged',len(files),'approved changed source/generated files only.')
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dot-wiki-validated-output
+          path: /tmp/dot-wiki-validated
+          retention-days: 1
